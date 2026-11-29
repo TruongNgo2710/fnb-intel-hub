@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-29T13:02:08.855515+00:00",
+  "updated": "2026-11-29T22:34:30.996311+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 35,
+  "articles_24h": 36,
   "trending_topics": [
     {
       "tag": "topic-ai",
@@ -14,44 +14,44 @@
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
-      "count": 11,
-      "count_24h": 2,
-      "trend": "up"
+      "count": 12,
+      "count_24h": 3,
+      "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
       "count": 10,
-      "count_24h": 7,
+      "count_24h": 8,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
-      "count": 6,
-      "count_24h": 5,
+      "count": 5,
+      "count_24h": 4,
       "trend": "hot"
+    },
+    {
+      "tag": "topic-supply",
+      "label": "#ChuỗiCungỨng",
+      "count": 4,
+      "count_24h": 2,
+      "trend": "up"
     },
     {
       "tag": "topic-qsr",
       "label": "#QSR",
-      "count": 4,
+      "count": 3,
       "count_24h": 0,
       "trend": "stable"
     },
     {
       "tag": "topic-macro",
       "label": "#KinhTếVĩMô",
-      "count": 4,
-      "count_24h": 3,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-supply",
-      "label": "#ChuỗiCungỨng",
       "count": 2,
-      "count_24h": 0,
-      "trend": "stable"
+      "count_24h": 1,
+      "trend": "up"
     },
     {
       "tag": "topic-delivery",
@@ -94,10 +94,10 @@
     }
   ],
   "sentiment": {
-    "positive": 16,
-    "negative": 10,
-    "neutral": 54,
-    "score": 8,
+    "positive": 18,
+    "negative": 11,
+    "neutral": 51,
+    "score": 9,
     "label": "Trung tính"
   },
   "hot_keywords": [
@@ -115,7 +115,7 @@
     }
   ],
   "coffee_trends": {
-    "total_articles": 11,
+    "total_articles": 12,
     "price_direction": "up",
     "price_up_signals": 2,
     "price_down_signals": 1,
@@ -133,36 +133,30 @@
         "time": "0 phút trước"
       },
       {
+        "title": "It’s Beginning To Look A Lot Like A Curated List Of Coffees From The Sprudge Roaster’s Village",
+        "url": "https://sprudge.com/its-beginning-to-look-a-lot-like-a-curated-list-of-coffees-from-the-sprudge-roasters-village-1697137.html",
+        "source": "Sprudge Coffee",
+        "time": "9 giờ trước"
+      },
+      {
         "title": "Gearing Up For The Holidays",
         "url": "https://sprudge.com/gearing-up-for-the-holidays-2-1697146.html",
         "source": "Sprudge Coffee",
-        "time": "23 giờ trước"
+        "time": "1 ngày trước"
       },
       {
         "title": "Weekly Coffee News: Coffee Barometer Germany + The Lefty Pourover",
         "url": "https://dailycoffeenews.com/2026/11/27/weekly-coffee-news-coffee-barometer-germany-the-lefty-pourover/",
         "source": "Daily Coffee News",
-        "time": "1 ngày trước"
-      },
-      {
-        "title": "Coffee News Recap, 27 Nov: Global Coffee Awards announces best roasters in Europe for 2026, illycaffè reportedly considering IPO in 2027 & other stories",
-        "url": "https://perfectdailygrind.com/2026/11/coffee-news-recap-27-november-2026/",
-        "source": "Perfect Daily Grind",
-        "time": "1 ngày trước"
+        "time": "2 ngày trước"
       }
     ],
     "consumer_demand": "high",
     "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (2 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 46,
+    "total_articles": 47,
     "top_articles": [
-      {
-        "title": "Linear thinking: Can Japan's fastest train speed up inland economies?",
-        "url": "https://asia.nikkei.com/spotlight/big-in-asia/linear-thinking-can-japan-s-fastest-train-speed-up-inland-economies",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Through the Lens: Taiwan's democratic spectacle",
         "url": "https://asia.nikkei.com/photos/through-the-lens-taiwan-s-democratic-spectacle",
@@ -186,9 +180,15 @@
         "url": "https://asia.nikkei.com/spotlight/datawatch/japan-s-tourist-boom-does-not-spread-far-from-tokyo-osaka-hokkaido",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
+      },
+      {
+        "title": "'Plan B' spreads as countries hedge against great-power deals",
+        "url": "https://asia.nikkei.com/spotlight/comment/plan-b-spreads-as-countries-hedge-against-great-power-deals",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 46 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 47 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
@@ -214,9 +214,9 @@
   },
   "regional_breakdown": {
     "region-sea": 22,
-    "region-vietnam": 13,
-    "region-americas": 13,
+    "region-vietnam": 15,
     "region-global": 29,
+    "region-americas": 11,
     "region-europe": 3
   }
 }
