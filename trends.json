@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:06:01.696050+00:00",
+  "updated": "2026-11-29T13:02:08.855515+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
   "articles_24h": 35,
@@ -7,22 +7,22 @@
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 39,
-      "count_24h": 9,
+      "count": 41,
+      "count_24h": 11,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
       "count": 11,
-      "count_24h": 3,
-      "trend": "hot"
+      "count_24h": 2,
+      "trend": "up"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 11,
-      "count_24h": 6,
+      "count": 10,
+      "count_24h": 7,
       "trend": "hot"
     },
     {
@@ -33,23 +33,23 @@
       "trend": "hot"
     },
     {
+      "tag": "topic-qsr",
+      "label": "#QSR",
+      "count": 4,
+      "count_24h": 0,
+      "trend": "stable"
+    },
+    {
       "tag": "topic-macro",
       "label": "#KinhTếVĩMô",
-      "count": 5,
-      "count_24h": 4,
+      "count": 4,
+      "count_24h": 3,
       "trend": "hot"
     },
     {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
-      "count": 4,
-      "count_24h": 1,
-      "trend": "up"
-    },
-    {
-      "tag": "topic-qsr",
-      "label": "#QSR",
-      "count": 3,
+      "count": 2,
       "count_24h": 0,
       "trend": "stable"
     },
@@ -103,7 +103,7 @@
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 39
+      "count": 41
     },
     {
       "word": "gọi vốn",
@@ -136,7 +136,7 @@
         "title": "Gearing Up For The Holidays",
         "url": "https://sprudge.com/gearing-up-for-the-holidays-2-1697146.html",
         "source": "Sprudge Coffee",
-        "time": "12 giờ trước"
+        "time": "23 giờ trước"
       },
       {
         "title": "Weekly Coffee News: Coffee Barometer Germany + The Lefty Pourover",
@@ -155,7 +155,7 @@
     "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (2 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 44,
+    "total_articles": 46,
     "top_articles": [
       {
         "title": "Linear thinking: Can Japan's fastest train speed up inland economies?",
@@ -182,13 +182,13 @@
         "time": "0 phút trước"
       },
       {
-        "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
-        "url": "https://cafebiz.vn/on-ao-thuong-hieu-vi-sao-thuy-minh-binh-than-tu-bo-have-a-sip-con-chu-leninn-coffee-thi-khong-176260615074705921.chn",
-        "source": "CafeBiz Startup",
+        "title": "Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido",
+        "url": "https://asia.nikkei.com/spotlight/datawatch/japan-s-tourist-boom-does-not-spread-far-from-tokyo-osaka-hokkaido",
+        "source": "Nikkei Asia",
         "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 44 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 46 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
@@ -213,9 +213,9 @@
     }
   },
   "regional_breakdown": {
-    "region-sea": 21,
+    "region-sea": 22,
+    "region-vietnam": 13,
     "region-americas": 13,
-    "region-vietnam": 14,
     "region-global": 29,
     "region-europe": 3
   }
