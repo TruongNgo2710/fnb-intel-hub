@@ -1,35 +1,35 @@
 {
-  "updated": "2026-11-28T16:42:51.968139+00:00",
+  "updated": "2026-11-29T01:06:01.696050+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 32,
+  "articles_24h": 35,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 40,
-      "count_24h": 7,
+      "count": 39,
+      "count_24h": 9,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
       "count": 11,
-      "count_24h": 4,
+      "count_24h": 3,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
       "count": 11,
-      "count_24h": 5,
+      "count_24h": 6,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
       "count": 6,
-      "count_24h": 4,
+      "count_24h": 5,
       "trend": "hot"
     },
     {
@@ -40,18 +40,18 @@
       "trend": "hot"
     },
     {
-      "tag": "topic-qsr",
-      "label": "#QSR",
-      "count": 4,
-      "count_24h": 0,
-      "trend": "stable"
-    },
-    {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
       "count": 4,
       "count_24h": 1,
       "trend": "up"
+    },
+    {
+      "tag": "topic-qsr",
+      "label": "#QSR",
+      "count": 3,
+      "count_24h": 0,
+      "trend": "stable"
     },
     {
       "tag": "topic-delivery",
@@ -67,6 +67,12 @@
       "name": "Claude/Anthropic",
       "count": 3,
       "trend": "hot"
+    },
+    {
+      "tag": "brand-openai",
+      "name": "ChatGPT/OpenAI",
+      "count": 2,
+      "trend": "up"
     },
     {
       "tag": "brand-ucc",
@@ -85,25 +91,19 @@
       "name": "brand-illy",
       "count": 1,
       "trend": "up"
-    },
-    {
-      "tag": "brand-openai",
-      "name": "ChatGPT/OpenAI",
-      "count": 1,
-      "trend": "up"
     }
   ],
   "sentiment": {
-    "positive": 15,
-    "negative": 9,
-    "neutral": 56,
+    "positive": 16,
+    "negative": 10,
+    "neutral": 54,
     "score": 8,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 40
+      "count": 39
     },
     {
       "word": "gọi vốn",
@@ -136,13 +136,13 @@
         "title": "Gearing Up For The Holidays",
         "url": "https://sprudge.com/gearing-up-for-the-holidays-2-1697146.html",
         "source": "Sprudge Coffee",
-        "time": "3 giờ trước"
+        "time": "12 giờ trước"
       },
       {
         "title": "Weekly Coffee News: Coffee Barometer Germany + The Lefty Pourover",
         "url": "https://dailycoffeenews.com/2026/11/27/weekly-coffee-news-coffee-barometer-germany-the-lefty-pourover/",
         "source": "Daily Coffee News",
-        "time": "20 giờ trước"
+        "time": "1 ngày trước"
       },
       {
         "title": "Coffee News Recap, 27 Nov: Global Coffee Awards announces best roasters in Europe for 2026, illycaffè reportedly considering IPO in 2027 & other stories",
@@ -158,12 +158,6 @@
     "total_articles": 44,
     "top_articles": [
       {
-        "title": "Breguet, other Swiss watch brands make time for young, wealthy Thais",
-        "url": "https://asia.nikkei.com/business/business-trends/breguet-other-swiss-watch-brands-make-time-for-young-wealthy-thais",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
         "title": "Linear thinking: Can Japan's fastest train speed up inland economies?",
         "url": "https://asia.nikkei.com/spotlight/big-in-asia/linear-thinking-can-japan-s-fastest-train-speed-up-inland-economies",
         "source": "Nikkei Asia",
@@ -178,6 +172,12 @@
       {
         "title": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
         "url": "https://asia.nikkei.com/politics/taiwan-s-kmt-holds-taipei-mayorships-suffers-shock-defeat-in-central-city",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Japan's Workman to open 30 Taiwan stores by 2030 in overseas first",
+        "url": "https://asia.nikkei.com/business/retail/japan-s-workman-to-open-30-taiwan-stores-by-2030-in-overseas-first",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
@@ -214,9 +214,9 @@
   },
   "regional_breakdown": {
     "region-sea": 21,
-    "region-americas": 14,
-    "region-vietnam": 12,
+    "region-americas": 13,
+    "region-vietnam": 14,
     "region-global": 29,
-    "region-europe": 4
+    "region-europe": 3
   }
 }
