@@ -1,84 +1,85 @@
 {
-  "updated": "2026-11-30T06:51:01.344256+00:00",
+  "updated": "2026-11-30T20:57:06.241956+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 34,
+  "articles_24h": 64,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 40,
-      "count_24h": 10,
+      "count": 41,
+      "count_24h": 33,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
-      "count": 12,
-      "count_24h": 3,
+      "count": 15,
+      "count_24h": 11,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 11,
-      "count_24h": 7,
+      "count": 12,
+      "count_24h": 10,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
       "count": 5,
-      "count_24h": 3,
+      "count_24h": 4,
       "trend": "hot"
     },
     {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
-      "count": 4,
-      "count_24h": 2,
-      "trend": "up"
+      "count": 5,
+      "count_24h": 4,
+      "trend": "hot"
     },
     {
       "tag": "topic-qsr",
       "label": "#QSR",
       "count": 3,
-      "count_24h": 0,
-      "trend": "stable"
-    },
-    {
-      "tag": "topic-delivery",
-      "label": "#FoodDelivery",
-      "count": 1,
-      "count_24h": 0,
-      "trend": "stable"
+      "count_24h": 3,
+      "trend": "hot"
     },
     {
       "tag": "topic-macro",
       "label": "#KinhTếVĩMô",
+      "count": 2,
+      "count_24h": 2,
+      "trend": "up"
+    },
+    {
+      "tag": "topic-wine",
+      "label": "#Wine&Beer",
       "count": 1,
-      "count_24h": 0,
-      "trend": "stable"
+      "count_24h": 1,
+      "trend": "up"
+    },
+    {
+      "tag": "topic-brunch",
+      "label": "#Brunch",
+      "count": 1,
+      "count_24h": 1,
+      "trend": "up"
     }
   ],
   "trending_brands": [
     {
       "tag": "brand-claude",
       "name": "Claude/Anthropic",
-      "count": 3,
+      "count": 5,
       "trend": "hot"
     },
     {
       "tag": "brand-openai",
       "name": "ChatGPT/OpenAI",
-      "count": 2,
-      "trend": "up"
-    },
-    {
-      "tag": "brand-ucc",
-      "name": "brand-ucc",
-      "count": 2,
-      "trend": "up"
+      "count": 4,
+      "trend": "hot"
     },
     {
       "tag": "brand-highlands",
@@ -87,38 +88,46 @@
       "trend": "up"
     },
     {
+      "tag": "brand-kfc",
+      "name": "KFC/Yum!",
+      "count": 1,
+      "trend": "up"
+    },
+    {
       "tag": "brand-illy",
       "name": "brand-illy",
+      "count": 1,
+      "trend": "up"
+    },
+    {
+      "tag": "brand-ucc",
+      "name": "brand-ucc",
       "count": 1,
       "trend": "up"
     }
   ],
   "sentiment": {
-    "positive": 18,
-    "negative": 11,
-    "neutral": 51,
-    "score": 9,
+    "positive": 17,
+    "negative": 8,
+    "neutral": 55,
+    "score": 11,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 40
+      "count": 41
     },
     {
       "word": "gọi vốn",
       "count": 2
-    },
-    {
-      "word": "ucc",
-      "count": 2
     }
   ],
   "coffee_trends": {
-    "total_articles": 12,
-    "price_direction": "up",
-    "price_up_signals": 2,
-    "price_down_signals": 1,
+    "total_articles": 15,
+    "price_direction": "down",
+    "price_up_signals": 1,
+    "price_down_signals": 2,
     "top_articles": [
       {
         "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
@@ -133,62 +142,62 @@
         "time": "0 phút trước"
       },
       {
-        "title": "It’s Beginning To Look A Lot Like A Curated List Of Coffees From The Sprudge Roaster’s Village",
-        "url": "https://sprudge.com/its-beginning-to-look-a-lot-like-a-curated-list-of-coffees-from-the-sprudge-roasters-village-1697137.html",
+        "title": "Let’s Cyber! The Hottest Cyber Monday Coffee Deals",
+        "url": "https://sprudge.com/lets-cyber-the-hottest-cyber-monday-coffee-deals-1710890.html",
         "source": "Sprudge Coffee",
-        "time": "17 giờ trước"
+        "time": "2 giờ trước"
       },
       {
-        "title": "Gearing Up For The Holidays",
-        "url": "https://sprudge.com/gearing-up-for-the-holidays-2-1697146.html",
+        "title": "The Moka Pot Goes To Candyland With This New Set From Bialetti",
+        "url": "https://sprudge.com/the-moka-pot-goes-to-candyland-with-this-new-set-from-bialetti-1683551.html",
         "source": "Sprudge Coffee",
-        "time": "1 ngày trước"
+        "time": "3 giờ trước"
       },
       {
-        "title": "Weekly Coffee News: Coffee Barometer Germany + The Lefty Pourover",
-        "url": "https://dailycoffeenews.com/2026/11/27/weekly-coffee-news-coffee-barometer-germany-the-lefty-pourover/",
+        "title": "Design Details: Turning a Private Villa Inside Out at Zest Café in Iran",
+        "url": "https://dailycoffeenews.com/2026/11/30/design-details-turning-a-private-villa-inside-out-at-zest-cafe-in-iran/",
         "source": "Daily Coffee News",
-        "time": "2 ngày trước"
+        "time": "5 giờ trước"
       }
     ],
     "consumer_demand": "high",
-    "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (2 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
+    "insight": "✅ Tín hiệu giảm giá xuất hiện (2 tín hiệu). Có thể chờ thêm trước khi nhập hàng số lượng lớn."
   },
   "ai_trends": {
-    "total_articles": 46,
+    "total_articles": 44,
     "top_articles": [
       {
-        "title": "Japan's Workman to open 30 Taiwan stores by 2030 in overseas first",
-        "url": "https://asia.nikkei.com/business/retail/japan-s-workman-to-open-30-taiwan-stores-by-2030-in-overseas-first",
+        "title": "Taiwan elections complicate KMT strategy for toppling President Lai",
+        "url": "https://asia.nikkei.com/politics/taiwan-elections-complicate-kmt-strategy-for-toppling-president-lai",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido",
-        "url": "https://asia.nikkei.com/spotlight/datawatch/japan-s-tourist-boom-does-not-spread-far-from-tokyo-osaka-hokkaido",
+        "title": "Papua New Guinea traded Taiwan for China's support on Bougainville: Marape",
+        "url": "https://asia.nikkei.com/politics/international-relations/papua-new-guinea-traded-taiwan-for-china-s-support-on-bougainville-marape",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "'Plan B' spreads as countries hedge against great-power deals",
-        "url": "https://asia.nikkei.com/spotlight/comment/plan-b-spreads-as-countries-hedge-against-great-power-deals",
+        "title": "India beats GDP estimates again with 7.9% growth",
+        "url": "https://asia.nikkei.com/economy/india-beats-gdp-estimates-again-with-7.9-growth",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Taiwan's party chairs are the big local election winners",
-        "url": "https://asia.nikkei.com/opinion/taiwan-s-party-chairs-are-the-big-local-election-winners",
+        "title": "China to impose export controls on certain robots",
+        "url": "https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Approval of Japan's Takaichi slips to 60% but tops 50% for 14th month",
-        "url": "https://asia.nikkei.com/politics/approval-of-japan-s-takaichi-slips-to-60-but-tops-50-for-14th-month",
+        "title": "Japan to extend autonomous vehicle recalls to AI developers",
+        "url": "https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 46 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 44 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
@@ -213,10 +222,10 @@
     }
   },
   "regional_breakdown": {
-    "region-sea": 22,
-    "region-vietnam": 15,
-    "region-global": 29,
+    "region-sea": 19,
+    "region-vietnam": 14,
     "region-americas": 11,
+    "region-global": 33,
     "region-europe": 3
   }
 }
