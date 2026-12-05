@@ -1,63 +1,63 @@
 {
-  "updated": "2026-12-04T20:27:21.320035+00:00",
+  "updated": "2026-12-05T06:35:38.042278+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 54,
+  "articles_24h": 52,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 43,
-      "count_24h": 24,
+      "count": 48,
+      "count_24h": 25,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
-      "count": 15,
-      "count_24h": 10,
+      "count": 12,
+      "count_24h": 6,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
-      "count": 13,
-      "count_24h": 9,
+      "count": 9,
+      "count_24h": 8,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 13,
-      "count_24h": 10,
+      "count": 9,
+      "count_24h": 6,
       "trend": "hot"
     },
     {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
-      "count": 8,
-      "count_24h": 5,
+      "count": 6,
+      "count_24h": 3,
       "trend": "hot"
+    },
+    {
+      "tag": "topic-macro",
+      "label": "#KinhTếVĩMô",
+      "count": 3,
+      "count_24h": 2,
+      "trend": "up"
     },
     {
       "tag": "topic-qsr",
       "label": "#QSR",
       "count": 2,
-      "count_24h": 0,
-      "trend": "stable"
+      "count_24h": 1,
+      "trend": "up"
     },
     {
       "tag": "topic-brunch",
       "label": "#Brunch",
       "count": 2,
       "count_24h": 1,
-      "trend": "up"
-    },
-    {
-      "tag": "topic-macro",
-      "label": "#KinhTếVĩMô",
-      "count": 2,
-      "count_24h": 2,
       "trend": "up"
     },
     {
@@ -69,6 +69,12 @@
     }
   ],
   "trending_brands": [
+    {
+      "tag": "brand-openai",
+      "name": "ChatGPT/OpenAI",
+      "count": 3,
+      "trend": "hot"
+    },
     {
       "tag": "brand-starbucks",
       "name": "Starbucks",
@@ -94,12 +100,6 @@
       "trend": "up"
     },
     {
-      "tag": "brand-openai",
-      "name": "ChatGPT/OpenAI",
-      "count": 1,
-      "trend": "up"
-    },
-    {
       "tag": "brand-kfc",
       "name": "KFC/Yum!",
       "count": 1,
@@ -114,15 +114,15 @@
   ],
   "sentiment": {
     "positive": 14,
-    "negative": 8,
-    "neutral": 58,
-    "score": 8,
+    "negative": 7,
+    "neutral": 59,
+    "score": 9,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 43
+      "count": 48
     },
     {
       "word": "gọi vốn",
@@ -134,7 +134,7 @@
     }
   ],
   "coffee_trends": {
-    "total_articles": 13,
+    "total_articles": 9,
     "price_direction": "stable",
     "price_up_signals": 1,
     "price_down_signals": 1,
@@ -155,45 +155,27 @@
         "title": "Palatti Announces the Official Retail Launch Of Its Gooseneck Electric Kettle",
         "url": "https://sprudge.com/palatti-announces-the-official-retail-launch-of-its-gooseneck-electric-kettle-1733701.html",
         "source": "Sprudge Coffee",
-        "time": "30 phút trước"
+        "time": "10 giờ trước"
       },
       {
         "title": "The 18th Annual Sprudgie Awards: Nominations Period Extended!",
         "url": "https://sprudge.com/the-18th-annual-sprudgie-awards-nominations-period-extended-1728134.html",
         "source": "Sprudge Coffee",
-        "time": "5 giờ trước"
+        "time": "15 giờ trước"
       },
       {
-        "title": "Opinion: Paying More for Coffee Isn’t the Same as Sharing Power",
-        "url": "https://www.baristamagazine.com/opinion-paying-more-isnt-the-same-as-sharing-power/?utm_source=rss&utm_medium=rss&utm_campaign=opinion-paying-more-isnt-the-same-as-sharing-power",
-        "source": "Barista Magazine",
-        "time": "5 giờ trước"
+        "title": "Researchers Explore Coffee Cherry Yeasts for Probiotic Applications",
+        "url": "https://dailycoffeenews.com/2026/12/04/researchers-explore-coffee-cherry-yeasts-for-probiotic-applications/",
+        "source": "Daily Coffee News",
+        "time": "15 giờ trước"
       }
     ],
     "consumer_demand": "high",
     "insight": "📊 Giá cà phê đang ổn định (tăng 1 · giảm 1 tín hiệu). Duy trì chiến lược nhập hàng hiện tại."
   },
   "ai_trends": {
-    "total_articles": 45,
+    "total_articles": 51,
     "top_articles": [
-      {
-        "title": "Editor's Choice: Can Japan's maglev ambitions compete in Asia's high-speed rail race?",
-        "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-can-japan-s-maglev-ambitions-compete-in-asia-s-high-speed-rail-race",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "India raises rates by 50 basis points to 6%, biggest hike in 4 years",
-        "url": "https://asia.nikkei.com/economy/central-banks/india-raises-rates-by-50-basis-points-to-6-biggest-hike-in-4-years",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "AI threats spark cybersecurity stock rally across Asia",
-        "url": "https://asia.nikkei.com/business/markets/ai-threats-spark-cybersecurity-stock-rally-across-asia",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Japan insurer Daiichi Life to deploy Anthropic's Mythos for cybersecurity",
         "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-insurer-daiichi-life-to-deploy-anthropic-s-mythos-for-cybersecurity",
@@ -205,9 +187,27 @@
         "url": "https://asia.nikkei.com/spotlight/environment/climate-change/fujitsu-spearheads-japan-taiwan-initiative-to-comply-with-eu-carbon-tax",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
+      },
+      {
+        "title": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
+        "url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Osaka Expo failed to save records on building cost hikes: audit",
+        "url": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Ask the chatbot: How AI is taking over China's education",
+        "url": "https://asia.nikkei.com/spotlight/big-in-asia/ask-the-chatbot-how-ai-is-taking-over-china-s-education",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 45 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 Anthropic ra mắt cập nhật mới. 51 bài về AI trong tuần — xu hướng ứng dụng AI vào F&B đang tăng mạnh."
   },
   "price_signals": {
     "robusta": {
@@ -232,10 +232,10 @@
     }
   },
   "regional_breakdown": {
-    "region-sea": 19,
-    "region-vietnam": 13,
+    "region-vietnam": 11,
+    "region-sea": 18,
     "region-europe": 3,
-    "region-americas": 16,
+    "region-americas": 19,
     "region-global": 29
   }
 }
