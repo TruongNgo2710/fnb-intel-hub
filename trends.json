@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-06T01:30:48.484182+00:00",
+  "updated": "2026-12-06T12:59:34.310547+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 39,
+  "articles_24h": 38,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 47,
+      "count": 46,
       "count_24h": 18,
       "trend": "hot"
     },
@@ -15,28 +15,28 @@
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
       "count": 12,
-      "count_24h": 6,
+      "count_24h": 4,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
-      "count": 12,
-      "count_24h": 6,
+      "count": 9,
+      "count_24h": 4,
       "trend": "hot"
     },
     {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
-      "count": 8,
+      "count": 9,
       "count_24h": 3,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 7,
-      "count_24h": 5,
+      "count": 8,
+      "count_24h": 7,
       "trend": "hot"
     },
     {
@@ -49,13 +49,6 @@
     {
       "tag": "topic-qsr",
       "label": "#QSR",
-      "count": 3,
-      "count_24h": 1,
-      "trend": "up"
-    },
-    {
-      "tag": "topic-wine",
-      "label": "#Wine&Beer",
       "count": 2,
       "count_24h": 0,
       "trend": "stable"
@@ -64,8 +57,15 @@
       "tag": "topic-brunch",
       "label": "#Brunch",
       "count": 2,
-      "count_24h": 1,
-      "trend": "up"
+      "count_24h": 0,
+      "trend": "stable"
+    },
+    {
+      "tag": "topic-wine",
+      "label": "#Wine&Beer",
+      "count": 1,
+      "count_24h": 0,
+      "trend": "stable"
     }
   ],
   "trending_brands": [
@@ -82,26 +82,26 @@
       "trend": "up"
     },
     {
-      "tag": "brand-starbucks",
-      "name": "Starbucks",
-      "count": 2,
-      "trend": "up"
-    },
-    {
       "tag": "brand-highlands",
       "name": "Highlands Coffee",
       "count": 1,
       "trend": "up"
     },
     {
-      "tag": "brand-kfc",
-      "name": "KFC/Yum!",
+      "tag": "brand-starbucks",
+      "name": "Starbucks",
       "count": 1,
       "trend": "up"
     },
     {
-      "tag": "brand-mcdonalds",
-      "name": "McDonald's",
+      "tag": "brand-lavazza",
+      "name": "brand-lavazza",
+      "count": 1,
+      "trend": "up"
+    },
+    {
+      "tag": "brand-kfc",
+      "name": "KFC/Yum!",
       "count": 1,
       "trend": "up"
     }
@@ -116,7 +116,7 @@
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 47
+      "count": 46
     },
     {
       "word": "supply chain",
@@ -124,6 +124,10 @@
     },
     {
       "word": "gọi vốn",
+      "count": 2
+    },
+    {
+      "word": "khai trương",
       "count": 2
     }
   ],
@@ -155,33 +159,21 @@
         "title": "Checking In On The Supply Chain In The Sprudge Green Room",
         "url": "https://sprudge.com/checking-in-on-the-supply-chain-in-the-sprudge-green-room-1733258.html",
         "source": "Sprudge Coffee",
-        "time": "12 giờ trước"
+        "time": "23 giờ trước"
       },
       {
         "title": "Shake Shack công bố thực đơn cho thị trường Việt Nam",
         "url": "https://vnexpress.net/shake-shack-cong-bo-thuc-don-cho-thi-truong-viet-nam-5150804.html",
         "source": "VnExpress Kinh doanh",
-        "time": "15 giờ trước"
+        "time": "1 ngày trước"
       }
     ],
     "consumer_demand": "high",
     "insight": "📊 Giá cà phê đang ổn định (tăng 2 · giảm 2 tín hiệu). Duy trì chiến lược nhập hàng hiện tại."
   },
   "ai_trends": {
-    "total_articles": 49,
+    "total_articles": 48,
     "top_articles": [
-      {
-        "title": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
-        "url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "Osaka Expo failed to save records on building cost hikes: audit",
-        "url": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Ask the chatbot: How AI is taking over China's education",
         "url": "https://asia.nikkei.com/spotlight/big-in-asia/ask-the-chatbot-how-ai-is-taking-over-china-s-education",
@@ -199,9 +191,21 @@
         "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
+      },
+      {
+        "title": "Flower power: How to see Chiang Mai in full bloom",
+        "url": "https://asia.nikkei.com/life-arts/life/destinations/flower-power-how-to-see-chiang-mai-in-full-bloom",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Mexico's Sheinbaum wins praise in China for economy-class APEC trip",
+        "url": "https://asia.nikkei.com/politics/mexico-s-sheinbaum-wins-praise-in-china-for-economy-class-apec-trip",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 49 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 48 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
@@ -215,9 +219,9 @@
       "signal": "Chưa đủ dữ liệu"
     },
     "sugar": {
-      "direction": "unknown",
-      "count": 0,
-      "signal": "Chưa đủ dữ liệu"
+      "direction": "stable",
+      "count": 1,
+      "signal": "➡️ Ổn định"
     },
     "dairy": {
       "direction": "stable",
@@ -227,8 +231,9 @@
   },
   "regional_breakdown": {
     "region-sea": 15,
-    "region-americas": 20,
-    "region-vietnam": 14,
-    "region-global": 31
+    "region-americas": 18,
+    "region-vietnam": 16,
+    "region-global": 30,
+    "region-europe": 1
   }
 }
