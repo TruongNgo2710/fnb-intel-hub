@@ -1,49 +1,56 @@
 {
-  "updated": "2026-12-07T06:51:06.172860+00:00",
+  "updated": "2026-12-07T21:32:03.000528+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 37,
+  "articles_24h": 47,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 46,
-      "count_24h": 15,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-price",
-      "label": "#GiáNguyênLiệu",
-      "count": 12,
-      "count_24h": 6,
+      "count": 39,
+      "count_24h": 19,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
+      "count": 12,
+      "count_24h": 7,
+      "trend": "hot"
+    },
+    {
+      "tag": "topic-funding",
+      "label": "#GọiVốn",
       "count": 11,
-      "count_24h": 3,
+      "count_24h": 9,
       "trend": "hot"
     },
     {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
-      "count": 11,
-      "count_24h": 2,
-      "trend": "up"
+      "count": 7,
+      "count_24h": 3,
+      "trend": "hot"
     },
     {
-      "tag": "topic-funding",
-      "label": "#GọiVốn",
-      "count": 10,
-      "count_24h": 8,
+      "tag": "topic-price",
+      "label": "#GiáNguyênLiệu",
+      "count": 5,
+      "count_24h": 3,
       "trend": "hot"
     },
     {
       "tag": "topic-macro",
       "label": "#KinhTếVĩMô",
-      "count": 6,
+      "count": 5,
       "count_24h": 2,
+      "trend": "up"
+    },
+    {
+      "tag": "topic-delivery",
+      "label": "#FoodDelivery",
+      "count": 1,
+      "count_24h": 1,
       "trend": "up"
     },
     {
@@ -72,14 +79,14 @@
     {
       "tag": "brand-openai",
       "name": "ChatGPT/OpenAI",
-      "count": 5,
+      "count": 6,
       "trend": "hot"
     },
     {
       "tag": "brand-claude",
       "name": "Claude/Anthropic",
-      "count": 3,
-      "trend": "hot"
+      "count": 2,
+      "trend": "up"
     },
     {
       "tag": "brand-highlands",
@@ -92,44 +99,34 @@
       "name": "Starbucks",
       "count": 1,
       "trend": "up"
-    },
-    {
-      "tag": "brand-lavazza",
-      "name": "brand-lavazza",
-      "count": 1,
-      "trend": "up"
     }
   ],
   "sentiment": {
     "positive": 18,
-    "negative": 12,
-    "neutral": 50,
-    "score": 8,
+    "negative": 6,
+    "neutral": 56,
+    "score": 15,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 46
-    },
-    {
-      "word": "supply chain",
-      "count": 3
-    },
-    {
-      "word": "inflation",
-      "count": 2
+      "count": 39
     },
     {
       "word": "gọi vốn",
       "count": 2
+    },
+    {
+      "word": "specialty",
+      "count": 2
     }
   ],
   "coffee_trends": {
-    "total_articles": 11,
-    "price_direction": "stable",
-    "price_up_signals": 2,
-    "price_down_signals": 2,
+    "total_articles": 12,
+    "price_direction": "up",
+    "price_up_signals": 1,
+    "price_down_signals": 0,
     "top_articles": [
       {
         "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
@@ -144,68 +141,68 @@
         "time": "0 phút trước"
       },
       {
-        "title": "I Have A Coffee Recommendation For You Pa Rum Pum Pum Pum",
-        "url": "https://sprudge.com/i-have-a-coffee-recommendation-for-you-pa-rum-pum-pum-pum-1733243.html",
+        "title": "Edenesque Relaunches Pistachio Barista Blend: Chef-Crafted Pistachio Milk With No Cane Sugar Or Gums",
+        "url": "https://sprudge.com/edenesque-relaunches-pistachio-barista-blend-chef-crafted-pistachio-milk-with-no-cane-sugar-or-gums-1757609.html",
         "source": "Sprudge Coffee",
-        "time": "17 giờ trước"
+        "time": "25 phút trước"
       },
       {
-        "title": "Checking In On The Supply Chain In The Sprudge Green Room",
-        "url": "https://sprudge.com/checking-in-on-the-supply-chain-in-the-sprudge-green-room-1733258.html",
+        "title": "Schedules For Two More 2027 US Coffee Championship Events Have Been Announced",
+        "url": "https://sprudge.com/schedules-for-two-more-2027-us-coffee-championship-events-have-been-announced-1756934.html",
         "source": "Sprudge Coffee",
-        "time": "1 ngày trước"
+        "time": "3 giờ trước"
       },
       {
-        "title": "Vì sao Trung Quốc tăng mạnh nhập nông sản Việt?",
-        "url": "https://vnexpress.net/vi-sao-trung-quoc-tang-manh-nhap-nong-san-viet-5152408.html",
-        "source": "VnExpress Kinh doanh",
-        "time": "1 ngày trước"
+        "title": "Ecuador Study Finds Genetic Discrepancies in Premium Seed Lots",
+        "url": "https://dailycoffeenews.com/2026/12/07/ecuador-study-finds-genetic-discrepancies-in-premium-seed-lots/",
+        "source": "Daily Coffee News",
+        "time": "4 giờ trước"
       }
     ],
     "consumer_demand": "high",
-    "insight": "📊 Giá cà phê đang ổn định (tăng 2 · giảm 2 tín hiệu). Duy trì chiến lược nhập hàng hiện tại."
+    "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (1 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 50,
+    "total_articles": 44,
     "top_articles": [
       {
-        "title": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
-        "url": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders",
+        "title": "Malaysia stays open to US and Chinese AI despite tech rivalry",
+        "url": "https://asia.nikkei.com/business/technology/malaysia-stays-open-to-us-and-chinese-ai-despite-tech-rivalry",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Shanghai-style rice cakes find fans in Japan after Korean makeover",
-        "url": "https://asia.nikkei.com/business/food-beverage/shanghai-style-rice-cakes-find-fans-in-japan-after-korean-makeover",
+        "title": "China to commission 'light aircraft carrier' able to launch stealth drones",
+        "url": "https://asia.nikkei.com/politics/defense/china-to-commission-light-aircraft-carrier-able-to-launch-stealth-drones",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Anthropic, OpenAI: No immediate threat from internet weaknesses shared with US",
-        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/anthropic-openai-no-immediate-threat-from-internet-weaknesses-shared-with-us",
+        "title": "China picks Vice Premier Zhang to replace ousted Shanghai party chief",
+        "url": "https://asia.nikkei.com/politics/china-picks-vice-premier-zhang-to-replace-ousted-shanghai-party-chief",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Japan to let drone developers use defense training sites for testing",
-        "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-to-let-drone-developers-use-defense-training-sites-for-testing",
+        "title": "Bitcoin tries to regain footing after sell-off triggered by quantum risks",
+        "url": "https://asia.nikkei.com/spotlight/cryptocurrencies/bitcoin-tries-to-regain-footing-after-sell-off-triggered-by-quantum-risks",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "AI must not be a race: China and the US should pump the brakes together",
-        "url": "https://asia.nikkei.com/opinion/ai-must-not-be-a-race-china-and-the-us-should-pump-the-brakes-together",
+        "title": "Chat app Line debuts AI agent as Meta's Muse arrives in Japan",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/chat-app-line-debuts-ai-agent-as-meta-s-muse-arrives-in-japan",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 Anthropic ra mắt cập nhật mới. 50 bài về AI trong tuần — xu hướng ứng dụng AI vào F&B đang tăng mạnh."
+    "insight": "🤖 44 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
       "direction": "up",
-      "count": 2,
-      "signal": "⬆️ Tăng (2 tín hiệu)"
+      "count": 1,
+      "signal": "⬆️ Tăng (1 tín hiệu)"
     },
     "wheat": {
       "direction": "unknown",
@@ -219,15 +216,15 @@
     },
     "dairy": {
       "direction": "stable",
-      "count": 1,
+      "count": 2,
       "signal": "➡️ Ổn định"
     }
   },
   "regional_breakdown": {
-    "region-sea": 15,
-    "region-americas": 15,
-    "region-europe": 2,
-    "region-vietnam": 14,
+    "region-europe": 1,
+    "region-americas": 16,
+    "region-sea": 16,
+    "region-vietnam": 13,
     "region-global": 34
   }
 }
