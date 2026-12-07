@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-06T22:42:37.602574+00:00",
+  "updated": "2026-12-07T06:51:06.172860+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 39,
+  "articles_24h": 37,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
       "count": 46,
-      "count_24h": 17,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-coffee",
-      "label": "#ChuỗiCàPhê",
-      "count": 13,
-      "count_24h": 4,
+      "count_24h": 15,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
-      "count": 10,
-      "count_24h": 5,
+      "count": 12,
+      "count_24h": 6,
       "trend": "hot"
     },
     {
-      "tag": "topic-funding",
-      "label": "#GọiVốn",
-      "count": 10,
-      "count_24h": 9,
+      "tag": "topic-coffee",
+      "label": "#ChuỗiCàPhê",
+      "count": 11,
+      "count_24h": 3,
       "trend": "hot"
     },
     {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
-      "count": 8,
+      "count": 11,
       "count_24h": 2,
       "trend": "up"
+    },
+    {
+      "tag": "topic-funding",
+      "label": "#GọiVốn",
+      "count": 10,
+      "count_24h": 8,
+      "trend": "hot"
     },
     {
       "tag": "topic-macro",
@@ -49,20 +49,20 @@
     {
       "tag": "topic-qsr",
       "label": "#QSR",
-      "count": 2,
-      "count_24h": 0,
-      "trend": "stable"
-    },
-    {
-      "tag": "topic-brunch",
-      "label": "#Brunch",
-      "count": 2,
+      "count": 1,
       "count_24h": 0,
       "trend": "stable"
     },
     {
       "tag": "topic-wine",
       "label": "#Wine&Beer",
+      "count": 1,
+      "count_24h": 0,
+      "trend": "stable"
+    },
+    {
+      "tag": "topic-brunch",
+      "label": "#Brunch",
       "count": 1,
       "count_24h": 0,
       "trend": "stable"
@@ -101,10 +101,10 @@
     }
   ],
   "sentiment": {
-    "positive": 19,
-    "negative": 9,
-    "neutral": 52,
-    "score": 12,
+    "positive": 18,
+    "negative": 12,
+    "neutral": 50,
+    "score": 8,
     "label": "Trung tính"
   },
   "hot_keywords": [
@@ -113,30 +113,24 @@
       "count": 46
     },
     {
-      "word": "gọi vốn",
-      "count": 2
-    },
-    {
-      "word": "khai trương",
-      "count": 2
-    },
-    {
       "word": "supply chain",
+      "count": 3
+    },
+    {
+      "word": "inflation",
+      "count": 2
+    },
+    {
+      "word": "gọi vốn",
       "count": 2
     }
   ],
   "coffee_trends": {
-    "total_articles": 13,
+    "total_articles": 11,
     "price_direction": "stable",
     "price_up_signals": 2,
     "price_down_signals": 2,
     "top_articles": [
-      {
-        "title": "Japanese sake brewer Dassai targets US heartland with production boost",
-        "url": "https://asia.nikkei.com/business/food-beverage/japanese-sake-brewer-dassai-targets-us-heartland-with-production-boost",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
         "url": "https://cafebiz.vn/on-ao-thuong-hieu-vi-sao-thuy-minh-binh-than-tu-bo-have-a-sip-con-chu-leninn-coffee-thi-khong-176260615074705921.chn",
@@ -153,12 +147,18 @@
         "title": "I Have A Coffee Recommendation For You Pa Rum Pum Pum Pum",
         "url": "https://sprudge.com/i-have-a-coffee-recommendation-for-you-pa-rum-pum-pum-pum-1733243.html",
         "source": "Sprudge Coffee",
-        "time": "9 giờ trước"
+        "time": "17 giờ trước"
       },
       {
         "title": "Checking In On The Supply Chain In The Sprudge Green Room",
         "url": "https://sprudge.com/checking-in-on-the-supply-chain-in-the-sprudge-green-room-1733258.html",
         "source": "Sprudge Coffee",
+        "time": "1 ngày trước"
+      },
+      {
+        "title": "Vì sao Trung Quốc tăng mạnh nhập nông sản Việt?",
+        "url": "https://vnexpress.net/vi-sao-trung-quoc-tang-manh-nhap-nong-san-viet-5152408.html",
+        "source": "VnExpress Kinh doanh",
         "time": "1 ngày trước"
       }
     ],
@@ -168,24 +168,6 @@
   "ai_trends": {
     "total_articles": 50,
     "top_articles": [
-      {
-        "title": "Flower power: How to see Chiang Mai in full bloom",
-        "url": "https://asia.nikkei.com/life-arts/life/destinations/flower-power-how-to-see-chiang-mai-in-full-bloom",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "Mexico's Sheinbaum wins praise in China for economy-class APEC trip",
-        "url": "https://asia.nikkei.com/politics/mexico-s-sheinbaum-wins-praise-in-china-for-economy-class-apec-trip",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "Japanese sake brewer Dassai targets US heartland with production boost",
-        "url": "https://asia.nikkei.com/business/food-beverage/japanese-sake-brewer-dassai-targets-us-heartland-with-production-boost",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
         "url": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders",
@@ -197,14 +179,32 @@
         "url": "https://asia.nikkei.com/business/food-beverage/shanghai-style-rice-cakes-find-fans-in-japan-after-korean-makeover",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
+      },
+      {
+        "title": "Anthropic, OpenAI: No immediate threat from internet weaknesses shared with US",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/anthropic-openai-no-immediate-threat-from-internet-weaknesses-shared-with-us",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Japan to let drone developers use defense training sites for testing",
+        "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-to-let-drone-developers-use-defense-training-sites-for-testing",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "AI must not be a race: China and the US should pump the brakes together",
+        "url": "https://asia.nikkei.com/opinion/ai-must-not-be-a-race-china-and-the-us-should-pump-the-brakes-together",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 50 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 Anthropic ra mắt cập nhật mới. 50 bài về AI trong tuần — xu hướng ứng dụng AI vào F&B đang tăng mạnh."
   },
   "price_signals": {
     "robusta": {
       "direction": "up",
-      "count": 3,
+      "count": 2,
       "signal": "⬆️ Tăng (2 tín hiệu)"
     },
     "wheat": {
@@ -214,20 +214,20 @@
     },
     "sugar": {
       "direction": "stable",
-      "count": 1,
+      "count": 2,
       "signal": "➡️ Ổn định"
     },
     "dairy": {
       "direction": "stable",
-      "count": 2,
+      "count": 1,
       "signal": "➡️ Ổn định"
     }
   },
   "regional_breakdown": {
-    "region-sea": 14,
-    "region-americas": 16,
-    "region-vietnam": 16,
-    "region-global": 33,
-    "region-europe": 1
+    "region-sea": 15,
+    "region-americas": 15,
+    "region-europe": 2,
+    "region-vietnam": 14,
+    "region-global": 34
   }
 }
