@@ -1,343 +1,7 @@
 {
-  "updated": "2026-12-07T21:32:02.998231+00:00",
+  "updated": "2026-12-08T10:12:18.693971+00:00",
   "count": 80,
   "articles": [
-    {
-      "id": "c61f8d7b",
-      "title": "Poland draws Shein and other Asian logistics investors seeking EU access",
-      "url": "https://asia.nikkei.com/business/transportation/poland-draws-shein-and-other-asian-logistics-investors-seeking-eu-access",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-europe",
-      "tags": "region-europe source-nikkei topic-supply category-macro",
-      "topics": [
-        "topic-supply"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895875+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "neutral",
-      "keywords": [],
-      "is_new": true,
-      "is_hot": false,
-      "is_ai": false,
-      "is_coffee": false,
-      "lang": "en"
-    },
-    {
-      "id": "af736c74",
-      "title": "23-hour US stock trading gets off to quiet start in Japan",
-      "url": "https://asia.nikkei.com/business/markets/23-hour-us-stock-trading-gets-off-to-quiet-start-in-japan",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-americas",
-      "tags": "topic-general source-nikkei region-americas category-macro",
-      "topics": [
-        "topic-general"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895817+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "neutral",
-      "keywords": [],
-      "is_new": true,
-      "is_hot": false,
-      "is_ai": false,
-      "is_coffee": false,
-      "lang": "en"
-    },
-    {
-      "id": "47dd2d02",
-      "title": "Malaysia stays open to US and Chinese AI despite tech rivalry",
-      "url": "https://asia.nikkei.com/business/technology/malaysia-stays-open-to-us-and-chinese-ai-despite-tech-rivalry",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-sea",
-      "tags": "topic-ai source-nikkei category-macro region-sea",
-      "topics": [
-        "topic-ai"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895760+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "neutral",
-      "keywords": [
-        "ai"
-      ],
-      "is_new": true,
-      "is_hot": false,
-      "is_ai": true,
-      "is_coffee": false,
-      "lang": "en"
-    },
-    {
-      "id": "cac75cff",
-      "title": "China to commission 'light aircraft carrier' able to launch stealth drones",
-      "url": "https://asia.nikkei.com/politics/defense/china-to-commission-light-aircraft-carrier-able-to-launch-stealth-drones",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-sea",
-      "tags": "category-macro topic-ai source-nikkei region-sea topic-newmenu",
-      "topics": [
-        "topic-newmenu",
-        "topic-ai"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895695+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "positive",
-      "keywords": [
-        "ai"
-      ],
-      "is_new": true,
-      "is_hot": true,
-      "is_ai": true,
-      "is_coffee": false,
-      "lang": "en"
-    },
-    {
-      "id": "3cd4ca5a",
-      "title": "China calls for party discipline to keep economy stable in 2027",
-      "url": "https://asia.nikkei.com/economy/china-calls-for-party-discipline-to-keep-economy-stable-in-2027",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-sea",
-      "tags": "topic-macro source-nikkei category-macro region-sea",
-      "topics": [
-        "topic-macro"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895618+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "neutral",
-      "keywords": [],
-      "is_new": true,
-      "is_hot": false,
-      "is_ai": false,
-      "is_coffee": false,
-      "lang": "en"
-    },
-    {
-      "id": "4dcca091",
-      "title": "Japanese state-backed lender partners with Temasek for ASEAN buyout fund",
-      "url": "https://asia.nikkei.com/business/finance/japanese-state-backed-lender-partners-with-temasek-for-asean-buyout-fund",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-sea",
-      "tags": "source-nikkei topic-general category-macro region-sea",
-      "topics": [
-        "topic-general"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895560+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "neutral",
-      "keywords": [],
-      "is_new": true,
-      "is_hot": false,
-      "is_ai": false,
-      "is_coffee": false,
-      "lang": "en"
-    },
-    {
-      "id": "a395a532",
-      "title": "China picks Vice Premier Zhang to replace ousted Shanghai party chief",
-      "url": "https://asia.nikkei.com/politics/china-picks-vice-premier-zhang-to-replace-ousted-shanghai-party-chief",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-sea",
-      "tags": "topic-ai source-nikkei category-macro region-sea",
-      "topics": [
-        "topic-ai"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895500+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "neutral",
-      "keywords": [
-        "ai"
-      ],
-      "is_new": true,
-      "is_hot": false,
-      "is_ai": true,
-      "is_coffee": false,
-      "lang": "en"
-    },
-    {
-      "id": "d5477076",
-      "title": "Marubeni to source Papua New Guinea LNG for East Asia under 15-year deal",
-      "url": "https://asia.nikkei.com/business/energy/marubeni-to-source-papua-new-guinea-lng-for-east-asia-under-15-year-deal",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-sea",
-      "tags": "source-nikkei topic-general category-macro region-sea",
-      "topics": [
-        "topic-general"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895441+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "neutral",
-      "keywords": [],
-      "is_new": true,
-      "is_hot": false,
-      "is_ai": false,
-      "is_coffee": false,
-      "lang": "en"
-    },
-    {
-      "id": "63261532",
-      "title": "NEC, US startup QuEra team on quantum tech for drug, materials discovery",
-      "url": "https://asia.nikkei.com/business/technology/nec-us-startup-quera-team-on-quantum-tech-for-drug-materials-discovery",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-americas",
-      "tags": "topic-funding source-nikkei region-americas category-macro",
-      "topics": [
-        "topic-funding"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895380+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "neutral",
-      "keywords": [],
-      "is_new": true,
-      "is_hot": false,
-      "is_ai": false,
-      "is_coffee": false,
-      "lang": "en"
-    },
-    {
-      "id": "51040400",
-      "title": "Japan to fund disaster alert systems in Pacific Island nations",
-      "url": "https://asia.nikkei.com/politics/international-relations/japan-to-fund-disaster-alert-systems-in-pacific-island-nations",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-sea",
-      "tags": "source-nikkei topic-general category-macro region-sea",
-      "topics": [
-        "topic-general"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895321+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "neutral",
-      "keywords": [],
-      "is_new": true,
-      "is_hot": false,
-      "is_ai": false,
-      "is_coffee": false,
-      "lang": "en"
-    },
-    {
-      "id": "59f4f8bd",
-      "title": "Bitcoin tries to regain footing after sell-off triggered by quantum risks",
-      "url": "https://asia.nikkei.com/spotlight/cryptocurrencies/bitcoin-tries-to-regain-footing-after-sell-off-triggered-by-quantum-risks",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-sea",
-      "tags": "topic-ai source-nikkei category-macro region-sea",
-      "topics": [
-        "topic-ai"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895261+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "neutral",
-      "keywords": [
-        "ai"
-      ],
-      "is_new": true,
-      "is_hot": false,
-      "is_ai": true,
-      "is_coffee": false,
-      "lang": "en"
-    },
-    {
-      "id": "230d765c",
-      "title": "ICC to form negotiation framework to address US sanctions",
-      "url": "https://asia.nikkei.com/politics/international-relations/icc-to-form-negotiation-framework-to-address-us-sanctions",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-americas",
-      "tags": "topic-general source-nikkei region-americas category-macro",
-      "topics": [
-        "topic-general"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895203+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "neutral",
-      "keywords": [],
-      "is_new": true,
-      "is_hot": false,
-      "is_ai": false,
-      "is_coffee": false,
-      "lang": "en"
-    },
-    {
-      "id": "2ad39079",
-      "title": "Chat app Line debuts AI agent as Meta's Muse arrives in Japan",
-      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/chat-app-line-debuts-ai-agent-as-meta-s-muse-arrives-in-japan",
-      "source_name": "Nikkei Asia",
-      "source_key": "nikkei",
-      "badge": "nikkei",
-      "region": "region-sea",
-      "tags": "topic-ai source-nikkei category-macro region-sea",
-      "topics": [
-        "topic-ai"
-      ],
-      "brands": [],
-      "category": "macro",
-      "published": "2026-12-07T21:32:01.895142+00:00",
-      "time_ago": "0 phút trước",
-      "summary": "",
-      "sentiment": "neutral",
-      "keywords": [
-        "ai"
-      ],
-      "is_new": true,
-      "is_hot": false,
-      "is_ai": true,
-      "is_coffee": false,
-      "lang": "en"
-    },
     {
       "id": "351d7bb0",
       "title": "Musk's Tesla, SpaceX end merger talks as China, Terafab questions linger",
@@ -346,13 +10,13 @@
       "source_key": "nikkei",
       "badge": "nikkei",
       "region": "region-sea",
-      "tags": "source-nikkei topic-general category-macro region-sea",
+      "tags": "topic-general category-macro region-sea source-nikkei",
       "topics": [
         "topic-general"
       ],
       "brands": [],
       "category": "macro",
-      "published": "2026-12-07T21:32:01.895079+00:00",
+      "published": "2026-12-08T10:12:17.229220+00:00",
       "time_ago": "0 phút trước",
       "summary": "",
       "sentiment": "neutral",
@@ -371,13 +35,13 @@
       "source_key": "nikkei",
       "badge": "nikkei",
       "region": "region-sea",
-      "tags": "source-nikkei topic-general category-macro region-sea",
+      "tags": "topic-general category-macro region-sea source-nikkei",
       "topics": [
         "topic-general"
       ],
       "brands": [],
       "category": "macro",
-      "published": "2026-12-07T21:32:01.895022+00:00",
+      "published": "2026-12-08T10:12:17.229167+00:00",
       "time_ago": "0 phút trước",
       "summary": "",
       "sentiment": "neutral",
@@ -396,13 +60,13 @@
       "source_key": "nikkei",
       "badge": "nikkei",
       "region": "region-sea",
-      "tags": "topic-ai source-nikkei category-macro region-sea",
+      "tags": "category-macro topic-ai region-sea source-nikkei",
       "topics": [
         "topic-ai"
       ],
       "brands": [],
       "category": "macro",
-      "published": "2026-12-07T21:32:01.894958+00:00",
+      "published": "2026-12-08T10:12:17.229107+00:00",
       "time_ago": "0 phút trước",
       "summary": "",
       "sentiment": "neutral",
@@ -423,13 +87,13 @@
       "source_key": "nikkei",
       "badge": "nikkei",
       "region": "region-sea",
-      "tags": "source-nikkei topic-newmenu category-macro region-sea",
+      "tags": "topic-newmenu category-macro region-sea source-nikkei",
       "topics": [
         "topic-newmenu"
       ],
       "brands": [],
       "category": "macro",
-      "published": "2026-12-07T21:32:01.894894+00:00",
+      "published": "2026-12-08T10:12:17.229048+00:00",
       "time_ago": "0 phút trước",
       "summary": "",
       "sentiment": "positive",
@@ -448,13 +112,13 @@
       "source_key": "nikkei",
       "badge": "nikkei",
       "region": "region-sea",
-      "tags": "topic-funding source-nikkei category-macro region-sea",
+      "tags": "topic-funding category-macro region-sea source-nikkei",
       "topics": [
         "topic-funding"
       ],
       "brands": [],
       "category": "macro",
-      "published": "2026-12-07T21:32:01.894824+00:00",
+      "published": "2026-12-08T10:12:17.228985+00:00",
       "time_ago": "0 phút trước",
       "summary": "",
       "sentiment": "neutral",
@@ -473,13 +137,13 @@
       "source_key": "nikkei",
       "badge": "nikkei",
       "region": "region-sea",
-      "tags": "source-nikkei topic-general category-macro region-sea",
+      "tags": "topic-general category-macro region-sea source-nikkei",
       "topics": [
         "topic-general"
       ],
       "brands": [],
       "category": "macro",
-      "published": "2026-12-07T21:32:01.894753+00:00",
+      "published": "2026-12-08T10:12:17.228922+00:00",
       "time_ago": "0 phút trước",
       "summary": "",
       "sentiment": "neutral",
@@ -498,19 +162,354 @@
       "source_key": "nikkei",
       "badge": "nikkei",
       "region": "region-sea",
-      "tags": "source-nikkei topic-general category-macro region-sea",
+      "tags": "topic-general category-macro region-sea source-nikkei",
       "topics": [
         "topic-general"
       ],
       "brands": [],
       "category": "macro",
-      "published": "2026-12-07T21:32:01.894600+00:00",
+      "published": "2026-12-08T10:12:17.228851+00:00",
       "time_ago": "0 phút trước",
       "summary": "",
       "sentiment": "positive",
       "keywords": [],
       "is_new": true,
       "is_hot": true,
+      "is_ai": false,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
+      "id": "d42c7dbd",
+      "title": "Toyota brings Lexus luxury touch to helicopter airport service",
+      "url": "https://asia.nikkei.com/business/aerospace-defense-industries/toyota-brings-lexus-luxury-touch-to-helicopter-airport-service",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-sea",
+      "tags": "category-macro topic-ai region-sea source-nikkei",
+      "topics": [
+        "topic-ai"
+      ],
+      "brands": [],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228794+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "neutral",
+      "keywords": [
+        "ai"
+      ],
+      "is_new": true,
+      "is_hot": false,
+      "is_ai": true,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
+      "id": "ad77ba64",
+      "title": "ICC faces stark choice between principle and survival as US sanctions loom",
+      "url": "https://asia.nikkei.com/politics/international-relations/icc-faces-stark-choice-between-principle-and-survival-as-us-sanctions-loom",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-americas",
+      "tags": "topic-general region-americas category-macro source-nikkei",
+      "topics": [
+        "topic-general"
+      ],
+      "brands": [],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228734+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "neutral",
+      "keywords": [],
+      "is_new": true,
+      "is_hot": false,
+      "is_ai": false,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
+      "id": "da5a7b54",
+      "title": "US activist fund ValueAct responds to sake brewer on board member dispute",
+      "url": "https://asia.nikkei.com/business/food-beverage/us-activist-fund-valueact-responds-to-sake-brewer-on-board-member-dispute",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-sea",
+      "tags": "topic-coffee category-macro region-sea source-nikkei",
+      "topics": [
+        "topic-coffee"
+      ],
+      "brands": [],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228675+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "neutral",
+      "keywords": [],
+      "is_new": true,
+      "is_hot": false,
+      "is_ai": false,
+      "is_coffee": true,
+      "lang": "en"
+    },
+    {
+      "id": "5ade99b2",
+      "title": "AI could cut car crash simulations to seconds, OpenAI rival Mistral says",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-could-cut-car-crash-simulations-to-seconds-openai-rival-mistral-says",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-sea",
+      "tags": "source-nikkei topic-ai brand-openai category-macro region-sea",
+      "topics": [
+        "topic-ai"
+      ],
+      "brands": [
+        "brand-openai"
+      ],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228615+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "negative",
+      "keywords": [
+        "ai"
+      ],
+      "is_new": true,
+      "is_hot": false,
+      "is_ai": true,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
+      "id": "389ead0a",
+      "title": "Japan's robots don't need to dance",
+      "url": "https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/japan-s-robots-don-t-need-to-dance",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-sea",
+      "tags": "topic-general category-macro region-sea source-nikkei",
+      "topics": [
+        "topic-general"
+      ],
+      "brands": [],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228565+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "neutral",
+      "keywords": [],
+      "is_new": true,
+      "is_hot": false,
+      "is_ai": false,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
+      "id": "dba53e1c",
+      "title": "Deadly attack on Reko Diq copper-gold mine in Pakistan: 5 things to know",
+      "url": "https://asia.nikkei.com/business/materials/deadly-attack-on-reko-diq-copper-gold-mine-in-pakistan-5-things-to-know",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-sea",
+      "tags": "topic-general category-macro region-sea source-nikkei",
+      "topics": [
+        "topic-general"
+      ],
+      "brands": [],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228506+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "neutral",
+      "keywords": [],
+      "is_new": true,
+      "is_hot": false,
+      "is_ai": false,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
+      "id": "1124818a",
+      "title": "China nears record trade surplus as exports power through headwinds",
+      "url": "https://asia.nikkei.com/economy/trade/china-nears-record-trade-surplus-as-exports-power-through-headwinds",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-sea",
+      "tags": "topic-supply category-macro region-sea source-nikkei",
+      "topics": [
+        "topic-supply"
+      ],
+      "brands": [],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228444+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "positive",
+      "keywords": [],
+      "is_new": true,
+      "is_hot": true,
+      "is_ai": false,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
+      "id": "0a27392d",
+      "title": "Vietnam's capital to build 86-floor Trump Tower next year",
+      "url": "https://asia.nikkei.com/politics/international-relations/vietnam-s-capital-to-build-86-floor-trump-tower-next-year",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-vietnam",
+      "tags": "topic-general region-vietnam category-macro source-nikkei",
+      "topics": [
+        "topic-general"
+      ],
+      "brands": [],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228392+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "neutral",
+      "keywords": [],
+      "is_new": true,
+      "is_hot": false,
+      "is_ai": false,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
+      "id": "87a0124d",
+      "title": "Korean won strengthens against dollar, yen on rising chip exports",
+      "url": "https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-sea",
+      "tags": "source-nikkei topic-ai category-macro topic-supply region-sea",
+      "topics": [
+        "topic-ai",
+        "topic-supply"
+      ],
+      "brands": [],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228332+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "neutral",
+      "keywords": [
+        "ai"
+      ],
+      "is_new": true,
+      "is_hot": true,
+      "is_ai": true,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
+      "id": "063ca380",
+      "title": "Japan's Marubeni buys U.S. beauty brand Kitsch for $623m",
+      "url": "https://asia.nikkei.com/business/business-deals/japan-s-marubeni-buys-u.s.-beauty-brand-kitsch-for-623m",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-sea",
+      "tags": "topic-general category-macro region-sea source-nikkei",
+      "topics": [
+        "topic-general"
+      ],
+      "brands": [],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228275+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "neutral",
+      "keywords": [],
+      "is_new": true,
+      "is_hot": false,
+      "is_ai": false,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
+      "id": "88ea3835",
+      "title": "Australia arrests citizen on suspicion of spying for China",
+      "url": "https://asia.nikkei.com/politics/international-relations/australia-arrests-citizen-on-suspicion-of-spying-for-china",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-sea",
+      "tags": "topic-general category-macro region-sea source-nikkei",
+      "topics": [
+        "topic-general"
+      ],
+      "brands": [],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228215+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "neutral",
+      "keywords": [],
+      "is_new": true,
+      "is_hot": false,
+      "is_ai": false,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
+      "id": "0cb6e73e",
+      "title": "Japan's Suntory to launch new mid-price whisky targeting young drinkers",
+      "url": "https://asia.nikkei.com/business/food-beverage/japan-s-suntory-to-launch-new-mid-price-whisky-targeting-young-drinkers",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-sea",
+      "tags": "source-nikkei topic-newmenu category-macro topic-price region-sea",
+      "topics": [
+        "topic-newmenu",
+        "topic-price"
+      ],
+      "brands": [],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228147+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "positive",
+      "keywords": [],
+      "is_new": true,
+      "is_hot": true,
+      "is_ai": false,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
+      "id": "cde7ead5",
+      "title": "Papua riots highlight reemergence of separatist sentiment in Indonesia",
+      "url": "https://asia.nikkei.com/politics/papua-riots-highlight-reemergence-of-separatist-sentiment-in-indonesia",
+      "source_name": "Nikkei Asia",
+      "source_key": "nikkei",
+      "badge": "nikkei",
+      "region": "region-sea",
+      "tags": "topic-general category-macro region-sea source-nikkei",
+      "topics": [
+        "topic-general"
+      ],
+      "brands": [],
+      "category": "macro",
+      "published": "2026-12-08T10:12:17.228027+00:00",
+      "time_ago": "0 phút trước",
+      "summary": "",
+      "sentiment": "neutral",
+      "keywords": [],
+      "is_new": true,
+      "is_hot": false,
       "is_ai": false,
       "is_coffee": false,
       "lang": "en"
@@ -523,14 +522,14 @@
       "source_key": "cafebiz",
       "badge": "cafebiz",
       "region": "region-vietnam",
-      "tags": "topic-price category-fnb region-vietnam source-cafebiz topic-funding",
+      "tags": "category-fnb source-cafebiz topic-price topic-funding region-vietnam",
       "topics": [
         "topic-funding",
         "topic-price"
       ],
       "brands": [],
       "category": "fnb",
-      "published": "2026-12-07T21:29:35.274152+00:00",
+      "published": "2026-12-08T10:09:56.584473+00:00",
       "time_ago": "0 phút trước",
       "summary": "Năm 2025, số lượng giao dịch đầu tư mạo hiểm tại Việt Nam giảm mạnh xuống còn 41 giao dịch và quy mô giao dịch giảm xuống còn 215 triệu USD, theo báo cáo mới nhất của VinVentures.",
       "sentiment": "negative",
@@ -549,13 +548,13 @@
       "source_key": "cafebiz",
       "badge": "cafebiz",
       "region": "region-vietnam",
-      "tags": "region-vietnam topic-funding source-cafebiz category-fnb",
+      "tags": "topic-funding source-cafebiz category-fnb region-vietnam",
       "topics": [
         "topic-funding"
       ],
       "brands": [],
       "category": "fnb",
-      "published": "2026-12-07T21:29:35.273782+00:00",
+      "published": "2026-12-08T10:09:56.584083+00:00",
       "time_ago": "0 phút trước",
       "summary": "Mới đây, Quỹ đầu tư VinVentures công bố 10 startup gọi vốn nhiều nhất năm 2025, trong đó xuất hiện nhiều cái tên quen thuộc.",
       "sentiment": "positive",
@@ -576,13 +575,13 @@
       "source_key": "cafebiz",
       "badge": "cafebiz",
       "region": "region-vietnam",
-      "tags": "region-vietnam topic-funding source-cafebiz category-fnb",
+      "tags": "topic-funding source-cafebiz category-fnb region-vietnam",
       "topics": [
         "topic-funding"
       ],
       "brands": [],
       "category": "fnb",
-      "published": "2026-12-07T21:29:35.273551+00:00",
+      "published": "2026-12-08T10:09:56.583835+00:00",
       "time_ago": "0 phút trước",
       "summary": "Năm 2025, thị trường khởi nghiệp chứng kiến nhiều thương vụ gọi vốn đáng chú ý. Trong đó, cái tên Phạm Chí Nhu nổi lên như một trong những founder gây nhiều chú ý nhất khi startup thời trang nam Coolmate hoàn thành vòng gọi vốn Series B+ với 22,34 triệu USD. Đây cũng là startup gọi vốn nhiều nhất trong năm 2025, theo thống kê từ quỹ VinVentures.",
       "sentiment": "positive",
@@ -603,13 +602,13 @@
       "source_key": "cafebiz",
       "badge": "cafebiz",
       "region": "region-vietnam",
-      "tags": "region-vietnam source-cafebiz category-fnb topic-general",
+      "tags": "topic-general source-cafebiz category-fnb region-vietnam",
       "topics": [
         "topic-general"
       ],
       "brands": [],
       "category": "fnb",
-      "published": "2026-12-07T21:29:35.273346+00:00",
+      "published": "2026-12-08T10:09:56.583621+00:00",
       "time_ago": "0 phút trước",
       "summary": "Berry - một nhân viên cấp cao ngân hàng - đã từ bỏ công việc với mức lương hàng triệu USD, để gia nhập thị trường bán trà sữa trân châu. Hiện tại, mỗi năm công ty của anh thu về hơn 500 triệu USD doanh thu toàn hệ thống.",
       "sentiment": "positive",
@@ -628,14 +627,14 @@
       "source_key": "cafebiz",
       "badge": "cafebiz",
       "region": "region-vietnam",
-      "tags": "topic-ai category-fnb topic-coffee region-vietnam source-cafebiz",
+      "tags": "category-fnb topic-ai topic-coffee source-cafebiz region-vietnam",
       "topics": [
         "topic-coffee",
         "topic-ai"
       ],
       "brands": [],
       "category": "fnb",
-      "published": "2026-12-07T21:29:35.273156+00:00",
+      "published": "2026-12-08T10:09:56.583424+00:00",
       "time_ago": "0 phút trước",
       "summary": "Cùng là sự đứt gãy giữa những cá nhân từng kề vai sát cánh xây dựng nên một cái tên, nhưng tại sao thái độ đối diện với \"đứa con tinh thần\" lại phân kỳ một cách cực đoan đến vậy?",
       "sentiment": "neutral",
@@ -656,14 +655,14 @@
       "source_key": "cafebiz",
       "badge": "cafebiz",
       "region": "region-vietnam",
-      "tags": "topic-price category-fnb region-vietnam source-cafebiz topic-funding",
+      "tags": "category-fnb source-cafebiz topic-price topic-funding region-vietnam",
       "topics": [
         "topic-funding",
         "topic-price"
       ],
       "brands": [],
       "category": "fnb",
-      "published": "2026-12-07T21:29:35.272863+00:00",
+      "published": "2026-12-08T10:09:56.583111+00:00",
       "time_ago": "0 phút trước",
       "summary": "Matt Hougan, Giám đốc Đầu tư của Bitwise Asset Management, cho rằng việc Bitcoin không còn phản ứng mạnh trước hàng loạt thông tin tiêu cực có thể là dấu hiệu cho thấy “mùa đông tiền mã hóa” đang đi đến hồi kết.",
       "sentiment": "neutral",
@@ -682,7 +681,7 @@
       "source_key": "cafebiz",
       "badge": "cafebiz",
       "region": "region-vietnam",
-      "tags": "brand-highlands topic-price category-fnb topic-coffee region-vietnam source-cafebiz",
+      "tags": "category-fnb topic-coffee source-cafebiz topic-price region-vietnam brand-highlands",
       "topics": [
         "topic-coffee",
         "topic-price"
@@ -691,7 +690,7 @@
         "brand-highlands"
       ],
       "category": "fnb",
-      "published": "2026-12-07T21:29:35.272532+00:00",
+      "published": "2026-12-08T10:09:56.582763+00:00",
       "time_ago": "0 phút trước",
       "summary": "Jollibee Foods Corporation vừa ký thỏa thuận bán 11% cổ phần tại công ty sở hữu Highlands Coffee cho Việt Thái Quốc tế với giá 2.300 tỷ đồng. Sau giao dịch, doanh nghiệp của ông David Thái sẽ nắm 51% và trở thành cổ đông kiểm soát chuỗi cà phê.",
       "sentiment": "neutral",
@@ -712,14 +711,14 @@
       "source_key": "cafebiz",
       "badge": "cafebiz",
       "region": "region-vietnam",
-      "tags": "topic-ai category-fnb region-vietnam source-cafebiz topic-newmenu",
+      "tags": "category-fnb topic-ai topic-newmenu source-cafebiz region-vietnam",
       "topics": [
         "topic-newmenu",
         "topic-ai"
       ],
       "brands": [],
       "category": "fnb",
-      "published": "2026-12-07T21:29:35.272338+00:00",
+      "published": "2026-12-08T10:09:56.582558+00:00",
       "time_ago": "0 phút trước",
       "summary": "Chỉ sau một tuần ra mắt, ngôi chùa trực tuyến Sansa tại Hàn Quốc đã thu hút 1 triệu người dùng, dù được xây dựng với đồ họa đơn giản và gần như không có tính năng tương tác. Đáng chú ý, đứng sau dự án là một chàng trai 26 tuổi không có kinh nghiệm lập trình, nhưng đã tận dụng AI để tạo ra toàn bộ không gian ảo chỉ trong thời gian ngắn.",
       "sentiment": "positive",
@@ -740,14 +739,14 @@
       "source_key": "cafebiz",
       "badge": "cafebiz",
       "region": "region-vietnam",
-      "tags": "topic-ai category-fnb region-vietnam source-cafebiz topic-supply",
+      "tags": "category-fnb topic-ai source-cafebiz topic-supply region-vietnam",
       "topics": [
         "topic-ai",
         "topic-supply"
       ],
       "brands": [],
       "category": "fnb",
-      "published": "2026-12-07T21:29:35.272032+00:00",
+      "published": "2026-12-08T10:09:56.582225+00:00",
       "time_ago": "0 phút trước",
       "summary": "Từng là một doanh nhân công nghệ thành đạt với khối tài sản cá nhân lên tới 20 triệu NDT (khoảng 78 tỷ VNĐ), người đàn ông 40 tuổi giờ đây phải mưu sinh bằng cách dựng quầy bán đồ uống trên đường phố. Sau khi công ty phá sản, đội ngũ tan rã và khoản nợ lên tới gần 3 triệu NDT, anh đang nỗ lực gây dựng lại cuộc sống từ những chai chè xoài bưởi bán bên lề đường.",
       "sentiment": "negative",
@@ -761,6 +760,94 @@
       "lang": "vi"
     },
     {
+      "id": "9c5826fa",
+      "title": "CEO Vietranstimex: 'Làn sóng đầu tư hạ tầng mở cơ hội cho vận tải siêu trọng'",
+      "url": "https://vnexpress.net/ceo-vietranstimex-lan-song-dau-tu-ha-tang-mo-co-hoi-cho-van-tai-sieu-trong-5153792.html",
+      "source_name": "VnExpress Kinh doanh",
+      "source_key": "vnexpress",
+      "badge": "vnexpress",
+      "region": "region-vietnam",
+      "tags": "category-fnb topic-ai source-vnexpress topic-supply topic-funding region-vietnam",
+      "topics": [
+        "topic-funding",
+        "topic-ai",
+        "topic-supply"
+      ],
+      "brands": [],
+      "category": "fnb",
+      "published": "2026-12-08T09:00:00+00:00",
+      "time_ago": "1 giờ trước",
+      "summary": "Theo ông Dương Việt Cường, các dự án giao thông, năng lượng quy mô lớn đang triển khai mở ra cơ hội cho doanh nghiệp vận chuyển, lắp đặt cấu kiện lớn.",
+      "sentiment": "neutral",
+      "keywords": [
+        "ai"
+      ],
+      "is_new": true,
+      "is_hot": true,
+      "is_ai": true,
+      "is_coffee": false,
+      "lang": "vi"
+    },
+    {
+      "id": "f0e71405",
+      "title": "Omakase is becoming the new frontier of hospitality in specialty coffee",
+      "url": "https://perfectdailygrind.com/2026/12/coffee-omakase-new-hospitality/",
+      "source_name": "Perfect Daily Grind",
+      "source_key": "pdg",
+      "badge": "pdg",
+      "region": "region-global",
+      "tags": "topic-specialty source-pdg topic-ai region-global topic-coffee category-coffee",
+      "topics": [
+        "topic-coffee",
+        "topic-ai",
+        "topic-specialty"
+      ],
+      "brands": [],
+      "category": "coffee",
+      "published": "2026-12-08T06:50:00+00:00",
+      "time_ago": "3 giờ trước",
+      "summary": "Rising quality standards across specialty coffee mean hospitality now sets many cafés apart. Omakase is one of the formats at the front of this shift. The post Omakase is becoming the new frontier of hospitality in specialty coffee appeared first on Perfect Daily Grind.",
+      "sentiment": "neutral",
+      "keywords": [
+        "specialty",
+        "ai"
+      ],
+      "is_new": true,
+      "is_hot": true,
+      "is_ai": true,
+      "is_coffee": true,
+      "lang": "en"
+    },
+    {
+      "id": "370113a7",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source_name": "TechCrunch AI",
+      "source_key": "techcrunch",
+      "badge": "bloomberg",
+      "region": "region-global",
+      "tags": "source-techcrunch category-ai topic-ai region-global topic-delivery",
+      "topics": [
+        "topic-delivery",
+        "topic-ai"
+      ],
+      "brands": [],
+      "category": "ai",
+      "published": "2026-12-07T23:21:34+00:00",
+      "time_ago": "10 giờ trước",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "sentiment": "neutral",
+      "keywords": [
+        "delivery",
+        "ai"
+      ],
+      "is_new": true,
+      "is_hot": true,
+      "is_ai": true,
+      "is_coffee": false,
+      "lang": "en"
+    },
+    {
       "id": "c6fab0bb",
       "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
       "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
@@ -768,14 +855,14 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch topic-ai region-global category-ai",
+      "tags": "region-global category-ai topic-ai source-techcrunch",
       "topics": [
         "topic-ai"
       ],
       "brands": [],
       "category": "ai",
       "published": "2026-12-07T21:23:35+00:00",
-      "time_ago": "8 phút trước",
+      "time_ago": "12 giờ trước",
       "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
       "sentiment": "neutral",
       "keywords": [
@@ -795,7 +882,7 @@
       "source_key": "sprudge",
       "badge": "pdg",
       "region": "region-global",
-      "tags": "category-coffee topic-coffee region-global source-sprudge topic-newmenu",
+      "tags": "topic-newmenu region-global topic-coffee source-sprudge category-coffee",
       "topics": [
         "topic-coffee",
         "topic-newmenu"
@@ -803,7 +890,7 @@
       "brands": [],
       "category": "coffee",
       "published": "2026-12-07T21:04:19+00:00",
-      "time_ago": "25 phút trước",
+      "time_ago": "13 giờ trước",
       "summary": "This article is from the coffee website Sprudge at http://sprudge.com. This is the RSS feed version. The fan-favorite returns in December.",
       "sentiment": "positive",
       "keywords": [],
@@ -821,14 +908,14 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch topic-ai region-global category-ai",
+      "tags": "region-global category-ai topic-ai source-techcrunch",
       "topics": [
         "topic-ai"
       ],
       "brands": [],
       "category": "ai",
       "published": "2026-12-07T20:00:00+00:00",
-      "time_ago": "1 giờ trước",
+      "time_ago": "14 giờ trước",
       "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
       "sentiment": "neutral",
       "keywords": [
@@ -842,20 +929,20 @@
     },
     {
       "id": "8d834f8e",
-      "title": "Famed Los Angeles institution Roscoe’s Chicken ‘N Waffles suspends operation at all seven restaurants",
+      "title": "Famed Los Angeles institution Roscoe’s Chicken ‘N Waffles suspends operation at all six restaurants",
       "url": "https://www.nrn.com/family-dining/famed-los-angeles-institution-roscoe-s-chicken-n-waffles-suspends-operation-at-all-seven-restaurants",
       "source_name": "Nation's Restaurant News",
       "source_key": "nrn",
       "badge": "foodnavigator",
       "region": "region-americas",
-      "tags": "source-nrn topic-general category-fnb region-americas",
+      "tags": "topic-general source-nrn category-fnb region-americas",
       "topics": [
         "topic-general"
       ],
       "brands": [],
       "category": "fnb",
       "published": "2026-12-07T19:56:28+00:00",
-      "time_ago": "1 giờ trước",
+      "time_ago": "14 giờ trước",
       "summary": "The beloved soul food concept had become a destination for tourists and was a cultural touchstone.",
       "sentiment": "neutral",
       "keywords": [],
@@ -873,7 +960,7 @@
       "source_key": "theverge",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "brand-openai source-theverge topic-ai region-global category-ai",
+      "tags": "category-ai topic-ai region-global brand-openai source-theverge",
       "topics": [
         "topic-ai"
       ],
@@ -882,7 +969,7 @@
       ],
       "category": "ai",
       "published": "2026-12-07T18:26:12+00:00",
-      "time_ago": "3 giờ trước",
+      "time_ago": "15 giờ trước",
       "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, [&#8230;]",
       "sentiment": "neutral",
       "keywords": [
@@ -902,7 +989,7 @@
       "source_key": "nrn",
       "badge": "foodnavigator",
       "region": "region-americas",
-      "tags": "region-americas topic-delivery category-fnb source-nrn topic-expand",
+      "tags": "source-nrn category-fnb topic-expand topic-delivery region-americas",
       "topics": [
         "topic-expand",
         "topic-delivery"
@@ -910,7 +997,7 @@
       "brands": [],
       "category": "fnb",
       "published": "2026-12-07T17:43:32+00:00",
-      "time_ago": "3 giờ trước",
+      "time_ago": "16 giờ trước",
       "summary": "The expansion will bring drone delivery to millions of residents as the companies look to make it a part of everyday life.",
       "sentiment": "positive",
       "keywords": [
@@ -930,14 +1017,14 @@
       "source_key": "sprudge",
       "badge": "pdg",
       "region": "region-americas",
-      "tags": "category-coffee topic-coffee region-americas source-sprudge",
+      "tags": "source-sprudge topic-coffee region-americas category-coffee",
       "topics": [
         "topic-coffee"
       ],
       "brands": [],
       "category": "coffee",
       "published": "2026-12-07T17:34:30+00:00",
-      "time_ago": "3 giờ trước",
+      "time_ago": "16 giờ trước",
       "summary": "This article is from the coffee website Sprudge at http://sprudge.com. This is the RSS feed version. The schedules for Brewers Cup and Cup Tasters are set.",
       "sentiment": "neutral",
       "keywords": [],
@@ -955,14 +1042,14 @@
       "source_key": "nrn",
       "badge": "foodnavigator",
       "region": "region-americas",
-      "tags": "source-nrn topic-general category-fnb region-americas",
+      "tags": "topic-general source-nrn category-fnb region-americas",
       "topics": [
         "topic-general"
       ],
       "brands": [],
       "category": "fnb",
       "published": "2026-12-07T17:08:57+00:00",
-      "time_ago": "4 giờ trước",
+      "time_ago": "17 giờ trước",
       "summary": "Matt Kuscher’s latest project combines a restaurant with 10 apartments inside a restored 1926 building.",
       "sentiment": "neutral",
       "keywords": [],
@@ -980,7 +1067,7 @@
       "source_key": "dcn",
       "badge": "pdg",
       "region": "region-global",
-      "tags": "category-coffee topic-coffee region-global source-dcn topic-specialty",
+      "tags": "topic-specialty region-global topic-coffee source-dcn category-coffee",
       "topics": [
         "topic-coffee",
         "topic-specialty"
@@ -988,7 +1075,7 @@
       "brands": [],
       "category": "coffee",
       "published": "2026-12-07T16:48:44+00:00",
-      "time_ago": "4 giờ trước",
+      "time_ago": "17 giờ trước",
       "summary": "Researchers and coffee producers at a specialty coffee farm in Ecuador used genetic testing to investigate unexpected differences among plants grown from seeds sold as Sidra and Gesha, finding that...",
       "sentiment": "neutral",
       "keywords": [
@@ -1008,7 +1095,7 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch brand-openai topic-macro topic-ai region-global category-ai",
+      "tags": "source-techcrunch category-ai topic-ai topic-macro region-global brand-openai",
       "topics": [
         "topic-ai",
         "topic-macro"
@@ -1018,7 +1105,7 @@
       ],
       "category": "ai",
       "published": "2026-12-07T15:47:33+00:00",
-      "time_ago": "5 giờ trước",
+      "time_ago": "18 giờ trước",
       "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
       "sentiment": "neutral",
       "keywords": [
@@ -1039,14 +1126,14 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch topic-ai region-global category-ai",
+      "tags": "region-global category-ai topic-ai source-techcrunch",
       "topics": [
         "topic-ai"
       ],
       "brands": [],
       "category": "ai",
       "published": "2026-12-07T14:09:15+00:00",
-      "time_ago": "7 giờ trước",
+      "time_ago": "20 giờ trước",
       "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
       "sentiment": "neutral",
       "keywords": [
@@ -1066,14 +1153,14 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch region-global category-ai topic-newmenu",
+      "tags": "topic-newmenu region-global category-ai source-techcrunch",
       "topics": [
         "topic-newmenu"
       ],
       "brands": [],
       "category": "ai",
       "published": "2026-12-07T14:00:00+00:00",
-      "time_ago": "7 giờ trước",
+      "time_ago": "20 giờ trước",
       "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
       "sentiment": "positive",
       "keywords": [],
@@ -1091,7 +1178,7 @@
       "source_key": "dcn",
       "badge": "pdg",
       "region": "region-americas",
-      "tags": "category-coffee region-americas topic-ai topic-coffee source-dcn topic-specialty",
+      "tags": "topic-specialty topic-ai topic-coffee source-dcn region-americas category-coffee",
       "topics": [
         "topic-coffee",
         "topic-ai",
@@ -1100,7 +1187,7 @@
       "brands": [],
       "category": "coffee",
       "published": "2026-12-07T13:33:50+00:00",
-      "time_ago": "7 giờ trước",
+      "time_ago": "20 giờ trước",
       "summary": "A new specialty coffee company called Earnest Pursuit&#160;is proving its mettle with tin in New York City, selling freshly roasted coffees in fun, reusable containers. Each colorful, stackable tin holds...",
       "sentiment": "neutral",
       "keywords": [
@@ -1121,7 +1208,7 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch topic-ai region-global topic-funding category-ai",
+      "tags": "source-techcrunch category-ai topic-ai region-global topic-funding",
       "topics": [
         "topic-funding",
         "topic-ai"
@@ -1129,7 +1216,7 @@
       "brands": [],
       "category": "ai",
       "published": "2026-12-07T13:00:00+00:00",
-      "time_ago": "8 giờ trước",
+      "time_ago": "21 giờ trước",
       "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
       "sentiment": "neutral",
       "keywords": [
@@ -1149,14 +1236,14 @@
       "source_key": "theverge",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "topic-ai region-global source-theverge category-ai",
+      "tags": "region-global category-ai topic-ai source-theverge",
       "topics": [
         "topic-ai"
       ],
       "brands": [],
       "category": "ai",
       "published": "2026-12-07T12:30:00+00:00",
-      "time_ago": "9 giờ trước",
+      "time_ago": "21 giờ trước",
       "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [&#8230;]",
       "sentiment": "neutral",
       "keywords": [
@@ -1176,7 +1263,7 @@
       "source_key": "vnexpress",
       "badge": "vnexpress",
       "region": "region-vietnam",
-      "tags": "category-fnb region-vietnam topic-funding source-vnexpress topic-supply",
+      "tags": "category-fnb source-vnexpress topic-supply topic-funding region-vietnam",
       "topics": [
         "topic-funding",
         "topic-supply"
@@ -1184,7 +1271,7 @@
       "brands": [],
       "category": "fnb",
       "published": "2026-12-07T06:55:12+00:00",
-      "time_ago": "14 giờ trước",
+      "time_ago": "1 ngày trước",
       "summary": "Chứng khoán Mỹ giao dịch 23/5 (23 giờ, 5 ngày), tức xuyên đêm, giúp nhà đầu tư cá nhân phản ứng nhanh hơn với các diễn biến trên toàn cầu.",
       "sentiment": "neutral",
       "keywords": [],
@@ -1202,7 +1289,7 @@
       "source_key": "pdg",
       "badge": "pdg",
       "region": "region-global",
-      "tags": "category-coffee source-pdg topic-ai topic-coffee region-global",
+      "tags": "source-pdg topic-ai region-global topic-coffee category-coffee",
       "topics": [
         "topic-coffee",
         "topic-ai"
@@ -1210,7 +1297,7 @@
       "brands": [],
       "category": "coffee",
       "published": "2026-12-07T06:22:00+00:00",
-      "time_ago": "15 giờ trước",
+      "time_ago": "1 ngày trước",
       "summary": "For cafés considering in-house roasting, the best place to start is with the brand and the budget. From there, owners can choose a roaster that suits their space, secure consistent green coffee, and put simple systems in place. The post Where should cafés start with in-house roasting? appeared first on Perfect Daily Grind.",
       "sentiment": "neutral",
       "keywords": [
@@ -1230,7 +1317,7 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch topic-ai region-global topic-funding category-ai",
+      "tags": "source-techcrunch category-ai topic-ai region-global topic-funding",
       "topics": [
         "topic-funding",
         "topic-ai"
@@ -1238,7 +1325,7 @@
       "brands": [],
       "category": "ai",
       "published": "2026-12-06T21:42:49+00:00",
-      "time_ago": "23 giờ trước",
+      "time_ago": "1 ngày trước",
       "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
       "sentiment": "neutral",
       "keywords": [
@@ -1258,7 +1345,7 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch region-global category-ai topic-general",
+      "tags": "topic-general region-global category-ai source-techcrunch",
       "topics": [
         "topic-general"
       ],
@@ -1283,7 +1370,7 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch region-global category-ai topic-general",
+      "tags": "topic-general region-global category-ai source-techcrunch",
       "topics": [
         "topic-general"
       ],
@@ -1308,7 +1395,7 @@
       "source_key": "theverge",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "topic-ai region-global source-theverge category-ai",
+      "tags": "region-global category-ai topic-ai source-theverge",
       "topics": [
         "topic-ai"
       ],
@@ -1335,7 +1422,7 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch topic-ai region-global topic-funding category-ai",
+      "tags": "source-techcrunch category-ai topic-ai region-global topic-funding",
       "topics": [
         "topic-funding",
         "topic-ai"
@@ -1344,7 +1431,7 @@
       "category": "ai",
       "published": "2026-12-06T16:32:36+00:00",
       "time_ago": "1 ngày trước",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
       "sentiment": "neutral",
       "keywords": [
         "ai"
@@ -1363,7 +1450,7 @@
       "source_key": "theverge",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-theverge topic-ai region-global category-ai topic-newmenu",
+      "tags": "category-ai topic-ai topic-newmenu region-global source-theverge",
       "topics": [
         "topic-newmenu",
         "topic-ai"
@@ -1391,7 +1478,7 @@
       "source_key": "sprudge",
       "badge": "pdg",
       "region": "region-global",
-      "tags": "region-global topic-coffee category-coffee source-sprudge",
+      "tags": "source-sprudge region-global topic-coffee category-coffee",
       "topics": [
         "topic-coffee"
       ],
@@ -1416,7 +1503,7 @@
       "source_key": "vnexpress",
       "badge": "vnexpress",
       "region": "region-vietnam",
-      "tags": "topic-expand source-vnexpress region-vietnam category-fnb",
+      "tags": "source-vnexpress category-fnb topic-expand region-vietnam",
       "topics": [
         "topic-expand"
       ],
@@ -1434,32 +1521,6 @@
       "lang": "vi"
     },
     {
-      "id": "261c0cd2",
-      "title": "Warren Buffett: Mua nhà là một trong những khoản đầu tư tốt nhất",
-      "url": "https://vnexpress.net/warren-buffett-mua-nha-la-mot-trong-nhung-khoan-dau-tu-tot-nhat-5152929.html",
-      "source_name": "VnExpress Kinh doanh",
-      "source_key": "vnexpress",
-      "badge": "vnexpress",
-      "region": "region-vietnam",
-      "tags": "category-fnb region-vietnam topic-funding source-vnexpress topic-supply",
-      "topics": [
-        "topic-funding",
-        "topic-supply"
-      ],
-      "brands": [],
-      "category": "fnb",
-      "published": "2026-12-06T04:55:49+00:00",
-      "time_ago": "1 ngày trước",
-      "summary": "Tỷ phú đầu tư quá cố tin rằng sở hữu nhà là quyết định tài chính khôn ngoan, dù chưa chắc sinh lời nhiều nhất.",
-      "sentiment": "neutral",
-      "keywords": [],
-      "is_new": true,
-      "is_hot": true,
-      "is_ai": false,
-      "is_coffee": false,
-      "lang": "vi"
-    },
-    {
       "id": "bb6b2ee2",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
@@ -1467,14 +1528,14 @@
       "source_key": "theverge",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "topic-ai region-global source-theverge category-ai",
+      "tags": "region-global category-ai topic-ai source-theverge",
       "topics": [
         "topic-ai"
       ],
       "brands": [],
       "category": "ai",
       "published": "2026-12-05T22:46:47+00:00",
-      "time_ago": "1 ngày trước",
+      "time_ago": "2 ngày trước",
       "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
       "sentiment": "positive",
       "keywords": [
@@ -1494,7 +1555,7 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch brand-openai topic-macro topic-ai brand-claude region-global category-ai",
+      "tags": "source-techcrunch category-ai topic-ai topic-macro region-global brand-openai brand-claude",
       "topics": [
         "topic-ai",
         "topic-macro"
@@ -1525,7 +1586,7 @@
       "source_key": "theverge",
       "badge": "bloomberg",
       "region": "region-americas",
-      "tags": "brand-openai source-theverge region-americas topic-ai brand-claude category-ai",
+      "tags": "category-ai topic-ai brand-openai source-theverge brand-claude region-americas",
       "topics": [
         "topic-ai"
       ],
@@ -1555,7 +1616,7 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch topic-ai region-global category-ai",
+      "tags": "region-global category-ai topic-ai source-techcrunch",
       "topics": [
         "topic-ai"
       ],
@@ -1582,7 +1643,7 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch topic-ai region-global category-ai",
+      "tags": "region-global category-ai topic-ai source-techcrunch",
       "topics": [
         "topic-ai"
       ],
@@ -1609,7 +1670,7 @@
       "source_key": "theverge",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "topic-ai region-global source-theverge category-ai",
+      "tags": "region-global category-ai topic-ai source-theverge",
       "topics": [
         "topic-ai"
       ],
@@ -1636,7 +1697,7 @@
       "source_key": "sprudge",
       "badge": "pdg",
       "region": "region-global",
-      "tags": "category-coffee topic-price topic-ai topic-coffee region-global source-sprudge topic-supply",
+      "tags": "topic-supply topic-ai region-global topic-coffee source-sprudge topic-price category-coffee",
       "topics": [
         "topic-coffee",
         "topic-price",
@@ -1667,7 +1728,7 @@
       "source_key": "vnexpress",
       "badge": "vnexpress",
       "region": "region-vietnam",
-      "tags": "category-fnb region-vietnam source-vnexpress topic-supply topic-newmenu",
+      "tags": "category-fnb topic-newmenu source-vnexpress topic-supply region-vietnam",
       "topics": [
         "topic-newmenu",
         "topic-supply"
@@ -1675,7 +1736,7 @@
       "brands": [],
       "category": "fnb",
       "published": "2026-12-05T09:30:00+00:00",
-      "time_ago": "2 ngày trước",
+      "time_ago": "3 ngày trước",
       "summary": "Phiên bản 2027 được VinFast làm mới thiết kế ngoại thất, thay đổi cách bố trí khoang lái và bổ sung nhiều tiện nghi.",
       "sentiment": "positive",
       "keywords": [],
@@ -1693,14 +1754,14 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch topic-ai region-global category-ai",
+      "tags": "region-global category-ai topic-ai source-techcrunch",
       "topics": [
         "topic-ai"
       ],
       "brands": [],
       "category": "ai",
       "published": "2026-12-05T01:29:08+00:00",
-      "time_ago": "2 ngày trước",
+      "time_ago": "3 ngày trước",
       "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
       "sentiment": "neutral",
       "keywords": [
@@ -1720,7 +1781,7 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch brand-openai topic-ai region-global category-ai",
+      "tags": "source-techcrunch category-ai topic-ai region-global brand-openai",
       "topics": [
         "topic-ai"
       ],
@@ -1729,7 +1790,7 @@
       ],
       "category": "ai",
       "published": "2026-12-05T00:14:47+00:00",
-      "time_ago": "2 ngày trước",
+      "time_ago": "3 ngày trước",
       "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
       "sentiment": "positive",
       "keywords": [
@@ -1749,14 +1810,14 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch region-global category-ai topic-general",
+      "tags": "topic-general region-global category-ai source-techcrunch",
       "topics": [
         "topic-general"
       ],
       "brands": [],
       "category": "ai",
       "published": "2026-12-04T22:07:35+00:00",
-      "time_ago": "2 ngày trước",
+      "time_ago": "3 ngày trước",
       "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
       "sentiment": "neutral",
       "keywords": [],
@@ -1774,14 +1835,14 @@
       "source_key": "nrn",
       "badge": "foodnavigator",
       "region": "region-americas",
-      "tags": "source-nrn topic-ai category-fnb region-americas",
+      "tags": "source-nrn category-fnb region-americas topic-ai",
       "topics": [
         "topic-ai"
       ],
       "brands": [],
       "category": "fnb",
       "published": "2026-12-04T21:54:30+00:00",
-      "time_ago": "2 ngày trước",
+      "time_ago": "3 ngày trước",
       "summary": "Meherwan Irani was a car salesman and real estate agent before he decided to open his first restaurant, which became an award-winning institution.",
       "sentiment": "neutral",
       "keywords": [
@@ -1801,7 +1862,7 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch brand-openai topic-ai region-global category-ai",
+      "tags": "source-techcrunch category-ai topic-ai region-global brand-openai",
       "topics": [
         "topic-ai"
       ],
@@ -1830,7 +1891,7 @@
       "source_key": "nrn",
       "badge": "foodnavigator",
       "region": "region-americas",
-      "tags": "region-americas topic-ai category-fnb source-nrn topic-wine",
+      "tags": "source-nrn category-fnb topic-ai topic-wine region-americas",
       "topics": [
         "topic-wine",
         "topic-ai"
@@ -1858,7 +1919,7 @@
       "source_key": "nrn",
       "badge": "foodnavigator",
       "region": "region-americas",
-      "tags": "topic-qsr region-americas topic-macro topic-ai category-fnb source-nrn",
+      "tags": "source-nrn category-fnb topic-ai topic-macro topic-qsr region-americas",
       "topics": [
         "topic-qsr",
         "topic-ai",
@@ -1887,7 +1948,7 @@
       "source_key": "sprudge",
       "badge": "pdg",
       "region": "region-global",
-      "tags": "category-coffee topic-ai topic-coffee region-global source-sprudge topic-newmenu",
+      "tags": "topic-ai topic-newmenu region-global topic-coffee source-sprudge category-coffee",
       "topics": [
         "topic-coffee",
         "topic-newmenu",
@@ -1916,7 +1977,7 @@
       "source_key": "nrn",
       "badge": "foodnavigator",
       "region": "region-americas",
-      "tags": "region-americas topic-macro category-fnb source-nrn topic-newmenu",
+      "tags": "source-nrn category-fnb topic-macro topic-newmenu region-americas",
       "topics": [
         "topic-newmenu",
         "topic-macro"
@@ -1942,7 +2003,7 @@
       "source_key": "techcrunch",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-techcrunch region-global category-ai topic-general",
+      "tags": "topic-general region-global category-ai source-techcrunch",
       "topics": [
         "topic-general"
       ],
@@ -1967,7 +2028,7 @@
       "source_key": "theverge",
       "badge": "bloomberg",
       "region": "region-global",
-      "tags": "source-theverge topic-ai region-global category-ai topic-brunch",
+      "tags": "category-ai topic-ai region-global source-theverge topic-brunch",
       "topics": [
         "topic-brunch",
         "topic-ai"
@@ -1995,7 +2056,7 @@
       "source_key": "nrn",
       "badge": "foodnavigator",
       "region": "region-americas",
-      "tags": "region-americas topic-ai category-fnb source-nrn topic-expand",
+      "tags": "source-nrn category-fnb topic-expand topic-ai region-americas",
       "topics": [
         "topic-expand",
         "topic-ai"
@@ -2023,7 +2084,7 @@
       "source_key": "nrn",
       "badge": "foodnavigator",
       "region": "region-americas",
-      "tags": "source-nrn topic-general category-fnb region-americas",
+      "tags": "topic-general source-nrn category-fnb region-americas",
       "topics": [
         "topic-general"
       ],
@@ -2048,7 +2109,7 @@
       "source_key": "nrn",
       "badge": "foodnavigator",
       "region": "region-americas",
-      "tags": "region-americas category-fnb source-nrn brand-starbucks topic-supply",
+      "tags": "source-nrn category-fnb topic-supply region-americas brand-starbucks",
       "topics": [
         "topic-supply"
       ],
@@ -2075,7 +2136,7 @@
       "source_key": "sprudge",
       "badge": "pdg",
       "region": "region-global",
-      "tags": "region-global topic-coffee category-coffee source-sprudge",
+      "tags": "source-sprudge region-global topic-coffee category-coffee",
       "topics": [
         "topic-coffee"
       ],
@@ -2090,59 +2151,6 @@
       "is_hot": true,
       "is_ai": false,
       "is_coffee": true,
-      "lang": "en"
-    },
-    {
-      "id": "8a46c52c",
-      "title": "Researchers Explore Coffee Cherry Yeasts for Probiotic Applications",
-      "url": "https://dailycoffeenews.com/2026/12/04/researchers-explore-coffee-cherry-yeasts-for-probiotic-applications/",
-      "source_name": "Daily Coffee News",
-      "source_key": "dcn",
-      "badge": "pdg",
-      "region": "region-global",
-      "tags": "category-coffee topic-price topic-coffee region-global source-dcn",
-      "topics": [
-        "topic-coffee",
-        "topic-price"
-      ],
-      "brands": [],
-      "category": "coffee",
-      "published": "2026-12-04T14:42:33+00:00",
-      "time_ago": "3 ngày trước",
-      "summary": "Coffee cherries may hold untapped potential as a source of probiotic ingredients, according to a new study from Ecuador. In laboratory tests, naturally occurring yeasts from fermented coffee cherries survived...",
-      "sentiment": "neutral",
-      "keywords": [],
-      "is_new": true,
-      "is_hot": true,
-      "is_ai": false,
-      "is_coffee": true,
-      "lang": "en"
-    },
-    {
-      "id": "277f68ff",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "source_name": "The Verge AI",
-      "source_key": "theverge",
-      "badge": "bloomberg",
-      "region": "region-global",
-      "tags": "topic-ai region-global source-theverge category-ai",
-      "topics": [
-        "topic-ai"
-      ],
-      "brands": [],
-      "category": "ai",
-      "published": "2026-12-04T13:57:34+00:00",
-      "time_ago": "3 ngày trước",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
-      "sentiment": "neutral",
-      "keywords": [
-        "ai"
-      ],
-      "is_new": true,
-      "is_hot": true,
-      "is_ai": true,
-      "is_coffee": false,
       "lang": "en"
     }
   ]
