@@ -1,76 +1,69 @@
 {
-  "updated": "2026-12-09T10:12:52.189195+00:00",
+  "updated": "2026-12-10T02:36:34.216359+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 74,
+  "articles_24h": 70,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 46,
-      "count_24h": 41,
+      "count": 45,
+      "count_24h": 39,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
       "count": 16,
-      "count_24h": 16,
+      "count_24h": 15,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
       "count": 10,
-      "count_24h": 8,
+      "count_24h": 9,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
       "count": 7,
-      "count_24h": 7,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-supply",
-      "label": "#ChuỗiCungỨng",
-      "count": 7,
-      "count_24h": 7,
+      "count_24h": 6,
       "trend": "hot"
     },
     {
       "tag": "topic-qsr",
       "label": "#QSR",
       "count": 6,
-      "count_24h": 5,
+      "count_24h": 4,
+      "trend": "hot"
+    },
+    {
+      "tag": "topic-supply",
+      "label": "#ChuỗiCungỨng",
+      "count": 5,
+      "count_24h": 4,
       "trend": "hot"
     },
     {
       "tag": "topic-macro",
       "label": "#KinhTếVĩMô",
-      "count": 6,
-      "count_24h": 6,
+      "count": 4,
+      "count_24h": 3,
       "trend": "hot"
-    },
-    {
-      "tag": "topic-delivery",
-      "label": "#FoodDelivery",
-      "count": 3,
-      "count_24h": 2,
-      "trend": "up"
     }
   ],
   "trending_brands": [
     {
-      "tag": "brand-claude",
-      "name": "Claude/Anthropic",
+      "tag": "brand-openai",
+      "name": "ChatGPT/OpenAI",
       "count": 2,
       "trend": "up"
     },
     {
-      "tag": "brand-openai",
-      "name": "ChatGPT/OpenAI",
+      "tag": "brand-claude",
+      "name": "Claude/Anthropic",
       "count": 2,
       "trend": "up"
     },
@@ -81,48 +74,50 @@
       "trend": "up"
     },
     {
-      "tag": "brand-stumptown",
-      "name": "brand-stumptown",
-      "count": 1,
-      "trend": "up"
-    },
-    {
-      "tag": "brand-arabica",
-      "name": "brand-arabica",
+      "tag": "brand-mcdonalds",
+      "name": "McDonald's",
       "count": 1,
       "trend": "up"
     }
   ],
   "sentiment": {
-    "positive": 16,
-    "negative": 8,
-    "neutral": 56,
-    "score": 10,
+    "positive": 14,
+    "negative": 12,
+    "neutral": 54,
+    "score": 2,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 45
-    },
-    {
-      "word": "delivery",
-      "count": 3
+      "count": 44
     },
     {
       "word": "gọi vốn",
       "count": 2
     },
     {
+      "word": "chatgpt",
+      "count": 2
+    },
+    {
+      "word": "funding",
+      "count": 2
+    },
+    {
       "word": "claude",
+      "count": 2
+    },
+    {
+      "word": "specialty",
       "count": 2
     }
   ],
   "coffee_trends": {
     "total_articles": 10,
-    "price_direction": "stable",
+    "price_direction": "down",
     "price_up_signals": 1,
-    "price_down_signals": 1,
+    "price_down_signals": 2,
     "top_articles": [
       {
         "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
@@ -137,62 +132,62 @@
         "time": "0 phút trước"
       },
       {
-        "title": "From harvest to arrival: A roaster’s guide to planning green coffee inventory",
-        "url": "https://perfectdailygrind.com/2026/12/roaster-guide-planning-green-coffee-inventory/",
-        "source": "Perfect Daily Grind",
-        "time": "3 giờ trước"
+        "title": "Mr. Espresso Expands Ambassador Program With TCHO Chocolate’s Chief Chocolate Maker Brad Kintzer",
+        "url": "https://sprudge.com/mr-espresso-expands-ambassador-program-with-tcho-chocolates-chief-chocolate-maker-brad-kintzer-1765138.html",
+        "source": "Sprudge Coffee",
+        "time": "7 giờ trước"
       },
       {
-        "title": "The Ultimate Sprudge Holiday Coffee Gift Guide For 2026",
-        "url": "https://sprudge.com/the-ultimate-sprudge-holiday-coffee-gift-guide-for-2026-1639941.html",
-        "source": "Sprudge Coffee",
-        "time": "14 giờ trước"
+        "title": "Post-Brew Decaffeination Startup Caffree Lands $6 Million",
+        "url": "https://dailycoffeenews.com/2026/12/09/post-brew-decaffeination-startup-caffree-lands-6-million/",
+        "source": "Daily Coffee News",
+        "time": "9 giờ trước"
       },
       {
-        "title": "The Stumptown Music Hall Opens In Portland Next Year",
-        "url": "https://sprudge.com/the-stumptown-music-hall-opens-in-portland-next-year-1757109.html",
-        "source": "Sprudge Coffee",
-        "time": "15 giờ trước"
+        "title": "The Hidden Costs of Experimental Processing: Who Pays When Innovation Fails?",
+        "url": "https://dailycoffeenews.com/2026/12/09/the-hidden-costs-of-experimental-processing-who-pays-when-innovation-fails/",
+        "source": "Daily Coffee News",
+        "time": "12 giờ trước"
       }
     ],
     "consumer_demand": "high",
-    "insight": "📊 Giá cà phê đang ổn định (tăng 1 · giảm 1 tín hiệu). Duy trì chiến lược nhập hàng hiện tại."
+    "insight": "✅ Tín hiệu giảm giá xuất hiện (2 tín hiệu). Có thể chờ thêm trước khi nhập hàng số lượng lớn."
   },
   "ai_trends": {
-    "total_articles": 51,
+    "total_articles": 50,
     "top_articles": [
       {
-        "title": "South Korea, Taiwan rocket startups eye Japan's Hokkaido for launches",
-        "url": "https://asia.nikkei.com/business/aerospace-defense-industries/south-korea-taiwan-rocket-startups-eye-japan-s-hokkaido-for-launches",
+        "title": "US, Chinese AI models commit fraud to hit targets in business simulation",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-chinese-ai-models-commit-fraud-to-hit-targets-in-business-simulation",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Thailand's Bill Heinecke places big bet on wellness at Minor International",
-        "url": "https://asia.nikkei.com/business/business-asia/thailand-s-bill-heinecke-places-big-bet-on-wellness-at-minor-international",
+        "title": "Japan drone supply chain takes root in nation's automaking hub",
+        "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-drone-supply-chain-takes-root-in-nation-s-automaking-hub",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "ADB revises up growth forecasts for Vietnam, Thailand, Indonesia",
-        "url": "https://asia.nikkei.com/economy/adb-revises-up-growth-forecasts-for-vietnam-thailand-indonesia",
+        "title": "US-focused Japan family office eyes AI, consumer investments at home",
+        "url": "https://asia.nikkei.com/business/markets/wealth-management/us-focused-japan-family-office-eyes-ai-consumer-investments-at-home",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Indian schools, training companies rush to meet demand for AI skills",
-        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/indian-schools-training-companies-rush-to-meet-demand-for-ai-skills",
+        "title": "Yen hits 4-month low against dollar after Fed rate hike",
+        "url": "https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Samsung makes its biggest AI bet with data center cooling deal",
-        "url": "https://asia.nikkei.com/business/business-deals/samsung-makes-its-biggest-ai-bet-with-data-center-cooling-deal",
+        "title": "Japan's Kirin, Mercari hit by leak of AI chats from US platform Notion",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-kirin-mercari-hit-by-leak-of-ai-chats-from-us-platform-notion",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 51 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 50 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
@@ -212,14 +207,14 @@
     },
     "dairy": {
       "direction": "stable",
-      "count": 2,
+      "count": 1,
       "signal": "➡️ Ổn định"
     }
   },
   "regional_breakdown": {
-    "region-sea": 17,
-    "region-vietnam": 16,
-    "region-americas": 17,
-    "region-global": 30
+    "region-sea": 19,
+    "region-americas": 12,
+    "region-vietnam": 17,
+    "region-global": 32
   }
 }
