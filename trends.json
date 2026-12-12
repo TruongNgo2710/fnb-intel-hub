@@ -1,41 +1,48 @@
 {
-  "updated": "2026-12-12T05:23:44.586759+00:00",
+  "updated": "2026-12-12T23:47:42.007408+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 58,
+  "articles_24h": 42,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 34,
-      "count_24h": 19,
+      "count": 33,
+      "count_24h": 13,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
       "count": 11,
-      "count_24h": 10,
+      "count_24h": 7,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
       "count": 10,
-      "count_24h": 8,
+      "count_24h": 3,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
-      "count": 6,
-      "count_24h": 6,
+      "count": 5,
+      "count_24h": 4,
       "trend": "hot"
     },
     {
       "tag": "topic-qsr",
       "label": "#QSR",
-      "count": 6,
+      "count": 4,
+      "count_24h": 0,
+      "trend": "stable"
+    },
+    {
+      "tag": "topic-supply",
+      "label": "#ChuỗiCungỨng",
+      "count": 4,
       "count_24h": 3,
       "trend": "hot"
     },
@@ -49,23 +56,9 @@
     {
       "tag": "topic-brunch",
       "label": "#Brunch",
-      "count": 2,
-      "count_24h": 1,
-      "trend": "up"
-    },
-    {
-      "tag": "topic-macro",
-      "label": "#KinhTếVĩMô",
-      "count": 2,
-      "count_24h": 1,
-      "trend": "up"
-    },
-    {
-      "tag": "topic-supply",
-      "label": "#ChuỗiCungỨng",
-      "count": 2,
-      "count_24h": 2,
-      "trend": "up"
+      "count": 1,
+      "count_24h": 0,
+      "trend": "stable"
     },
     {
       "tag": "topic-plantbased",
@@ -73,12 +66,25 @@
       "count": 1,
       "count_24h": 0,
       "trend": "stable"
+    },
+    {
+      "tag": "topic-macro",
+      "label": "#KinhTếVĩMô",
+      "count": 1,
+      "count_24h": 1,
+      "trend": "up"
     }
   ],
   "trending_brands": [
     {
       "tag": "brand-openai",
       "name": "ChatGPT/OpenAI",
+      "count": 5,
+      "trend": "hot"
+    },
+    {
+      "tag": "brand-claude",
+      "name": "Claude/Anthropic",
       "count": 2,
       "trend": "up"
     },
@@ -87,37 +93,19 @@
       "name": "Highlands Coffee",
       "count": 1,
       "trend": "up"
-    },
-    {
-      "tag": "brand-starbucks",
-      "name": "Starbucks",
-      "count": 1,
-      "trend": "up"
-    },
-    {
-      "tag": "brand-claude",
-      "name": "Claude/Anthropic",
-      "count": 1,
-      "trend": "up"
-    },
-    {
-      "tag": "brand-mcdonalds",
-      "name": "McDonald's",
-      "count": 1,
-      "trend": "up"
     }
   ],
   "sentiment": {
-    "positive": 17,
-    "negative": 9,
-    "neutral": 54,
-    "score": 10,
+    "positive": 16,
+    "negative": 11,
+    "neutral": 53,
+    "score": 6,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 34
+      "count": 33
     },
     {
       "word": "delivery",
@@ -125,6 +113,10 @@
     },
     {
       "word": "gọi vốn",
+      "count": 2
+    },
+    {
+      "word": "chatgpt",
       "count": 2
     }
   ],
@@ -147,22 +139,22 @@
         "time": "0 phút trước"
       },
       {
+        "title": "It’s Beginning To Look A Lot Like Gear-mas",
+        "url": "https://sprudge.com/its-beginning-to-look-a-lot-like-gear-mas-1772315.html",
+        "source": "Sprudge Coffee",
+        "time": "10 giờ trước"
+      },
+      {
         "title": "Giá đầu vào giảm, nhiều hàng quán vẫn tăng giá",
         "url": "https://vnexpress.net/gia-dau-vao-giam-nhieu-hang-quan-van-tang-gia-5154181.html",
         "source": "VnExpress Kinh doanh",
-        "time": "7 giờ trước"
+        "time": "1 ngày trước"
       },
       {
         "title": "Menu Tracker: New items from Taco Bell, Paris Baguette, and Kura Sushi",
         "url": "https://www.nrn.com/menu-trends/menu-tracker-new-items-from-taco-bell-paris-baguette-and-kura-sushi",
         "source": "Nation's Restaurant News",
-        "time": "13 giờ trước"
-      },
-      {
-        "title": "No One Should Cup 60 Holiday Coffees (But We Did) On The Coffee Sprudgecast",
-        "url": "https://sprudge.com/no-one-should-cup-60-holiday-coffees-but-we-did-on-the-coffee-sprudgecast-1768496.html",
-        "source": "Sprudge Coffee",
-        "time": "14 giờ trước"
+        "time": "1 ngày trước"
       }
     ],
     "consumer_demand": "high",
@@ -172,32 +164,32 @@
     "total_articles": 39,
     "top_articles": [
       {
-        "title": "Changi Airport data breach raises risks beyond flight operations",
-        "url": "https://asia.nikkei.com/business/transportation/changi-airport-data-breach-raises-risks-beyond-flight-operations",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "Indonesia's Agriculture Minister Amran Sulaiman sworn in as new VP",
-        "url": "https://asia.nikkei.com/politics/indonesia-s-agriculture-minister-amran-sulaiman-sworn-in-as-new-vp",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
         "title": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
         "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
-        "url": "https://cafebiz.vn/on-ao-thuong-hieu-vi-sao-thuy-minh-binh-than-tu-bo-have-a-sip-con-chu-leninn-coffee-thi-khong-176260615074705921.chn",
-        "source": "CafeBiz Startup",
+        "title": "Takaichi's use of conspiracy YouTuber raises questions over democracy",
+        "url": "https://asia.nikkei.com/spotlight/comment/takaichi-s-use-of-conspiracy-youtuber-raises-questions-over-democracy",
+        "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Chàng trai 26 tuổi đứng sau cơn sốt 'chùa online': Đang thất nghiệp, không hề có kinh nghiệm lập trình, chỉ mất 30 phút để ra bản thử đầu tiên nhờ AI",
-        "url": "https://cafebiz.vn/chang-trai-26-tuoi-dung-sau-con-sot-chua-online-dang-that-nghiep-khong-he-co-kinh-nghiem-lap-trinh-chi-mat-30-phut-de-ra-ban-thu-dau-tien-nho-ai-176261102194331826.chn",
+        "title": "Hong Kong activist investor files $2.7bn suit against ex-Nidec executives",
+        "url": "https://asia.nikkei.com/business/companies/hong-kong-activist-investor-files-2.7bn-suit-against-ex-nidec-executives",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "US-China AI safety talks falter under fresh chip export curbs",
+        "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
+        "url": "https://cafebiz.vn/on-ao-thuong-hieu-vi-sao-thuy-minh-binh-than-tu-bo-have-a-sip-con-chu-leninn-coffee-thi-khong-176260615074705921.chn",
         "source": "CafeBiz Startup",
         "time": "0 phút trước"
       }
@@ -216,9 +208,9 @@
       "signal": "Chưa đủ dữ liệu"
     },
     "sugar": {
-      "direction": "stable",
-      "count": 1,
-      "signal": "➡️ Ổn định"
+      "direction": "up",
+      "count": 3,
+      "signal": "⬆️ Tăng (1 tín hiệu)"
     },
     "dairy": {
       "direction": "stable",
@@ -227,10 +219,10 @@
     }
   },
   "regional_breakdown": {
-    "region-sea": 18,
-    "region-americas": 18,
+    "region-americas": 15,
+    "region-sea": 17,
     "region-europe": 1,
-    "region-vietnam": 16,
-    "region-global": 27
+    "region-vietnam": 19,
+    "region-global": 28
   }
 }
