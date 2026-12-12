@@ -1,68 +1,68 @@
 {
-  "updated": "2026-12-11T10:02:10.275832+00:00",
+  "updated": "2026-12-12T05:23:44.586759+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 65,
+  "articles_24h": 58,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 40,
-      "count_24h": 32,
+      "count": 34,
+      "count_24h": 19,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 13,
-      "count_24h": 11,
+      "count": 11,
+      "count_24h": 10,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
-      "count": 8,
-      "count_24h": 7,
+      "count": 10,
+      "count_24h": 8,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
-      "count": 7,
+      "count": 6,
       "count_24h": 6,
       "trend": "hot"
     },
     {
       "tag": "topic-qsr",
       "label": "#QSR",
-      "count": 7,
-      "count_24h": 5,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-supply",
-      "label": "#ChuỗiCungỨng",
-      "count": 5,
-      "count_24h": 4,
+      "count": 6,
+      "count_24h": 3,
       "trend": "hot"
     },
     {
       "tag": "topic-delivery",
       "label": "#FoodDelivery",
-      "count": 2,
-      "count_24h": 2,
+      "count": 3,
+      "count_24h": 1,
       "trend": "up"
     },
     {
       "tag": "topic-brunch",
       "label": "#Brunch",
       "count": 2,
-      "count_24h": 2,
+      "count_24h": 1,
       "trend": "up"
     },
     {
       "tag": "topic-macro",
       "label": "#KinhTếVĩMô",
+      "count": 2,
+      "count_24h": 1,
+      "trend": "up"
+    },
+    {
+      "tag": "topic-supply",
+      "label": "#ChuỗiCungỨng",
       "count": 2,
       "count_24h": 2,
       "trend": "up"
@@ -71,26 +71,14 @@
       "tag": "topic-plantbased",
       "label": "#PlantBased",
       "count": 1,
-      "count_24h": 1,
-      "trend": "up"
+      "count_24h": 0,
+      "trend": "stable"
     }
   ],
   "trending_brands": [
     {
-      "tag": "brand-claude",
-      "name": "Claude/Anthropic",
-      "count": 3,
-      "trend": "hot"
-    },
-    {
       "tag": "brand-openai",
       "name": "ChatGPT/OpenAI",
-      "count": 2,
-      "trend": "up"
-    },
-    {
-      "tag": "brand-mcdonalds",
-      "name": "McDonald's",
       "count": 2,
       "trend": "up"
     },
@@ -99,39 +87,49 @@
       "name": "Highlands Coffee",
       "count": 1,
       "trend": "up"
+    },
+    {
+      "tag": "brand-starbucks",
+      "name": "Starbucks",
+      "count": 1,
+      "trend": "up"
+    },
+    {
+      "tag": "brand-claude",
+      "name": "Claude/Anthropic",
+      "count": 1,
+      "trend": "up"
+    },
+    {
+      "tag": "brand-mcdonalds",
+      "name": "McDonald's",
+      "count": 1,
+      "trend": "up"
     }
   ],
   "sentiment": {
     "positive": 17,
-    "negative": 10,
-    "neutral": 53,
-    "score": 9,
+    "negative": 9,
+    "neutral": 54,
+    "score": 10,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 40
+      "count": 34
     },
     {
-      "word": "funding",
+      "word": "delivery",
       "count": 3
     },
     {
       "word": "gọi vốn",
       "count": 2
-    },
-    {
-      "word": "chatgpt",
-      "count": 2
-    },
-    {
-      "word": "delivery",
-      "count": 2
     }
   ],
   "coffee_trends": {
-    "total_articles": 8,
+    "total_articles": 10,
     "price_direction": "up",
     "price_up_signals": 3,
     "price_down_signals": 1,
@@ -149,48 +147,30 @@
         "time": "0 phút trước"
       },
       {
-        "title": "Bài toán thoát mác nguyên liệu giá rẻ của cà phê Robusta Việt",
-        "url": "https://vnexpress.net/bai-toan-thoat-mac-nguyen-lieu-gia-re-cua-ca-phe-robusta-viet-5154737.html",
+        "title": "Giá đầu vào giảm, nhiều hàng quán vẫn tăng giá",
+        "url": "https://vnexpress.net/gia-dau-vao-giam-nhieu-hang-quan-van-tang-gia-5154181.html",
         "source": "VnExpress Kinh doanh",
-        "time": "6 giờ trước"
+        "time": "7 giờ trước"
       },
       {
-        "title": "Acaia Introduces Onyx, A Precision Coffee Scale For Every Stage Of The Brew",
-        "url": "https://sprudge.com/acaia-introduces-onyx-a-precision-coffee-scale-for-every-stage-of-the-brew-1768874.html",
-        "source": "Sprudge Coffee",
+        "title": "Menu Tracker: New items from Taco Bell, Paris Baguette, and Kura Sushi",
+        "url": "https://www.nrn.com/menu-trends/menu-tracker-new-items-from-taco-bell-paris-baguette-and-kura-sushi",
+        "source": "Nation's Restaurant News",
         "time": "13 giờ trước"
       },
       {
-        "title": "Seoul Is Collecting Used Coffee Grounds From Local Coffee Shops",
-        "url": "https://sprudge.com/seoul-is-collecting-used-coffee-grounds-from-local-coffee-shops-1762335.html",
+        "title": "No One Should Cup 60 Holiday Coffees (But We Did) On The Coffee Sprudgecast",
+        "url": "https://sprudge.com/no-one-should-cup-60-holiday-coffees-but-we-did-on-the-coffee-sprudgecast-1768496.html",
         "source": "Sprudge Coffee",
-        "time": "13 giờ trước"
+        "time": "14 giờ trước"
       }
     ],
     "consumer_demand": "high",
     "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (3 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 46,
+    "total_articles": 39,
     "top_articles": [
-      {
-        "title": "EU aims new trade tools at China as critics doubt effectiveness",
-        "url": "https://asia.nikkei.com/economy/trade/eu-aims-new-trade-tools-at-china-as-critics-doubt-effectiveness",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "Asian stocks, currencies fall amid Fed hawkishness, AI concerns",
-        "url": "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "Editor's Choice: In the age of AI, human intelligence matters most",
-        "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-in-the-age-of-ai-human-intelligence-matters-most",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Changi Airport data breach raises risks beyond flight operations",
         "url": "https://asia.nikkei.com/business/transportation/changi-airport-data-breach-raises-risks-beyond-flight-operations",
@@ -198,13 +178,31 @@
         "time": "0 phút trước"
       },
       {
-        "title": "Indonesia's top assembly names Agriculture Minister Sulaiman as new VP",
-        "url": "https://asia.nikkei.com/politics/indonesia-s-top-assembly-names-agriculture-minister-sulaiman-as-new-vp",
+        "title": "Indonesia's Agriculture Minister Amran Sulaiman sworn in as new VP",
+        "url": "https://asia.nikkei.com/politics/indonesia-s-agriculture-minister-amran-sulaiman-sworn-in-as-new-vp",
         "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
+        "url": "https://cafebiz.vn/on-ao-thuong-hieu-vi-sao-thuy-minh-binh-than-tu-bo-have-a-sip-con-chu-leninn-coffee-thi-khong-176260615074705921.chn",
+        "source": "CafeBiz Startup",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Chàng trai 26 tuổi đứng sau cơn sốt 'chùa online': Đang thất nghiệp, không hề có kinh nghiệm lập trình, chỉ mất 30 phút để ra bản thử đầu tiên nhờ AI",
+        "url": "https://cafebiz.vn/chang-trai-26-tuoi-dung-sau-con-sot-chua-online-dang-that-nghiep-khong-he-co-kinh-nghiem-lap-trinh-chi-mat-30-phut-de-ra-ban-thu-dau-tien-nho-ai-176261102194331826.chn",
+        "source": "CafeBiz Startup",
         "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 46 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 39 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
@@ -219,7 +217,7 @@
     },
     "sugar": {
       "direction": "stable",
-      "count": 2,
+      "count": 1,
       "signal": "➡️ Ổn định"
     },
     "dairy": {
@@ -229,10 +227,10 @@
     }
   },
   "regional_breakdown": {
-    "region-sea": 19,
+    "region-sea": 18,
+    "region-americas": 18,
     "region-europe": 1,
-    "region-vietnam": 17,
-    "region-global": 28,
-    "region-americas": 15
+    "region-vietnam": 16,
+    "region-global": 27
   }
 }
