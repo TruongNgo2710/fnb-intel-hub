@@ -1,48 +1,41 @@
 {
-  "updated": "2026-12-12T23:47:42.007408+00:00",
+  "updated": "2026-12-13T12:08:37.405463+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 42,
+  "articles_24h": 35,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 33,
-      "count_24h": 13,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-funding",
-      "label": "#GọiVốn",
-      "count": 11,
-      "count_24h": 7,
+      "count": 38,
+      "count_24h": 12,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
-      "count": 10,
+      "count": 11,
       "count_24h": 3,
       "trend": "hot"
     },
     {
-      "tag": "topic-price",
-      "label": "#GiáNguyênLiệu",
-      "count": 5,
-      "count_24h": 4,
+      "tag": "topic-funding",
+      "label": "#GọiVốn",
+      "count": 9,
+      "count_24h": 6,
       "trend": "hot"
     },
     {
       "tag": "topic-qsr",
       "label": "#QSR",
-      "count": 4,
+      "count": 7,
       "count_24h": 0,
       "trend": "stable"
     },
     {
-      "tag": "topic-supply",
-      "label": "#ChuỗiCungỨng",
-      "count": 4,
+      "tag": "topic-price",
+      "label": "#GiáNguyênLiệu",
+      "count": 3,
       "count_24h": 3,
       "trend": "hot"
     },
@@ -50,12 +43,19 @@
       "tag": "topic-delivery",
       "label": "#FoodDelivery",
       "count": 3,
-      "count_24h": 1,
+      "count_24h": 0,
+      "trend": "stable"
+    },
+    {
+      "tag": "topic-supply",
+      "label": "#ChuỗiCungỨng",
+      "count": 2,
+      "count_24h": 2,
       "trend": "up"
     },
     {
-      "tag": "topic-brunch",
-      "label": "#Brunch",
+      "tag": "topic-wine",
+      "label": "#Wine&Beer",
       "count": 1,
       "count_24h": 0,
       "trend": "stable"
@@ -85,27 +85,33 @@
     {
       "tag": "brand-claude",
       "name": "Claude/Anthropic",
-      "count": 2,
-      "trend": "up"
+      "count": 3,
+      "trend": "hot"
     },
     {
       "tag": "brand-highlands",
       "name": "Highlands Coffee",
       "count": 1,
       "trend": "up"
+    },
+    {
+      "tag": "brand-mcdonalds",
+      "name": "McDonald's",
+      "count": 1,
+      "trend": "up"
     }
   ],
   "sentiment": {
-    "positive": 16,
+    "positive": 13,
     "negative": 11,
-    "neutral": 53,
-    "score": 6,
+    "neutral": 56,
+    "score": 2,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 33
+      "count": 38
     },
     {
       "word": "delivery",
@@ -121,10 +127,10 @@
     }
   ],
   "coffee_trends": {
-    "total_articles": 10,
+    "total_articles": 11,
     "price_direction": "up",
-    "price_up_signals": 3,
-    "price_down_signals": 1,
+    "price_up_signals": 2,
+    "price_down_signals": 0,
     "top_articles": [
       {
         "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
@@ -142,33 +148,27 @@
         "title": "It’s Beginning To Look A Lot Like Gear-mas",
         "url": "https://sprudge.com/its-beginning-to-look-a-lot-like-gear-mas-1772315.html",
         "source": "Sprudge Coffee",
-        "time": "10 giờ trước"
-      },
-      {
-        "title": "Giá đầu vào giảm, nhiều hàng quán vẫn tăng giá",
-        "url": "https://vnexpress.net/gia-dau-vao-giam-nhieu-hang-quan-van-tang-gia-5154181.html",
-        "source": "VnExpress Kinh doanh",
-        "time": "1 ngày trước"
+        "time": "23 giờ trước"
       },
       {
         "title": "Menu Tracker: New items from Taco Bell, Paris Baguette, and Kura Sushi",
         "url": "https://www.nrn.com/menu-trends/menu-tracker-new-items-from-taco-bell-paris-baguette-and-kura-sushi",
         "source": "Nation's Restaurant News",
         "time": "1 ngày trước"
+      },
+      {
+        "title": "No One Should Cup 60 Holiday Coffees (But We Did) On The Coffee Sprudgecast",
+        "url": "https://sprudge.com/no-one-should-cup-60-holiday-coffees-but-we-did-on-the-coffee-sprudgecast-1768496.html",
+        "source": "Sprudge Coffee",
+        "time": "1 ngày trước"
       }
     ],
     "consumer_demand": "high",
-    "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (3 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
+    "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (2 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 39,
+    "total_articles": 45,
     "top_articles": [
-      {
-        "title": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
-        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Takaichi's use of conspiracy YouTuber raises questions over democracy",
         "url": "https://asia.nikkei.com/spotlight/comment/takaichi-s-use-of-conspiracy-youtuber-raises-questions-over-democracy",
@@ -188,19 +188,25 @@
         "time": "0 phút trước"
       },
       {
-        "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
-        "url": "https://cafebiz.vn/on-ao-thuong-hieu-vi-sao-thuy-minh-binh-than-tu-bo-have-a-sip-con-chu-leninn-coffee-thi-khong-176260615074705921.chn",
-        "source": "CafeBiz Startup",
+        "title": "Footloose in Chennai: A tour of my hometown",
+        "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-chennai-a-tour-of-my-hometown",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "US, China each have an Achilles' heel in the race to dominate AI",
+        "url": "https://asia.nikkei.com/spotlight/comment/us-china-each-have-an-achilles-heel-in-the-race-to-dominate-ai",
+        "source": "Nikkei Asia",
         "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 39 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 45 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
       "direction": "up",
-      "count": 2,
-      "signal": "⬆️ Tăng (2 tín hiệu)"
+      "count": 1,
+      "signal": "⬆️ Tăng (1 tín hiệu)"
     },
     "wheat": {
       "direction": "unknown",
@@ -208,9 +214,9 @@
       "signal": "Chưa đủ dữ liệu"
     },
     "sugar": {
-      "direction": "up",
-      "count": 3,
-      "signal": "⬆️ Tăng (1 tín hiệu)"
+      "direction": "stable",
+      "count": 1,
+      "signal": "➡️ Ổn định"
     },
     "dairy": {
       "direction": "stable",
@@ -219,10 +225,9 @@
     }
   },
   "regional_breakdown": {
-    "region-americas": 15,
-    "region-sea": 17,
-    "region-europe": 1,
-    "region-vietnam": 19,
-    "region-global": 28
+    "region-sea": 18,
+    "region-vietnam": 11,
+    "region-americas": 17,
+    "region-global": 34
   }
 }
