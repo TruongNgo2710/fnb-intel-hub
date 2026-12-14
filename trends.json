@@ -1,68 +1,61 @@
 {
-  "updated": "2026-12-13T12:08:37.405463+00:00",
+  "updated": "2026-12-14T06:10:52.828270+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 35,
+  "articles_24h": 38,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 38,
-      "count_24h": 12,
+      "count": 34,
+      "count_24h": 14,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
       "count": 11,
-      "count_24h": 3,
+      "count_24h": 4,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 9,
+      "count": 11,
       "count_24h": 6,
+      "trend": "hot"
+    },
+    {
+      "tag": "topic-price",
+      "label": "#GiáNguyênLiệu",
+      "count": 8,
+      "count_24h": 6,
+      "trend": "hot"
+    },
+    {
+      "tag": "topic-supply",
+      "label": "#ChuỗiCungỨng",
+      "count": 5,
+      "count_24h": 3,
       "trend": "hot"
     },
     {
       "tag": "topic-qsr",
       "label": "#QSR",
-      "count": 7,
+      "count": 3,
       "count_24h": 0,
       "trend": "stable"
-    },
-    {
-      "tag": "topic-price",
-      "label": "#GiáNguyênLiệu",
-      "count": 3,
-      "count_24h": 3,
-      "trend": "hot"
     },
     {
       "tag": "topic-delivery",
       "label": "#FoodDelivery",
-      "count": 3,
-      "count_24h": 0,
-      "trend": "stable"
-    },
-    {
-      "tag": "topic-supply",
-      "label": "#ChuỗiCungỨng",
-      "count": 2,
-      "count_24h": 2,
-      "trend": "up"
-    },
-    {
-      "tag": "topic-wine",
-      "label": "#Wine&Beer",
       "count": 1,
       "count_24h": 0,
       "trend": "stable"
     },
     {
-      "tag": "topic-plantbased",
-      "label": "#PlantBased",
+      "tag": "topic-brunch",
+      "label": "#Brunch",
       "count": 1,
       "count_24h": 0,
       "trend": "stable"
@@ -95,30 +88,30 @@
       "trend": "up"
     },
     {
-      "tag": "brand-mcdonalds",
-      "name": "McDonald's",
+      "tag": "brand-starbucks",
+      "name": "Starbucks",
       "count": 1,
       "trend": "up"
     }
   ],
   "sentiment": {
-    "positive": 13,
-    "negative": 11,
-    "neutral": 56,
-    "score": 2,
+    "positive": 15,
+    "negative": 8,
+    "neutral": 57,
+    "score": 9,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 38
-    },
-    {
-      "word": "delivery",
-      "count": 3
+      "count": 34
     },
     {
       "word": "gọi vốn",
+      "count": 2
+    },
+    {
+      "word": "claude",
       "count": 2
     },
     {
@@ -130,7 +123,7 @@
     "total_articles": 11,
     "price_direction": "up",
     "price_up_signals": 2,
-    "price_down_signals": 0,
+    "price_down_signals": 1,
     "top_articles": [
       {
         "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
@@ -145,20 +138,20 @@
         "time": "0 phút trước"
       },
       {
+        "title": "Chuỗi bánh ngọt và cà phê nổi tiếng Thái Lan sắp về Việt Nam",
+        "url": "https://vnexpress.net/chuoi-banh-ngot-va-ca-phe-noi-tieng-thai-lan-sap-ve-viet-nam-5155712.html",
+        "source": "VnExpress Kinh doanh",
+        "time": "9 giờ trước"
+      },
+      {
+        "title": "Forget Milk & Cookies, This Year Santa Wants A Curated Selection Of Coffees",
+        "url": "https://sprudge.com/forget-milk-cookies-this-year-santa-wants-a-curated-selection-of-coffees-1772330.html",
+        "source": "Sprudge Coffee",
+        "time": "17 giờ trước"
+      },
+      {
         "title": "It’s Beginning To Look A Lot Like Gear-mas",
         "url": "https://sprudge.com/its-beginning-to-look-a-lot-like-gear-mas-1772315.html",
-        "source": "Sprudge Coffee",
-        "time": "23 giờ trước"
-      },
-      {
-        "title": "Menu Tracker: New items from Taco Bell, Paris Baguette, and Kura Sushi",
-        "url": "https://www.nrn.com/menu-trends/menu-tracker-new-items-from-taco-bell-paris-baguette-and-kura-sushi",
-        "source": "Nation's Restaurant News",
-        "time": "1 ngày trước"
-      },
-      {
-        "title": "No One Should Cup 60 Holiday Coffees (But We Did) On The Coffee Sprudgecast",
-        "url": "https://sprudge.com/no-one-should-cup-60-holiday-coffees-but-we-did-on-the-coffee-sprudgecast-1768496.html",
         "source": "Sprudge Coffee",
         "time": "1 ngày trước"
       }
@@ -167,26 +160,8 @@
     "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (2 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 45,
+    "total_articles": 41,
     "top_articles": [
-      {
-        "title": "Takaichi's use of conspiracy YouTuber raises questions over democracy",
-        "url": "https://asia.nikkei.com/spotlight/comment/takaichi-s-use-of-conspiracy-youtuber-raises-questions-over-democracy",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "Hong Kong activist investor files $2.7bn suit against ex-Nidec executives",
-        "url": "https://asia.nikkei.com/business/companies/hong-kong-activist-investor-files-2.7bn-suit-against-ex-nidec-executives",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "US-China AI safety talks falter under fresh chip export curbs",
-        "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Footloose in Chennai: A tour of my hometown",
         "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-chennai-a-tour-of-my-hometown",
@@ -198,15 +173,33 @@
         "url": "https://asia.nikkei.com/spotlight/comment/us-china-each-have-an-achilles-heel-in-the-race-to-dominate-ai",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
+      },
+      {
+        "title": "Takaichi seeks to win over Trump on Japan's defense spending at G20",
+        "url": "https://asia.nikkei.com/politics/international-relations/takaichi-seeks-to-win-over-trump-on-japan-s-defense-spending-at-g20",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Japan's top financial regulator to use 'AI inspector' for oversight",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-top-financial-regulator-to-use-ai-inspector-for-oversight",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "US and India should invest together to break China's grip on supply chains",
+        "url": "https://asia.nikkei.com/opinion/us-and-india-should-invest-together-to-break-china-s-grip-on-supply-chains",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 45 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 41 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
       "direction": "up",
-      "count": 1,
-      "signal": "⬆️ Tăng (1 tín hiệu)"
+      "count": 3,
+      "signal": "⬆️ Tăng (2 tín hiệu)"
     },
     "wheat": {
       "direction": "unknown",
@@ -226,8 +219,8 @@
   },
   "regional_breakdown": {
     "region-sea": 18,
-    "region-vietnam": 11,
-    "region-americas": 17,
-    "region-global": 34
+    "region-americas": 9,
+    "region-vietnam": 23,
+    "region-global": 30
   }
 }
