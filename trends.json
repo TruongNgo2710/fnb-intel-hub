@@ -1,42 +1,35 @@
 {
-  "updated": "2026-12-16T03:31:10.465917+00:00",
+  "updated": "2026-12-16T15:10:50.777491+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 68,
+  "articles_24h": 62,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 45,
-      "count_24h": 36,
+      "count": 47,
+      "count_24h": 35,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
       "count": 17,
-      "count_24h": 14,
+      "count_24h": 11,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
-      "count": 9,
-      "count_24h": 8,
+      "count": 11,
+      "count_24h": 7,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
-      "count": 6,
-      "count_24h": 6,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-macro",
-      "label": "#KinhTếVĩMô",
-      "count": 4,
-      "count_24h": 3,
+      "count": 5,
+      "count_24h": 5,
       "trend": "hot"
     },
     {
@@ -49,6 +42,13 @@
     {
       "tag": "topic-qsr",
       "label": "#QSR",
+      "count": 3,
+      "count_24h": 2,
+      "trend": "up"
+    },
+    {
+      "tag": "topic-macro",
+      "label": "#KinhTếVĩMô",
       "count": 2,
       "count_24h": 2,
       "trend": "up"
@@ -56,37 +56,23 @@
     {
       "tag": "topic-wine",
       "label": "#Wine&Beer",
-      "count": 2,
+      "count": 1,
       "count_24h": 1,
       "trend": "up"
-    },
-    {
-      "tag": "topic-delivery",
-      "label": "#FoodDelivery",
-      "count": 1,
-      "count_24h": 0,
-      "trend": "stable"
-    },
-    {
-      "tag": "topic-brunch",
-      "label": "#Brunch",
-      "count": 1,
-      "count_24h": 0,
-      "trend": "stable"
     }
   ],
   "trending_brands": [
     {
       "tag": "brand-openai",
       "name": "ChatGPT/OpenAI",
-      "count": 3,
+      "count": 4,
       "trend": "hot"
     },
     {
       "tag": "brand-claude",
       "name": "Claude/Anthropic",
-      "count": 2,
-      "trend": "up"
+      "count": 3,
+      "trend": "hot"
     },
     {
       "tag": "brand-highlands",
@@ -96,19 +82,27 @@
     }
   ],
   "sentiment": {
-    "positive": 17,
-    "negative": 5,
+    "positive": 18,
+    "negative": 4,
     "neutral": 58,
-    "score": 15,
+    "score": 18,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 44
+      "count": 46
+    },
+    {
+      "word": "specialty",
+      "count": 3
     },
     {
       "word": "gọi vốn",
+      "count": 2
+    },
+    {
+      "word": "chatgpt",
       "count": 2
     },
     {
@@ -117,10 +111,10 @@
     }
   ],
   "coffee_trends": {
-    "total_articles": 9,
-    "price_direction": "stable",
+    "total_articles": 11,
+    "price_direction": "up",
     "price_up_signals": 1,
-    "price_down_signals": 1,
+    "price_down_signals": 0,
     "top_articles": [
       {
         "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
@@ -135,48 +129,30 @@
         "time": "0 phút trước"
       },
       {
-        "title": "NBA Star Luka Dončić Gave The Gift Of Espresso This Holiday Season",
-        "url": "https://sprudge.com/nba-star-luka-doncic-gave-the-gift-of-espresso-this-holiday-season-1787604.html",
-        "source": "Sprudge Coffee",
+        "title": "Brazilian Canephora Fetches $317 Per Pound at Inaugural Auction",
+        "url": "https://dailycoffeenews.com/2026/12/16/brazilian-canephora-fetches-317-per-pound-at-inaugural-auction/",
+        "source": "Daily Coffee News",
+        "time": "45 phút trước"
+      },
+      {
+        "title": "Tradition Coffee Roasters Solidified in Hawaii with Expanded Roastery",
+        "url": "https://dailycoffeenews.com/2026/12/16/tradition-coffee-roasters-solidified-in-hawaii-with-expanded-roastery/",
+        "source": "Daily Coffee News",
+        "time": "2 giờ trước"
+      },
+      {
+        "title": "What does it take to scale roasting at origin?",
+        "url": "https://perfectdailygrind.com/2026/12/scale-roasting-at-origin/",
+        "source": "Perfect Daily Grind",
         "time": "8 giờ trước"
-      },
-      {
-        "title": "Portland Coffee Roasters Launches Year-End Giving Tuesday Match Campaign To Support Public Media",
-        "url": "https://sprudge.com/portland-coffee-roasters-launches-year-end-giving-tuesday-match-campaign-to-support-public-media-1790802.html",
-        "source": "Sprudge Coffee",
-        "time": "10 giờ trước"
-      },
-      {
-        "title": "Traditional Brewing Methods: A Look at Costa Rica’s Chorreador",
-        "url": "https://www.baristamagazine.com/exploring-traditional-brewing-methods-costa-ricas-chorreador/?utm_source=rss&utm_medium=rss&utm_campaign=exploring-traditional-brewing-methods-costa-ricas-chorreador",
-        "source": "Barista Magazine",
-        "time": "12 giờ trước"
       }
     ],
     "consumer_demand": "high",
-    "insight": "📊 Giá cà phê đang ổn định (tăng 1 · giảm 1 tín hiệu). Duy trì chiến lược nhập hàng hiện tại."
+    "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (1 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 46,
+    "total_articles": 48,
     "top_articles": [
-      {
-        "title": "Japan's Takeda to switch on autonomous AI drug R&D hub in US",
-        "url": "https://asia.nikkei.com/business/pharmaceuticals/japan-s-takeda-to-switch-on-autonomous-ai-drug-r-d-hub-in-us",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "South Korea's HD Hyundai Electric bets $85mn on US AI power boom",
-        "url": "https://asia.nikkei.com/business/energy/south-korea-s-hd-hyundai-electric-bets-85mn-on-us-ai-power-boom",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "Feudal democracy? Elite bargains still define Southeast Asian politics",
-        "url": "https://asia.nikkei.com/opinion/feudal-democracy-elite-bargains-still-define-southeast-asian-politics",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Nidec delisting could derail activist lawsuit against Japanese company",
         "url": "https://asia.nikkei.com/business/companies/nidec-delisting-could-derail-activist-lawsuit-against-japanese-company",
@@ -184,13 +160,31 @@
         "time": "0 phút trước"
       },
       {
-        "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
-        "url": "https://cafebiz.vn/on-ao-thuong-hieu-vi-sao-thuy-minh-binh-than-tu-bo-have-a-sip-con-chu-leninn-coffee-thi-khong-176260615074705921.chn",
-        "source": "CafeBiz Startup",
+        "title": "Japan's Takaichi speaks with Xi for 90 seconds at G20",
+        "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japan-s-takaichi-speaks-with-xi-for-90-seconds-at-g20",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "AI raises hiring bar as Philippine BPO industry shifts toward skilled jobs",
+        "url": "https://asia.nikkei.com/business/business-trends/ai-raises-hiring-bar-as-philippine-bpo-industry-shifts-toward-skilled-jobs",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Indonesia raises rates for fifth time this year as rupiah slumps",
+        "url": "https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Taiwan and Japan sign strategic economic deal amid China tensions",
+        "url": "https://asia.nikkei.com/economy/trade/taiwan-and-japan-sign-strategic-economic-deal-amid-china-tensions",
+        "source": "Nikkei Asia",
         "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 46 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 48 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
@@ -215,10 +209,10 @@
     }
   },
   "regional_breakdown": {
-    "region-americas": 14,
-    "region-sea": 14,
-    "region-europe": 4,
-    "region-vietnam": 18,
-    "region-global": 30
+    "region-sea": 15,
+    "region-europe": 3,
+    "region-americas": 13,
+    "region-vietnam": 17,
+    "region-global": 32
   }
 }
