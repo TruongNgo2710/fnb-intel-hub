@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-18T04:25:22.794914+00:00",
+  "updated": "2026-12-18T14:48:49.738250+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 68,
+  "articles_24h": 66,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 49,
-      "count_24h": 39,
+      "count": 47,
+      "count_24h": 37,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 15,
+      "count": 16,
       "count_24h": 14,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
-      "count": 11,
-      "count_24h": 10,
+      "count": 10,
+      "count_24h": 9,
       "trend": "hot"
     },
     {
@@ -36,19 +36,26 @@
       "tag": "topic-macro",
       "label": "#KinhTếVĩMô",
       "count": 3,
-      "count_24h": 2,
+      "count_24h": 1,
       "trend": "up"
     },
     {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
-      "count": 2,
-      "count_24h": 2,
-      "trend": "up"
+      "count": 3,
+      "count_24h": 3,
+      "trend": "hot"
     },
     {
       "tag": "topic-delivery",
       "label": "#FoodDelivery",
+      "count": 1,
+      "count_24h": 1,
+      "trend": "up"
+    },
+    {
+      "tag": "topic-wine",
+      "label": "#Wine&Beer",
       "count": 1,
       "count_24h": 1,
       "trend": "up"
@@ -58,7 +65,7 @@
     {
       "tag": "brand-claude",
       "name": "Claude/Anthropic",
-      "count": 3,
+      "count": 4,
       "trend": "hot"
     },
     {
@@ -87,28 +94,28 @@
     }
   ],
   "sentiment": {
-    "positive": 15,
-    "negative": 5,
-    "neutral": 60,
-    "score": 12,
+    "positive": 18,
+    "negative": 6,
+    "neutral": 56,
+    "score": 15,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 48
+      "count": 46
+    },
+    {
+      "word": "claude",
+      "count": 3
     },
     {
       "word": "gọi vốn",
       "count": 2
-    },
-    {
-      "word": "claude",
-      "count": 2
     }
   ],
   "coffee_trends": {
-    "total_articles": 11,
+    "total_articles": 10,
     "price_direction": "up",
     "price_up_signals": 2,
     "price_down_signals": 1,
@@ -126,42 +133,30 @@
         "time": "0 phút trước"
       },
       {
+        "title": "Weekly Coffee News: The World AeroPress Champion + Supporting Public Broadcasting",
+        "url": "https://dailycoffeenews.com/2026/12/18/weekly-coffee-news-the-world-aeropress-champion-supporting-public-broadcasting/",
+        "source": "Daily Coffee News",
+        "time": "1 giờ trước"
+      },
+      {
+        "title": "A Global Barista Takeover At Partners Coffee In Brooklyn",
+        "url": "https://sprudge.com/a-global-barista-takeover-at-partners-coffee-in-brooklyn-1798442.html",
+        "source": "Sprudge Coffee",
+        "time": "1 giờ trước"
+      },
+      {
         "title": "Former Starbucks CEO Howard Schultz invests in Pura Vida Miami",
         "url": "https://www.nrn.com/fast-casual/former-starbucks-ceo-howard-schultz-invests-in-pura-vida-miami",
         "source": "Nation's Restaurant News",
-        "time": "8 giờ trước"
-      },
-      {
-        "title": "Review: At Home With The Mahlkönig X64 Single Dose Coffee Grinder",
-        "url": "https://sprudge.com/review-at-home-with-the-mahlkonig-x64-single-dose-coffee-grinder-1794313.html",
-        "source": "Sprudge Coffee",
-        "time": "9 giờ trước"
-      },
-      {
-        "title": "“I AM A Barista”—A New Coffee Documentary Film From Brazil Is Now On Tubi",
-        "url": "https://sprudge.com/i-am-a-barista-a-new-coffee-documentary-film-from-brazil-is-now-on-tubi-1794351.html",
-        "source": "Sprudge Coffee",
-        "time": "10 giờ trước"
+        "time": "19 giờ trước"
       }
     ],
     "consumer_demand": "high",
     "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (2 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 53,
+    "total_articles": 51,
     "top_articles": [
-      {
-        "title": "Foxconn says Nvidia AI chips stolen in Taiwan",
-        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "Japan may allow sprinklers in AI data centers to put out fires",
-        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-may-allow-sprinklers-in-ai-data-centers-to-put-out-fires",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "China widens fight against auto price wars as margins erode",
         "url": "https://asia.nikkei.com/spotlight/policy-asia/china-widens-fight-against-auto-price-wars-as-margins-erode",
@@ -179,14 +174,26 @@
         "url": "https://asia.nikkei.com/politics/international-relations/myanmar-military-s-fight-for-border-trade-puts-thailand-in-a-bind",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
+      },
+      {
+        "title": "Vietnam fast-tracks airport near Hanoi for APEC leaders",
+        "url": "https://asia.nikkei.com/business/transportation/vietnam-fast-tracks-airport-near-hanoi-for-apec-leaders",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "'Time running out' as China bends Taiwan Strait status quo: think tank",
+        "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/time-running-out-as-china-bends-taiwan-strait-status-quo-think-tank",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 53 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 51 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
       "direction": "up",
-      "count": 2,
+      "count": 1,
       "signal": "⬆️ Tăng (1 tín hiệu)"
     },
     "wheat": {
@@ -207,9 +214,9 @@
   },
   "regional_breakdown": {
     "region-sea": 16,
-    "region-americas": 18,
     "region-europe": 1,
     "region-vietnam": 15,
-    "region-global": 30
+    "region-americas": 17,
+    "region-global": 31
   }
 }
