@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-19T13:57:06.432365+00:00",
+  "updated": "2026-12-19T19:38:07.757589+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 55,
+  "articles_24h": 43,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
       "count": 39,
-      "count_24h": 22,
+      "count_24h": 18,
       "trend": "hot"
     },
     {
@@ -22,28 +22,28 @@
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
       "count": 10,
-      "count_24h": 5,
-      "trend": "hot"
+      "count_24h": 2,
+      "trend": "up"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
       "count": 8,
-      "count_24h": 6,
+      "count_24h": 4,
       "trend": "hot"
     },
     {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
       "count": 4,
-      "count_24h": 2,
+      "count_24h": 1,
       "trend": "up"
     },
     {
       "tag": "topic-qsr",
       "label": "#QSR",
       "count": 2,
-      "count_24h": 2,
+      "count_24h": 1,
       "trend": "up"
     },
     {
@@ -57,7 +57,7 @@
       "tag": "topic-macro",
       "label": "#KinhTếVĩMô",
       "count": 2,
-      "count_24h": 2,
+      "count_24h": 1,
       "trend": "up"
     },
     {
@@ -70,14 +70,14 @@
   ],
   "trending_brands": [
     {
-      "tag": "brand-claude",
-      "name": "Claude/Anthropic",
-      "count": 4,
+      "tag": "brand-openai",
+      "name": "ChatGPT/OpenAI",
+      "count": 3,
       "trend": "hot"
     },
     {
-      "tag": "brand-openai",
-      "name": "ChatGPT/OpenAI",
+      "tag": "brand-claude",
+      "name": "Claude/Anthropic",
       "count": 3,
       "trend": "hot"
     },
@@ -107,20 +107,16 @@
     }
   ],
   "sentiment": {
-    "positive": 21,
+    "positive": 23,
     "negative": 5,
-    "neutral": 54,
-    "score": 20,
-    "label": "Trung tính"
+    "neutral": 52,
+    "score": 22,
+    "label": "Tích cực"
   },
   "hot_keywords": [
     {
       "word": "ai",
       "count": 39
-    },
-    {
-      "word": "claude",
-      "count": 3
     },
     {
       "word": "gọi vốn",
@@ -132,6 +128,10 @@
     },
     {
       "word": "robusta",
+      "count": 2
+    },
+    {
+      "word": "claude",
       "count": 2
     }
   ],
@@ -157,19 +157,19 @@
         "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
         "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
         "source": "Daily Coffee News",
-        "time": "21 giờ trước"
+        "time": "1 ngày trước"
       },
       {
         "title": "What chains can learn from beverage-led growth",
         "url": "https://www.nrn.com/restaurant-insights/what-chains-can-learn-from-beverage-led-growth",
         "source": "Nation's Restaurant News",
-        "time": "22 giờ trước"
+        "time": "1 ngày trước"
       },
       {
         "title": "The Eighteenth Annual Sprudgie Awards Finalists",
         "url": "https://sprudge.com/the-eighteenth-annual-sprudgie-awards-finalists-1791087.html",
         "source": "Sprudge Coffee",
-        "time": "22 giờ trước"
+        "time": "1 ngày trước"
       }
     ],
     "consumer_demand": "high",
@@ -234,10 +234,10 @@
     }
   },
   "regional_breakdown": {
-    "region-americas": 20,
-    "region-sea": 15,
+    "region-americas": 18,
+    "region-sea": 16,
     "region-europe": 1,
     "region-vietnam": 18,
-    "region-global": 26
+    "region-global": 27
   }
 }
