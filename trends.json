@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-19T19:38:07.757589+00:00",
+  "updated": "2026-12-19T22:50:35.101452+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 43,
+  "articles_24h": 41,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 39,
-      "count_24h": 18,
+      "count": 37,
+      "count_24h": 16,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
       "count": 14,
-      "count_24h": 8,
+      "count_24h": 7,
       "trend": "hot"
     },
     {
@@ -40,25 +40,25 @@
       "trend": "up"
     },
     {
-      "tag": "topic-qsr",
-      "label": "#QSR",
-      "count": 2,
+      "tag": "topic-macro",
+      "label": "#KinhTếVĩMô",
+      "count": 3,
       "count_24h": 1,
       "trend": "up"
     },
     {
-      "tag": "topic-wine",
-      "label": "#Wine&Beer",
+      "tag": "topic-qsr",
+      "label": "#QSR",
       "count": 2,
       "count_24h": 0,
       "trend": "stable"
     },
     {
-      "tag": "topic-macro",
-      "label": "#KinhTếVĩMô",
-      "count": 2,
-      "count_24h": 1,
-      "trend": "up"
+      "tag": "topic-wine",
+      "label": "#Wine&Beer",
+      "count": 1,
+      "count_24h": 0,
+      "trend": "stable"
     },
     {
       "tag": "topic-brunch",
@@ -70,14 +70,14 @@
   ],
   "trending_brands": [
     {
-      "tag": "brand-openai",
-      "name": "ChatGPT/OpenAI",
-      "count": 3,
+      "tag": "brand-claude",
+      "name": "Claude/Anthropic",
+      "count": 4,
       "trend": "hot"
     },
     {
-      "tag": "brand-claude",
-      "name": "Claude/Anthropic",
+      "tag": "brand-openai",
+      "name": "ChatGPT/OpenAI",
       "count": 3,
       "trend": "hot"
     },
@@ -108,15 +108,15 @@
   ],
   "sentiment": {
     "positive": 23,
-    "negative": 5,
-    "neutral": 52,
-    "score": 22,
+    "negative": 4,
+    "neutral": 53,
+    "score": 24,
     "label": "Tích cực"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 39
+      "count": 37
     },
     {
       "word": "gọi vốn",
@@ -124,10 +124,6 @@
     },
     {
       "word": "chatgpt",
-      "count": 2
-    },
-    {
-      "word": "robusta",
       "count": 2
     },
     {
@@ -139,7 +135,7 @@
     "total_articles": 10,
     "price_direction": "up",
     "price_up_signals": 2,
-    "price_down_signals": 1,
+    "price_down_signals": 0,
     "top_articles": [
       {
         "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
@@ -176,14 +172,8 @@
     "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (2 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 41,
+    "total_articles": 39,
     "top_articles": [
-      {
-        "title": "Asian shares gain after Nvidia powers rise in US tech stocks",
-        "url": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
         "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
@@ -207,14 +197,20 @@
         "url": "https://cafebiz.vn/on-ao-thuong-hieu-vi-sao-thuy-minh-binh-than-tu-bo-have-a-sip-con-chu-leninn-coffee-thi-khong-176260615074705921.chn",
         "source": "CafeBiz Startup",
         "time": "0 phút trước"
+      },
+      {
+        "title": "Chàng trai 26 tuổi đứng sau cơn sốt 'chùa online': Đang thất nghiệp, không hề có kinh nghiệm lập trình, chỉ mất 30 phút để ra bản thử đầu tiên nhờ AI",
+        "url": "https://cafebiz.vn/chang-trai-26-tuoi-dung-sau-con-sot-chua-online-dang-that-nghiep-khong-he-co-kinh-nghiem-lap-trinh-chi-mat-30-phut-de-ra-ban-thu-dau-tien-nho-ai-176261102194331826.chn",
+        "source": "CafeBiz Startup",
+        "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 41 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 39 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
       "direction": "up",
-      "count": 3,
+      "count": 2,
       "signal": "⬆️ Tăng (2 tín hiệu)"
     },
     "wheat": {
@@ -234,10 +230,10 @@
     }
   },
   "regional_breakdown": {
-    "region-americas": 18,
-    "region-sea": 16,
+    "region-sea": 17,
     "region-europe": 1,
-    "region-vietnam": 18,
-    "region-global": 27
+    "region-americas": 17,
+    "region-vietnam": 17,
+    "region-global": 28
   }
 }
