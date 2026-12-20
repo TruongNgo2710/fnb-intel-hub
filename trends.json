@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-20T04:01:43.109442+00:00",
+  "updated": "2026-12-20T10:01:06.396160+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 38,
+  "articles_24h": 36,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 37,
-      "count_24h": 12,
+      "count": 41,
+      "count_24h": 13,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 13,
+      "count": 11,
       "count_24h": 5,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
-      "count": 9,
+      "count": 10,
       "count_24h": 2,
       "trend": "up"
     },
@@ -29,19 +29,19 @@
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
       "count": 7,
-      "count_24h": 4,
+      "count_24h": 3,
       "trend": "hot"
-    },
-    {
-      "tag": "topic-supply",
-      "label": "#ChuỗiCungỨng",
-      "count": 4,
-      "count_24h": 1,
-      "trend": "up"
     },
     {
       "tag": "topic-macro",
       "label": "#KinhTếVĩMô",
+      "count": 3,
+      "count_24h": 1,
+      "trend": "up"
+    },
+    {
+      "tag": "topic-supply",
+      "label": "#ChuỗiCungỨng",
       "count": 3,
       "count_24h": 1,
       "trend": "up"
@@ -107,16 +107,16 @@
     }
   ],
   "sentiment": {
-    "positive": 25,
+    "positive": 23,
     "negative": 4,
-    "neutral": 51,
-    "score": 26,
+    "neutral": 53,
+    "score": 24,
     "label": "Tích cực"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 37
+      "count": 41
     },
     {
       "word": "gọi vốn",
@@ -132,7 +132,7 @@
     }
   ],
   "coffee_trends": {
-    "total_articles": 9,
+    "total_articles": 10,
     "price_direction": "up",
     "price_up_signals": 2,
     "price_down_signals": 0,
@@ -172,14 +172,8 @@
     "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (2 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 39,
+    "total_articles": 43,
     "top_articles": [
-      {
-        "title": "Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO",
-        "url": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
         "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years",
@@ -193,19 +187,25 @@
         "time": "0 phút trước"
       },
       {
-        "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
-        "url": "https://cafebiz.vn/on-ao-thuong-hieu-vi-sao-thuy-minh-binh-than-tu-bo-have-a-sip-con-chu-leninn-coffee-thi-khong-176260615074705921.chn",
-        "source": "CafeBiz Startup",
+        "title": "Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut",
+        "url": "https://asia.nikkei.com/business/companies/japanese-ramen-chain-puts-chicken-bone-broth-on-menu-in-hopes-of-halal-debut",
+        "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Chàng trai 26 tuổi đứng sau cơn sốt 'chùa online': Đang thất nghiệp, không hề có kinh nghiệm lập trình, chỉ mất 30 phút để ra bản thử đầu tiên nhờ AI",
-        "url": "https://cafebiz.vn/chang-trai-26-tuoi-dung-sau-con-sot-chua-online-dang-that-nghiep-khong-he-co-kinh-nghiem-lap-trinh-chi-mat-30-phut-de-ra-ban-thu-dau-tien-nho-ai-176261102194331826.chn",
-        "source": "CafeBiz Startup",
+        "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
+        "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Taiwan's diplomatic scene bustles despite international exclusion",
+        "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion",
+        "source": "Nikkei Asia",
         "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 39 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 43 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
@@ -231,8 +231,8 @@
   },
   "regional_breakdown": {
     "region-sea": 19,
-    "region-vietnam": 18,
-    "region-global": 27,
+    "region-vietnam": 15,
+    "region-global": 30,
     "region-americas": 16
   }
 }
