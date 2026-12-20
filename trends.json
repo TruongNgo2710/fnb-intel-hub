@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20T10:01:06.396160+00:00",
+  "updated": "2026-12-20T17:00:35.537847+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 36,
+  "articles_24h": 35,
   "trending_topics": [
     {
       "tag": "topic-ai",
@@ -12,24 +12,24 @@
       "trend": "hot"
     },
     {
+      "tag": "topic-coffee",
+      "label": "#ChuỗiCàPhê",
+      "count": 11,
+      "count_24h": 3,
+      "trend": "hot"
+    },
+    {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 11,
+      "count": 10,
       "count_24h": 5,
       "trend": "hot"
     },
     {
-      "tag": "topic-coffee",
-      "label": "#ChuỗiCàPhê",
-      "count": 10,
-      "count_24h": 2,
-      "trend": "up"
-    },
-    {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
-      "count": 7,
-      "count_24h": 3,
+      "count": 8,
+      "count_24h": 4,
       "trend": "hot"
     },
     {
@@ -56,40 +56,33 @@
     {
       "tag": "topic-wine",
       "label": "#Wine&Beer",
-      "count": 1,
-      "count_24h": 0,
-      "trend": "stable"
-    },
-    {
-      "tag": "topic-brunch",
-      "label": "#Brunch",
-      "count": 1,
+      "count": 2,
       "count_24h": 0,
       "trend": "stable"
     }
   ],
   "trending_brands": [
     {
-      "tag": "brand-claude",
-      "name": "Claude/Anthropic",
+      "tag": "brand-openai",
+      "name": "ChatGPT/OpenAI",
       "count": 4,
       "trend": "hot"
     },
     {
-      "tag": "brand-openai",
-      "name": "ChatGPT/OpenAI",
+      "tag": "brand-claude",
+      "name": "Claude/Anthropic",
       "count": 3,
       "trend": "hot"
     },
     {
-      "tag": "brand-highlands",
-      "name": "Highlands Coffee",
-      "count": 1,
+      "tag": "brand-ucc",
+      "name": "brand-ucc",
+      "count": 2,
       "trend": "up"
     },
     {
-      "tag": "brand-ucc",
-      "name": "brand-ucc",
+      "tag": "brand-highlands",
+      "name": "Highlands Coffee",
       "count": 1,
       "trend": "up"
     },
@@ -107,10 +100,10 @@
     }
   ],
   "sentiment": {
-    "positive": 23,
+    "positive": 24,
     "negative": 4,
-    "neutral": 53,
-    "score": 24,
+    "neutral": 52,
+    "score": 25,
     "label": "Tích cực"
   },
   "hot_keywords": [
@@ -123,19 +116,23 @@
       "count": 2
     },
     {
+      "word": "ucc",
+      "count": 2
+    },
+    {
       "word": "chatgpt",
       "count": 2
     },
     {
-      "word": "claude",
+      "word": "robusta",
       "count": 2
     }
   ],
   "coffee_trends": {
-    "total_articles": 10,
+    "total_articles": 11,
     "price_direction": "up",
     "price_up_signals": 2,
-    "price_down_signals": 0,
+    "price_down_signals": 1,
     "top_articles": [
       {
         "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
@@ -150,22 +147,22 @@
         "time": "0 phút trước"
       },
       {
+        "title": "We’ll Drink A Cup Of Coffee Yet For The Sake Of Auld Lang Syne",
+        "url": "https://sprudge.com/well-drink-a-cup-of-coffee-yet-for-the-sake-of-auld-lang-syne-1801423.html",
+        "source": "Sprudge Coffee",
+        "time": "3 giờ trước"
+      },
+      {
         "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
         "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
         "source": "Daily Coffee News",
-        "time": "1 ngày trước"
+        "time": "2 ngày trước"
       },
       {
         "title": "What chains can learn from beverage-led growth",
         "url": "https://www.nrn.com/restaurant-insights/what-chains-can-learn-from-beverage-led-growth",
         "source": "Nation's Restaurant News",
-        "time": "1 ngày trước"
-      },
-      {
-        "title": "The Eighteenth Annual Sprudgie Awards Finalists",
-        "url": "https://sprudge.com/the-eighteenth-annual-sprudgie-awards-finalists-1791087.html",
-        "source": "Sprudge Coffee",
-        "time": "1 ngày trước"
+        "time": "2 ngày trước"
       }
     ],
     "consumer_demand": "high",
@@ -174,12 +171,6 @@
   "ai_trends": {
     "total_articles": 43,
     "top_articles": [
-      {
-        "title": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
-        "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "LG pivots to physical AI as Chinese rivals surge in appliances",
         "url": "https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances",
@@ -203,6 +194,12 @@
         "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
+      },
+      {
+        "title": "Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll",
+        "url": "https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
       }
     ],
     "insight": "🤖 43 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
@@ -210,7 +207,7 @@
   "price_signals": {
     "robusta": {
       "direction": "up",
-      "count": 2,
+      "count": 3,
       "signal": "⬆️ Tăng (2 tín hiệu)"
     },
     "wheat": {
@@ -230,8 +227,8 @@
     }
   },
   "regional_breakdown": {
-    "region-sea": 19,
     "region-vietnam": 15,
+    "region-sea": 19,
     "region-global": 30,
     "region-americas": 16
   }
