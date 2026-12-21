@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-20T23:11:22.708745+00:00",
+  "updated": "2026-12-21T04:34:10.381666+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 39,
+  "articles_24h": 41,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 41,
-      "count_24h": 14,
+      "count": 42,
+      "count_24h": 17,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 10,
-      "count_24h": 7,
+      "count": 12,
+      "count_24h": 9,
       "trend": "hot"
     },
     {
@@ -42,7 +42,7 @@
     {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
-      "count": 4,
+      "count": 3,
       "count_24h": 2,
       "trend": "up"
     },
@@ -65,7 +65,7 @@
     {
       "tag": "brand-openai",
       "name": "ChatGPT/OpenAI",
-      "count": 3,
+      "count": 4,
       "trend": "hot"
     },
     {
@@ -95,15 +95,15 @@
   ],
   "sentiment": {
     "positive": 24,
-    "negative": 4,
-    "neutral": 52,
-    "score": 25,
+    "negative": 5,
+    "neutral": 51,
+    "score": 24,
     "label": "Tích cực"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 41
+      "count": 42
     },
     {
       "word": "gọi vốn",
@@ -144,7 +144,7 @@
         "title": "We’ll Drink A Cup Of Coffee Yet For The Sake Of Auld Lang Syne",
         "url": "https://sprudge.com/well-drink-a-cup-of-coffee-yet-for-the-sake-of-auld-lang-syne-1801423.html",
         "source": "Sprudge Coffee",
-        "time": "10 giờ trước"
+        "time": "15 giờ trước"
       },
       {
         "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
@@ -222,8 +222,9 @@
   },
   "regional_breakdown": {
     "region-sea": 20,
-    "region-vietnam": 17,
-    "region-global": 28,
-    "region-americas": 15
+    "region-vietnam": 16,
+    "region-europe": 1,
+    "region-global": 30,
+    "region-americas": 13
   }
 }
