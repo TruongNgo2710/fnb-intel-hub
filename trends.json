@@ -1,34 +1,41 @@
 {
-  "updated": "2026-12-21T04:34:10.381666+00:00",
+  "updated": "2026-12-21T17:42:00.300716+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 41,
+  "articles_24h": 54,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 42,
-      "count_24h": 17,
+      "count": 43,
+      "count_24h": 25,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 12,
-      "count_24h": 9,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-coffee",
-      "label": "#ChuỗiCàPhê",
-      "count": 9,
-      "count_24h": 3,
+      "count": 13,
+      "count_24h": 10,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
-      "count": 8,
+      "count": 10,
+      "count_24h": 8,
+      "trend": "hot"
+    },
+    {
+      "tag": "topic-coffee",
+      "label": "#ChuỗiCàPhê",
+      "count": 6,
+      "count_24h": 4,
+      "trend": "hot"
+    },
+    {
+      "tag": "topic-supply",
+      "label": "#ChuỗiCungỨng",
+      "count": 5,
       "count_24h": 4,
       "trend": "hot"
     },
@@ -40,38 +47,18 @@
       "trend": "up"
     },
     {
-      "tag": "topic-supply",
-      "label": "#ChuỗiCungỨng",
-      "count": 3,
-      "count_24h": 2,
-      "trend": "up"
-    },
-    {
       "tag": "topic-qsr",
       "label": "#QSR",
       "count": 2,
-      "count_24h": 0,
-      "trend": "stable"
-    },
-    {
-      "tag": "topic-wine",
-      "label": "#Wine&Beer",
-      "count": 2,
-      "count_24h": 0,
-      "trend": "stable"
+      "count_24h": 1,
+      "trend": "up"
     }
   ],
   "trending_brands": [
     {
       "tag": "brand-openai",
       "name": "ChatGPT/OpenAI",
-      "count": 4,
-      "trend": "hot"
-    },
-    {
-      "tag": "brand-claude",
-      "name": "Claude/Anthropic",
-      "count": 3,
+      "count": 6,
       "trend": "hot"
     },
     {
@@ -81,29 +68,29 @@
       "trend": "up"
     },
     {
-      "tag": "brand-highlands",
-      "name": "Highlands Coffee",
-      "count": 1,
+      "tag": "brand-claude",
+      "name": "Claude/Anthropic",
+      "count": 2,
       "trend": "up"
     },
     {
-      "tag": "brand-kfc",
-      "name": "KFC/Yum!",
+      "tag": "brand-highlands",
+      "name": "Highlands Coffee",
       "count": 1,
       "trend": "up"
     }
   ],
   "sentiment": {
-    "positive": 24,
+    "positive": 22,
     "negative": 5,
-    "neutral": 51,
-    "score": 24,
+    "neutral": 53,
+    "score": 21,
     "label": "Tích cực"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 42
+      "count": 43
     },
     {
       "word": "gọi vốn",
@@ -116,14 +103,10 @@
     {
       "word": "chatgpt",
       "count": 2
-    },
-    {
-      "word": "robusta",
-      "count": 2
     }
   ],
   "coffee_trends": {
-    "total_articles": 9,
+    "total_articles": 6,
     "price_direction": "up",
     "price_up_signals": 2,
     "price_down_signals": 1,
@@ -141,67 +124,67 @@
         "time": "0 phút trước"
       },
       {
+        "title": "Korean Coffee Giant Mega MGC Makes US Debut in New York",
+        "url": "https://dailycoffeenews.com/2026/12/21/korean-coffee-giant-mega-mgc-makes-us-debut-in-new-york/",
+        "source": "Daily Coffee News",
+        "time": "5 giờ trước"
+      },
+      {
+        "title": "Why scaling beyond a local market is challenging for specialty coffee roasters",
+        "url": "https://perfectdailygrind.com/2026/12/scaling-beyond-local-market-coffee-roasters/",
+        "source": "Perfect Daily Grind",
+        "time": "10 giờ trước"
+      },
+      {
         "title": "We’ll Drink A Cup Of Coffee Yet For The Sake Of Auld Lang Syne",
         "url": "https://sprudge.com/well-drink-a-cup-of-coffee-yet-for-the-sake-of-auld-lang-syne-1801423.html",
         "source": "Sprudge Coffee",
-        "time": "15 giờ trước"
-      },
-      {
-        "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
-        "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
-        "source": "Daily Coffee News",
-        "time": "2 ngày trước"
-      },
-      {
-        "title": "What chains can learn from beverage-led growth",
-        "url": "https://www.nrn.com/restaurant-insights/what-chains-can-learn-from-beverage-led-growth",
-        "source": "Nation's Restaurant News",
-        "time": "2 ngày trước"
+        "time": "1 ngày trước"
       }
     ],
     "consumer_demand": "high",
     "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (2 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 43,
+    "total_articles": 44,
     "top_articles": [
       {
-        "title": "LG pivots to physical AI as Chinese rivals surge in appliances",
-        "url": "https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances",
+        "title": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
+        "url": "https://asia.nikkei.com/economy/demography/schools-become-senior-homes-as-taiwan-singapore-adapt-to-low-birth-rates",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut",
-        "url": "https://asia.nikkei.com/business/companies/japanese-ramen-chain-puts-chicken-bone-broth-on-menu-in-hopes-of-halal-debut",
+        "title": "Vietnam's $16bn airport's opening faces delay until October 2027",
+        "url": "https://asia.nikkei.com/business/transportation/vietnam-s-16bn-airport-s-opening-faces-delay-until-october-2027",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
-        "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
+        "title": "Shanghai ride-hailing clampdown puts gig economy in spotlight",
+        "url": "https://asia.nikkei.com/business/transportation/shanghai-ride-hailing-clampdown-puts-gig-economy-in-spotlight",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Taiwan's diplomatic scene bustles despite international exclusion",
-        "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion",
+        "title": "Copper prices caught in tug of war between AI jitters and tight supply",
+        "url": "https://asia.nikkei.com/business/markets/commodities/copper-prices-caught-in-tug-of-war-between-ai-jitters-and-tight-supply",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll",
-        "url": "https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll",
+        "title": "JCB and Google team on AI-powered shopping in Japan",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/jcb-and-google-team-on-ai-powered-shopping-in-japan",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 43 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 44 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
       "direction": "up",
-      "count": 3,
+      "count": 2,
       "signal": "⬆️ Tăng (2 tín hiệu)"
     },
     "wheat": {
@@ -211,7 +194,7 @@
     },
     "sugar": {
       "direction": "stable",
-      "count": 1,
+      "count": 2,
       "signal": "➡️ Ổn định"
     },
     "dairy": {
@@ -221,10 +204,10 @@
     }
   },
   "regional_breakdown": {
-    "region-sea": 20,
-    "region-vietnam": 16,
-    "region-europe": 1,
-    "region-global": 30,
-    "region-americas": 13
+    "region-sea": 18,
+    "region-vietnam": 20,
+    "region-global": 28,
+    "region-americas": 13,
+    "region-europe": 1
   }
 }
