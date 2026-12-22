@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-21T17:42:00.300716+00:00",
+  "updated": "2026-12-22T02:01:20.919150+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 54,
+  "articles_24h": 66,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 43,
-      "count_24h": 25,
+      "count": 46,
+      "count_24h": 36,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 13,
-      "count_24h": 10,
+      "count": 11,
+      "count_24h": 8,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
       "count": 10,
-      "count_24h": 8,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-coffee",
-      "label": "#ChuỗiCàPhê",
-      "count": 6,
-      "count_24h": 4,
+      "count_24h": 9,
       "trend": "hot"
     },
     {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
+      "count": 6,
+      "count_24h": 5,
+      "trend": "hot"
+    },
+    {
+      "tag": "topic-coffee",
+      "label": "#ChuỗiCàPhê",
       "count": 5,
       "count_24h": 4,
       "trend": "hot"
@@ -42,14 +42,14 @@
     {
       "tag": "topic-macro",
       "label": "#KinhTếVĩMô",
-      "count": 4,
+      "count": 3,
       "count_24h": 1,
       "trend": "up"
     },
     {
       "tag": "topic-qsr",
       "label": "#QSR",
-      "count": 2,
+      "count": 1,
       "count_24h": 1,
       "trend": "up"
     }
@@ -62,53 +62,45 @@
       "trend": "hot"
     },
     {
-      "tag": "brand-ucc",
-      "name": "brand-ucc",
-      "count": 2,
-      "trend": "up"
-    },
-    {
       "tag": "brand-claude",
       "name": "Claude/Anthropic",
-      "count": 2,
-      "trend": "up"
+      "count": 3,
+      "trend": "hot"
     },
     {
       "tag": "brand-highlands",
       "name": "Highlands Coffee",
       "count": 1,
       "trend": "up"
+    },
+    {
+      "tag": "brand-ucc",
+      "name": "brand-ucc",
+      "count": 1,
+      "trend": "up"
     }
   ],
   "sentiment": {
-    "positive": 22,
-    "negative": 5,
-    "neutral": 53,
-    "score": 21,
-    "label": "Tích cực"
+    "positive": 14,
+    "negative": 8,
+    "neutral": 58,
+    "score": 8,
+    "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 43
+      "count": 46
     },
     {
       "word": "gọi vốn",
       "count": 2
-    },
-    {
-      "word": "ucc",
-      "count": 2
-    },
-    {
-      "word": "chatgpt",
-      "count": 2
     }
   ],
   "coffee_trends": {
-    "total_articles": 6,
-    "price_direction": "up",
-    "price_up_signals": 2,
+    "total_articles": 5,
+    "price_direction": "stable",
+    "price_up_signals": 1,
     "price_down_signals": 1,
     "top_articles": [
       {
@@ -127,13 +119,13 @@
         "title": "Korean Coffee Giant Mega MGC Makes US Debut in New York",
         "url": "https://dailycoffeenews.com/2026/12/21/korean-coffee-giant-mega-mgc-makes-us-debut-in-new-york/",
         "source": "Daily Coffee News",
-        "time": "5 giờ trước"
+        "time": "13 giờ trước"
       },
       {
         "title": "Why scaling beyond a local market is challenging for specialty coffee roasters",
         "url": "https://perfectdailygrind.com/2026/12/scaling-beyond-local-market-coffee-roasters/",
         "source": "Perfect Daily Grind",
-        "time": "10 giờ trước"
+        "time": "19 giờ trước"
       },
       {
         "title": "We’ll Drink A Cup Of Coffee Yet For The Sake Of Auld Lang Syne",
@@ -143,17 +135,11 @@
       }
     ],
     "consumer_demand": "high",
-    "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (2 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
+    "insight": "📊 Giá cà phê đang ổn định (tăng 1 · giảm 1 tín hiệu). Duy trì chiến lược nhập hàng hiện tại."
   },
   "ai_trends": {
-    "total_articles": 44,
+    "total_articles": 47,
     "top_articles": [
-      {
-        "title": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
-        "url": "https://asia.nikkei.com/economy/demography/schools-become-senior-homes-as-taiwan-singapore-adapt-to-low-birth-rates",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Vietnam's $16bn airport's opening faces delay until October 2027",
         "url": "https://asia.nikkei.com/business/transportation/vietnam-s-16bn-airport-s-opening-faces-delay-until-october-2027",
@@ -177,15 +163,21 @@
         "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/jcb-and-google-team-on-ai-powered-shopping-in-japan",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
+      },
+      {
+        "title": "JPMorgan to open blockchain payment platform to Japanese banks",
+        "url": "https://asia.nikkei.com/business/finance/jpmorgan-to-open-blockchain-payment-platform-to-japanese-banks",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 44 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 47 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
       "direction": "up",
-      "count": 2,
-      "signal": "⬆️ Tăng (2 tín hiệu)"
+      "count": 1,
+      "signal": "⬆️ Tăng (1 tín hiệu)"
     },
     "wheat": {
       "direction": "unknown",
@@ -205,9 +197,9 @@
   },
   "regional_breakdown": {
     "region-sea": 18,
-    "region-vietnam": 20,
+    "region-vietnam": 22,
     "region-global": 28,
-    "region-americas": 13,
+    "region-americas": 11,
     "region-europe": 1
   }
 }
