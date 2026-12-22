@@ -1,50 +1,57 @@
 {
-  "updated": "2026-12-22T11:07:15.024425+00:00",
+  "updated": "2026-12-22T18:55:24.260669+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 62,
+  "articles_24h": 54,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
       "count": 45,
-      "count_24h": 33,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-price",
-      "label": "#GiáNguyênLiệu",
-      "count": 9,
-      "count_24h": 7,
+      "count_24h": 27,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 9,
+      "count": 11,
       "count_24h": 8,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-supply",
-      "label": "#ChuỗiCungỨng",
-      "count": 7,
-      "count_24h": 5,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
-      "count": 6,
+      "count": 8,
+      "count_24h": 6,
+      "trend": "hot"
+    },
+    {
+      "tag": "topic-price",
+      "label": "#GiáNguyênLiệu",
+      "count": 7,
       "count_24h": 4,
       "trend": "hot"
+    },
+    {
+      "tag": "topic-supply",
+      "label": "#ChuỗiCungỨng",
+      "count": 6,
+      "count_24h": 5,
+      "trend": "hot"
+    },
+    {
+      "tag": "topic-macro",
+      "label": "#KinhTếVĩMô",
+      "count": 2,
+      "count_24h": 2,
+      "trend": "up"
     },
     {
       "tag": "topic-qsr",
       "label": "#QSR",
       "count": 1,
-      "count_24h": 1,
-      "trend": "up"
+      "count_24h": 0,
+      "trend": "stable"
     },
     {
       "tag": "topic-wine",
@@ -52,27 +59,20 @@
       "count": 1,
       "count_24h": 1,
       "trend": "up"
-    },
-    {
-      "tag": "topic-macro",
-      "label": "#KinhTếVĩMô",
-      "count": 1,
-      "count_24h": 0,
-      "trend": "stable"
     }
   ],
   "trending_brands": [
     {
       "tag": "brand-openai",
       "name": "ChatGPT/OpenAI",
-      "count": 6,
+      "count": 5,
       "trend": "hot"
     },
     {
       "tag": "brand-claude",
       "name": "Claude/Anthropic",
-      "count": 3,
-      "trend": "hot"
+      "count": 2,
+      "trend": "up"
     },
     {
       "tag": "brand-highlands",
@@ -81,16 +81,16 @@
       "trend": "up"
     },
     {
-      "tag": "brand-ucc",
-      "name": "brand-ucc",
+      "tag": "brand-starbucks",
+      "name": "Starbucks",
       "count": 1,
       "trend": "up"
     }
   ],
   "sentiment": {
-    "positive": 15,
-    "negative": 8,
-    "neutral": 57,
+    "positive": 13,
+    "negative": 6,
+    "neutral": 61,
     "score": 9,
     "label": "Trung tính"
   },
@@ -109,10 +109,10 @@
     }
   ],
   "coffee_trends": {
-    "total_articles": 6,
+    "total_articles": 8,
     "price_direction": "down",
     "price_up_signals": 1,
-    "price_down_signals": 2,
+    "price_down_signals": 3,
     "top_articles": [
       {
         "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
@@ -127,36 +127,30 @@
         "time": "0 phút trước"
       },
       {
-        "title": "Coffee cocktails win world titles – but can customised drinks earn the same respect?",
-        "url": "https://perfectdailygrind.com/2026/12/coffee-cocktails-compared-to-customised-drinks/",
-        "source": "Perfect Daily Grind",
-        "time": "4 giờ trước"
-      },
-      {
-        "title": "Korean Coffee Giant Mega MGC Makes US Debut in New York",
-        "url": "https://dailycoffeenews.com/2026/12/21/korean-coffee-giant-mega-mgc-makes-us-debut-in-new-york/",
+        "title": "2026 in Review: 10 Standout New Coffee Shops in the Midwest",
+        "url": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-midwest/",
         "source": "Daily Coffee News",
-        "time": "22 giờ trước"
+        "time": "5 giờ trước"
       },
       {
-        "title": "Why scaling beyond a local market is challenging for specialty coffee roasters",
-        "url": "https://perfectdailygrind.com/2026/12/scaling-beyond-local-market-coffee-roasters/",
-        "source": "Perfect Daily Grind",
-        "time": "1 ngày trước"
+        "title": "2026 in Review: 10 Standout New Coffee Shops in the Southeast",
+        "url": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-southeast/",
+        "source": "Daily Coffee News",
+        "time": "5 giờ trước"
+      },
+      {
+        "title": "2026 in Review: 10 Standout New Coffee Shops in the Northeast",
+        "url": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-northeast/",
+        "source": "Daily Coffee News",
+        "time": "5 giờ trước"
       }
     ],
     "consumer_demand": "high",
-    "insight": "✅ Tín hiệu giảm giá xuất hiện (2 tín hiệu). Có thể chờ thêm trước khi nhập hàng số lượng lớn."
+    "insight": "✅ Tín hiệu giảm giá xuất hiện (3 tín hiệu). Có thể chờ thêm trước khi nhập hàng số lượng lớn."
   },
   "ai_trends": {
     "total_articles": 46,
     "top_articles": [
-      {
-        "title": "Japan plans rapid renewable buildup to power AI data centers",
-        "url": "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Advanced drugs, AI tools shrink Japan's medical sales force",
         "url": "https://asia.nikkei.com/business/pharmaceuticals/advanced-drugs-ai-tools-shrink-japan-s-medical-sales-force",
@@ -178,6 +172,12 @@
       {
         "title": "Asian tech stocks slump as US passes AI chip export control bill",
         "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture",
+        "url": "https://asia.nikkei.com/business/markets/commodities/toyota-tsusho-joins-china-s-lizhong-in-thai-aluminum-recycling-venture2",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       }
@@ -208,9 +208,9 @@
   },
   "regional_breakdown": {
     "region-sea": 16,
-    "region-vietnam": 20,
-    "region-americas": 12,
-    "region-global": 31,
+    "region-vietnam": 18,
+    "region-americas": 18,
+    "region-global": 27,
     "region-europe": 1
   }
 }
