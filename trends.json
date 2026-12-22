@@ -1,50 +1,43 @@
 {
-  "updated": "2026-12-22T02:01:20.919150+00:00",
+  "updated": "2026-12-22T11:07:15.024425+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 66,
+  "articles_24h": 62,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 46,
-      "count_24h": 36,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-funding",
-      "label": "#GọiVốn",
-      "count": 11,
-      "count_24h": 8,
+      "count": 45,
+      "count_24h": 33,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
-      "count": 10,
-      "count_24h": 9,
+      "count": 9,
+      "count_24h": 7,
+      "trend": "hot"
+    },
+    {
+      "tag": "topic-funding",
+      "label": "#GọiVốn",
+      "count": 9,
+      "count_24h": 8,
       "trend": "hot"
     },
     {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
-      "count": 6,
+      "count": 7,
       "count_24h": 5,
       "trend": "hot"
     },
     {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
-      "count": 5,
+      "count": 6,
       "count_24h": 4,
       "trend": "hot"
-    },
-    {
-      "tag": "topic-macro",
-      "label": "#KinhTếVĩMô",
-      "count": 3,
-      "count_24h": 1,
-      "trend": "up"
     },
     {
       "tag": "topic-qsr",
@@ -52,6 +45,20 @@
       "count": 1,
       "count_24h": 1,
       "trend": "up"
+    },
+    {
+      "tag": "topic-wine",
+      "label": "#Wine&Beer",
+      "count": 1,
+      "count_24h": 1,
+      "trend": "up"
+    },
+    {
+      "tag": "topic-macro",
+      "label": "#KinhTếVĩMô",
+      "count": 1,
+      "count_24h": 0,
+      "trend": "stable"
     }
   ],
   "trending_brands": [
@@ -81,27 +88,31 @@
     }
   ],
   "sentiment": {
-    "positive": 14,
+    "positive": 15,
     "negative": 8,
-    "neutral": 58,
-    "score": 8,
+    "neutral": 57,
+    "score": 9,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 46
+      "count": 45
     },
     {
       "word": "gọi vốn",
       "count": 2
+    },
+    {
+      "word": "specialty",
+      "count": 2
     }
   ],
   "coffee_trends": {
-    "total_articles": 5,
-    "price_direction": "stable",
+    "total_articles": 6,
+    "price_direction": "down",
     "price_up_signals": 1,
-    "price_down_signals": 1,
+    "price_down_signals": 2,
     "top_articles": [
       {
         "title": "Ồn ào thương hiệu - Vì sao Thùy Minh bình thản từ bỏ Have A Sip, còn chủ Leninn Coffee thì không?",
@@ -116,62 +127,62 @@
         "time": "0 phút trước"
       },
       {
+        "title": "Coffee cocktails win world titles – but can customised drinks earn the same respect?",
+        "url": "https://perfectdailygrind.com/2026/12/coffee-cocktails-compared-to-customised-drinks/",
+        "source": "Perfect Daily Grind",
+        "time": "4 giờ trước"
+      },
+      {
         "title": "Korean Coffee Giant Mega MGC Makes US Debut in New York",
         "url": "https://dailycoffeenews.com/2026/12/21/korean-coffee-giant-mega-mgc-makes-us-debut-in-new-york/",
         "source": "Daily Coffee News",
-        "time": "13 giờ trước"
+        "time": "22 giờ trước"
       },
       {
         "title": "Why scaling beyond a local market is challenging for specialty coffee roasters",
         "url": "https://perfectdailygrind.com/2026/12/scaling-beyond-local-market-coffee-roasters/",
         "source": "Perfect Daily Grind",
-        "time": "19 giờ trước"
-      },
-      {
-        "title": "We’ll Drink A Cup Of Coffee Yet For The Sake Of Auld Lang Syne",
-        "url": "https://sprudge.com/well-drink-a-cup-of-coffee-yet-for-the-sake-of-auld-lang-syne-1801423.html",
-        "source": "Sprudge Coffee",
         "time": "1 ngày trước"
       }
     ],
     "consumer_demand": "high",
-    "insight": "📊 Giá cà phê đang ổn định (tăng 1 · giảm 1 tín hiệu). Duy trì chiến lược nhập hàng hiện tại."
+    "insight": "✅ Tín hiệu giảm giá xuất hiện (2 tín hiệu). Có thể chờ thêm trước khi nhập hàng số lượng lớn."
   },
   "ai_trends": {
-    "total_articles": 47,
+    "total_articles": 46,
     "top_articles": [
       {
-        "title": "Vietnam's $16bn airport's opening faces delay until October 2027",
-        "url": "https://asia.nikkei.com/business/transportation/vietnam-s-16bn-airport-s-opening-faces-delay-until-october-2027",
+        "title": "Japan plans rapid renewable buildup to power AI data centers",
+        "url": "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Shanghai ride-hailing clampdown puts gig economy in spotlight",
-        "url": "https://asia.nikkei.com/business/transportation/shanghai-ride-hailing-clampdown-puts-gig-economy-in-spotlight",
+        "title": "Advanced drugs, AI tools shrink Japan's medical sales force",
+        "url": "https://asia.nikkei.com/business/pharmaceuticals/advanced-drugs-ai-tools-shrink-japan-s-medical-sales-force",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Copper prices caught in tug of war between AI jitters and tight supply",
-        "url": "https://asia.nikkei.com/business/markets/commodities/copper-prices-caught-in-tug-of-war-between-ai-jitters-and-tight-supply",
+        "title": "Japan defense chief told of suspected foul play in SDF death, emails show",
+        "url": "https://asia.nikkei.com/politics/defense/japan-defense-chief-told-of-suspected-foul-play-in-sdf-death-emails-show",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "JCB and Google team on AI-powered shopping in Japan",
-        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/jcb-and-google-team-on-ai-powered-shopping-in-japan",
+        "title": "Thailand energy major Banpu aims to meet solar demand from industrial parks",
+        "url": "https://asia.nikkei.com/business/energy/thailand-energy-major-banpu-aims-to-meet-solar-demand-from-industrial-parks",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "JPMorgan to open blockchain payment platform to Japanese banks",
-        "url": "https://asia.nikkei.com/business/finance/jpmorgan-to-open-blockchain-payment-platform-to-japanese-banks",
+        "title": "Asian tech stocks slump as US passes AI chip export control bill",
+        "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 47 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 46 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
@@ -196,10 +207,10 @@
     }
   },
   "regional_breakdown": {
-    "region-sea": 18,
-    "region-vietnam": 22,
-    "region-global": 28,
-    "region-americas": 11,
+    "region-sea": 16,
+    "region-vietnam": 20,
+    "region-americas": 12,
+    "region-global": 31,
     "region-europe": 1
   }
 }
