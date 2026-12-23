@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-23T00:12:41.965049+00:00",
+  "updated": "2026-12-23T11:14:54.934727+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 51,
+  "articles_24h": 52,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
       "count": 44,
-      "count_24h": 23,
+      "count_24h": 24,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
-      "count": 11,
-      "count_24h": 9,
+      "count": 10,
+      "count_24h": 8,
       "trend": "hot"
     },
     {
@@ -26,17 +26,17 @@
       "trend": "hot"
     },
     {
-      "tag": "topic-price",
-      "label": "#GiáNguyênLiệu",
-      "count": 6,
-      "count_24h": 5,
+      "tag": "topic-supply",
+      "label": "#ChuỗiCungỨng",
+      "count": 7,
+      "count_24h": 6,
       "trend": "hot"
     },
     {
-      "tag": "topic-supply",
-      "label": "#ChuỗiCungỨng",
+      "tag": "topic-price",
+      "label": "#GiáNguyênLiệu",
       "count": 5,
-      "count_24h": 4,
+      "count_24h": 5,
       "trend": "hot"
     },
     {
@@ -52,6 +52,13 @@
       "count": 1,
       "count_24h": 0,
       "trend": "stable"
+    },
+    {
+      "tag": "topic-wine",
+      "label": "#Wine&Beer",
+      "count": 1,
+      "count_24h": 1,
+      "trend": "up"
     }
   ],
   "trending_brands": [
@@ -81,10 +88,10 @@
     }
   ],
   "sentiment": {
-    "positive": 12,
+    "positive": 14,
     "negative": 7,
-    "neutral": 61,
-    "score": 6,
+    "neutral": 59,
+    "score": 9,
     "label": "Trung tính"
   },
   "hot_keywords": [
@@ -119,19 +126,19 @@
         "title": "One on One with Trude Skjold Løken (Part Two)",
         "url": "https://www.baristamagazine.com/one-on-one-with-trude-skjold-loken-part-two/?utm_source=rss&utm_medium=rss&utm_campaign=one-on-one-with-trude-skjold-loken-part-two",
         "source": "Barista Magazine",
-        "time": "9 giờ trước"
+        "time": "20 giờ trước"
       },
       {
         "title": "2026 in Review: 10 Standout New Coffee Shops in the Midwest",
         "url": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-midwest/",
         "source": "Daily Coffee News",
-        "time": "11 giờ trước"
+        "time": "22 giờ trước"
       },
       {
         "title": "2026 in Review: 10 Standout New Coffee Shops in the Southeast",
         "url": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-southeast/",
         "source": "Daily Coffee News",
-        "time": "11 giờ trước"
+        "time": "22 giờ trước"
       }
     ],
     "consumer_demand": "high",
@@ -140,18 +147,6 @@
   "ai_trends": {
     "total_articles": 45,
     "top_articles": [
-      {
-        "title": "Asian tech stocks slump as US passes AI chip export control bill",
-        "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture",
-        "url": "https://asia.nikkei.com/business/markets/commodities/toyota-tsusho-joins-china-s-lizhong-in-thai-aluminum-recycling-venture2",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "South Korean shipbuilders HD Hyundai, Hanwha chase US military deals",
         "url": "https://asia.nikkei.com/business/aerospace-defense-industries/south-korean-shipbuilders-hd-hyundai-hanwha-chase-us-military-deals",
@@ -167,6 +162,18 @@
       {
         "title": "Japan's new security policy aims to sustain society through long crisis",
         "url": "https://asia.nikkei.com/opinion/japan-s-new-security-policy-aims-to-sustain-society-through-long-crisis",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "LG, SK vie to lead South Korea's sovereign AI effort",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-sovereign-ai-effort",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Japan's Mercian to export affordable domestically-produced wine to Taiwan",
+        "url": "https://asia.nikkei.com/business/food-beverage/japan-s-mercian-to-export-affordable-domestically-produced-wine-to-taiwan",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       }
@@ -186,7 +193,7 @@
     },
     "sugar": {
       "direction": "stable",
-      "count": 3,
+      "count": 2,
       "signal": "➡️ Ổn định"
     },
     "dairy": {
@@ -196,9 +203,9 @@
     }
   },
   "regional_breakdown": {
-    "region-sea": 15,
-    "region-vietnam": 17,
-    "region-americas": 21,
-    "region-global": 27
+    "region-americas": 20,
+    "region-sea": 18,
+    "region-vietnam": 14,
+    "region-global": 28
   }
 }
