@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-25T21:11:27.592880+00:00",
+  "updated": "2026-12-26T04:59:51.979076+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 39,
+  "articles_24h": 34,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 36,
-      "count_24h": 10,
+      "count": 38,
+      "count_24h": 9,
       "trend": "hot"
     },
     {
       "tag": "topic-funding",
       "label": "#GọiVốn",
       "count": 14,
-      "count_24h": 7,
+      "count_24h": 6,
       "trend": "hot"
     },
     {
@@ -29,7 +29,7 @@
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
       "count": 7,
-      "count_24h": 4,
+      "count_24h": 3,
       "trend": "hot"
     },
     {
@@ -80,16 +80,16 @@
     }
   ],
   "sentiment": {
-    "positive": 22,
+    "positive": 18,
     "negative": 7,
-    "neutral": 51,
-    "score": 19,
+    "neutral": 55,
+    "score": 14,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 36
+      "count": 38
     },
     {
       "word": "gọi vốn",
@@ -141,14 +141,8 @@
     "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (1 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 38,
+    "total_articles": 40,
     "top_articles": [
-      {
-        "title": "Japan's ANA seeks domestic flight profit boost with regional airline buyout",
-        "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-s-ana-seeks-domestic-flight-profit-boost-with-regional-airline-buyout",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Southeast Asia bucks global downtrend in test scores as AI challenges rise",
         "url": "https://asia.nikkei.com/business/education/southeast-asia-bucks-global-downtrend-in-test-scores-as-ai-challenges-rise",
@@ -172,9 +166,15 @@
         "url": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
+      },
+      {
+        "title": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
+        "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 38 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 40 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
@@ -199,10 +199,10 @@
     }
   },
   "regional_breakdown": {
-    "region-sea": 18,
-    "region-vietnam": 22,
+    "region-sea": 17,
+    "region-vietnam": 20,
     "region-europe": 2,
-    "region-global": 22,
-    "region-americas": 16
+    "region-americas": 18,
+    "region-global": 23
   }
 }
