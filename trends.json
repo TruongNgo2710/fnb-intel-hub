@@ -1,21 +1,14 @@
 {
-  "updated": "2026-12-29T02:50:28.238252+00:00",
+  "updated": "2026-12-29T12:06:38.984562+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 43,
+  "articles_24h": 44,
   "trending_topics": [
     {
       "tag": "topic-ai",
       "label": "#AI&Claude",
-      "count": 39,
-      "count_24h": 17,
-      "trend": "hot"
-    },
-    {
-      "tag": "topic-funding",
-      "label": "#GọiVốn",
-      "count": 13,
-      "count_24h": 10,
+      "count": 42,
+      "count_24h": 20,
       "trend": "hot"
     },
     {
@@ -26,16 +19,23 @@
       "trend": "hot"
     },
     {
+      "tag": "topic-funding",
+      "label": "#GọiVốn",
+      "count": 12,
+      "count_24h": 9,
+      "trend": "hot"
+    },
+    {
       "tag": "topic-supply",
       "label": "#ChuỗiCungỨng",
-      "count": 9,
-      "count_24h": 7,
+      "count": 7,
+      "count_24h": 4,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
-      "count": 7,
+      "count": 6,
       "count_24h": 4,
       "trend": "hot"
     },
@@ -63,8 +63,8 @@
     {
       "tag": "brand-ucc",
       "name": "brand-ucc",
-      "count": 3,
-      "trend": "hot"
+      "count": 2,
+      "trend": "up"
     },
     {
       "tag": "brand-highlands",
@@ -89,14 +89,18 @@
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 39
-    },
-    {
-      "word": "ucc",
-      "count": 3
+      "count": 41
     },
     {
       "word": "gọi vốn",
+      "count": 2
+    },
+    {
+      "word": "claude",
+      "count": 2
+    },
+    {
+      "word": "ucc",
       "count": 2
     }
   ],
@@ -122,39 +126,27 @@
         "title": "2026 in Review: Coffee Grinding Gets Increasingly Specialized",
         "url": "https://dailycoffeenews.com/2026/12/28/2026-in-review-coffee-grinding-gets-increasingly-specialized/",
         "source": "Daily Coffee News",
-        "time": "11 giờ trước"
+        "time": "20 giờ trước"
       },
       {
         "title": "27 New and Expanded Coffee Roasters to Check Out in 2027",
         "url": "https://dailycoffeenews.com/2026/12/28/27-new-and-expanded-coffee-roasters-to-check-out-in-2027/",
         "source": "Daily Coffee News",
-        "time": "13 giờ trước"
+        "time": "22 giờ trước"
       },
       {
         "title": "2026 in Review: The Art of the Coffee Space",
         "url": "https://dailycoffeenews.com/2026/12/28/2026-in-review-the-art-of-the-coffee-space/",
         "source": "Daily Coffee News",
-        "time": "13 giờ trước"
+        "time": "22 giờ trước"
       }
     ],
     "consumer_demand": "high",
     "insight": "⚠️ Giá nguyên liệu cà phê đang có xu hướng TĂNG (1 tín hiệu). Cân nhắc lock giá sớm, điều chỉnh menu giá bán."
   },
   "ai_trends": {
-    "total_articles": 41,
+    "total_articles": 44,
     "top_articles": [
-      {
-        "title": "Japan education minister resigns, second to quit Takaichi cabinet",
-        "url": "https://asia.nikkei.com/politics/japan-education-minister-resigns-second-to-quit-takaichi-cabinet",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
-        "title": "US goods trade deficit hits record on AI-led imports surge",
-        "url": "https://asia.nikkei.com/economy/us-goods-trade-deficit-hits-record-on-ai-led-imports-surge",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
       {
         "title": "Japan's Eisai debuts at-home injectable Alzheimer's drug in China",
         "url": "https://asia.nikkei.com/business/pharmaceuticals/japan-s-eisai-debuts-at-home-injectable-alzheimer-s-drug-in-china",
@@ -172,9 +164,21 @@
         "url": "https://asia.nikkei.com/business/retail/thailand-raises-barriers-to-cheap-imports-in-e-commerce-shake-up",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
+      },
+      {
+        "title": "Japan tech's corporate gender balance trails South Korea and Taiwan",
+        "url": "https://asia.nikkei.com/spotlight/gender/japan-tech-s-corporate-gender-balance-trails-south-korea-and-taiwan",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
+      },
+      {
+        "title": "Taiwan's Europe diplomacy faces test as Lithuania ties sour",
+        "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-europe-diplomacy-faces-test-as-lithuania-ties-sour",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
       }
     ],
-    "insight": "🤖 41 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
+    "insight": "🤖 44 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
   },
   "price_signals": {
     "robusta": {
@@ -199,10 +203,10 @@
     }
   },
   "regional_breakdown": {
-    "region-sea": 16,
-    "region-americas": 14,
-    "region-europe": 2,
-    "region-vietnam": 17,
-    "region-global": 31
+    "region-sea": 17,
+    "region-europe": 3,
+    "region-vietnam": 18,
+    "region-global": 31,
+    "region-americas": 11
   }
 }
