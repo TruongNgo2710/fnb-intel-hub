@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29T22:04:41.644192+00:00",
+  "updated": "2026-12-30T05:26:51.474400+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 45,
+  "articles_24h": 44,
   "trending_topics": [
     {
       "tag": "topic-ai",
@@ -12,17 +12,17 @@
       "trend": "hot"
     },
     {
-      "tag": "topic-funding",
-      "label": "#GọiVốn",
-      "count": 13,
-      "count_24h": 11,
-      "trend": "hot"
-    },
-    {
       "tag": "topic-coffee",
       "label": "#ChuỗiCàPhê",
       "count": 12,
       "count_24h": 5,
+      "trend": "hot"
+    },
+    {
+      "tag": "topic-funding",
+      "label": "#GọiVốn",
+      "count": 11,
+      "count_24h": 9,
       "trend": "hot"
     },
     {
@@ -87,10 +87,10 @@
     }
   ],
   "sentiment": {
-    "positive": 19,
+    "positive": 18,
     "negative": 5,
-    "neutral": 56,
-    "score": 18,
+    "neutral": 57,
+    "score": 16,
     "label": "Trung tính"
   },
   "hot_keywords": [
@@ -133,19 +133,19 @@
         "title": "2026 in Review: Coffee Accessories Go Beyond the Brew",
         "url": "https://dailycoffeenews.com/2026/12/29/2026-in-review-coffee-accessories-go-beyond-the-brew/",
         "source": "Daily Coffee News",
-        "time": "8 giờ trước"
+        "time": "15 giờ trước"
       },
       {
         "title": "2026 in Review: Home Coffee Equipment Adds Complexity and Automation",
         "url": "https://dailycoffeenews.com/2026/12/29/2026-in-review-home-coffee-equipment-adds-complexity-and-automation/",
         "source": "Daily Coffee News",
-        "time": "8 giờ trước"
+        "time": "15 giờ trước"
       },
       {
         "title": "2026 in Review: New Rules, Old Problems in Green Coffee",
         "url": "https://dailycoffeenews.com/2026/12/29/2026-in-review-new-rules-old-problems-in-green-coffee/",
         "source": "Daily Coffee News",
-        "time": "8 giờ trước"
+        "time": "15 giờ trước"
       }
     ],
     "consumer_demand": "high",
@@ -155,32 +155,32 @@
     "total_articles": 45,
     "top_articles": [
       {
-        "title": "US strike on Cuba tests China's support, raises Taiwan questions",
-        "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-strike-on-cuba-tests-china-s-support-raises-taiwan-questions",
+        "title": "China's Moore Threads unveil new chips for AI model training",
+        "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Thailand raises barriers to cheap imports in e-commerce shake-up",
-        "url": "https://asia.nikkei.com/business/retail/thailand-raises-barriers-to-cheap-imports-in-e-commerce-shake-up",
+        "title": "Ito-Yokado to sell 90% stake in China business to local retailer",
+        "url": "https://asia.nikkei.com/business/retail/ito-yokado-to-sell-90-stake-in-china-business-to-local-retailer",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Japan tech's corporate gender balance trails South Korea and Taiwan",
-        "url": "https://asia.nikkei.com/spotlight/gender/japan-tech-s-corporate-gender-balance-trails-south-korea-and-taiwan",
+        "title": "AI opens new doors for North Korean IT operatives in Japan: Nikkei probe",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-opens-new-doors-for-north-korean-it-operatives-in-japan-nikkei-probe",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Taiwan's Europe diplomacy faces test as Lithuania ties sour",
-        "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-europe-diplomacy-faces-test-as-lithuania-ties-sour",
+        "title": "Japan's AI ambitions run up against an old outsourcing habit",
+        "url": "https://asia.nikkei.com/opinion/japan-s-ai-ambitions-run-up-against-an-old-outsourcing-habit",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       },
       {
-        "title": "Thailand eyes temporary Ramadan truce with Malay-Muslim insurgents",
-        "url": "https://asia.nikkei.com/politics/thailand-eyes-temporary-ramadan-truce-with-malay-muslim-insurgents",
+        "title": "2026 saw short AI dramas capture China's attention, BTS make a comeback",
+        "url": "https://asia.nikkei.com/business/media-entertainment/2026-saw-short-ai-dramas-capture-china-s-attention-bts-make-a-comeback",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
       }
@@ -210,10 +210,10 @@
     }
   },
   "regional_breakdown": {
-    "region-sea": 19,
-    "region-europe": 3,
-    "region-vietnam": 18,
-    "region-global": 32,
+    "region-sea": 20,
+    "region-vietnam": 16,
+    "region-global": 34,
+    "region-europe": 2,
     "region-americas": 8
   }
 }
