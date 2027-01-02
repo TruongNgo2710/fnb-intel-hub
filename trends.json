@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T22:01:49.113372+00:00",
+  "updated": "2027-01-02T05:16:42.262046+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 37,
+  "articles_24h": 36,
   "trending_topics": [
     {
       "tag": "topic-ai",
@@ -29,14 +29,14 @@
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
       "count": 8,
-      "count_24h": 6,
+      "count_24h": 5,
       "trend": "hot"
     },
     {
       "tag": "topic-macro",
       "label": "#KinhTếVĩMô",
-      "count": 5,
-      "count_24h": 4,
+      "count": 4,
+      "count_24h": 3,
       "trend": "hot"
     },
     {
@@ -49,22 +49,22 @@
   ],
   "trending_brands": [
     {
-      "tag": "brand-claude",
-      "name": "Claude/Anthropic",
-      "count": 3,
-      "trend": "hot"
-    },
-    {
       "tag": "brand-openai",
       "name": "ChatGPT/OpenAI",
       "count": 3,
       "trend": "hot"
     },
     {
+      "tag": "brand-claude",
+      "name": "Claude/Anthropic",
+      "count": 2,
+      "trend": "up"
+    },
+    {
       "tag": "brand-ucc",
       "name": "brand-ucc",
-      "count": 3,
-      "trend": "hot"
+      "count": 2,
+      "trend": "up"
     },
     {
       "tag": "brand-highlands",
@@ -74,27 +74,23 @@
     }
   ],
   "sentiment": {
-    "positive": 18,
+    "positive": 19,
     "negative": 6,
-    "neutral": 56,
-    "score": 15,
+    "neutral": 55,
+    "score": 16,
     "label": "Trung tính"
   },
   "hot_keywords": [
     {
       "word": "ai",
-      "count": 45
-    },
-    {
-      "word": "ucc",
-      "count": 3
+      "count": 46
     },
     {
       "word": "gọi vốn",
       "count": 2
     },
     {
-      "word": "claude",
+      "word": "ucc",
       "count": 2
     }
   ],
@@ -142,12 +138,6 @@
     "total_articles": 47,
     "top_articles": [
       {
-        "title": "Kora Systems bets on AI-native OS for programmers, content creators",
-        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/kora-systems-bets-on-ai-native-os-for-programmers-content-creators",
-        "source": "Nikkei Asia",
-        "time": "0 phút trước"
-      },
-      {
         "title": "Cassettes, CDs and vinyl gain fans among Japanese music lovers",
         "url": "https://asia.nikkei.com/business/consumer/cassettes-cds-and-vinyl-gain-fans-among-japanese-music-lovers",
         "source": "Nikkei Asia",
@@ -170,6 +160,12 @@
         "url": "https://asia.nikkei.com/business/finance/japan-s-top-banks-rethink-customer-data-retention-as-ai-threats-grow",
         "source": "Nikkei Asia",
         "time": "0 phút trước"
+      },
+      {
+        "title": "Asian chain restaurants in Germany see room for growth",
+        "url": "https://asia.nikkei.com/business/business-trends/asian-chain-restaurants-in-germany-see-room-for-growth",
+        "source": "Nikkei Asia",
+        "time": "0 phút trước"
       }
     ],
     "insight": "🤖 47 bài về AI & công nghệ. Các chuỗi F&B lớn đang tích cực ứng dụng AI vào quản lý tồn kho và dự báo nhu cầu."
@@ -181,9 +177,9 @@
       "signal": "⬆️ Tăng (1 tín hiệu)"
     },
     "wheat": {
-      "direction": "stable",
-      "count": 1,
-      "signal": "➡️ Ổn định"
+      "direction": "unknown",
+      "count": 0,
+      "signal": "Chưa đủ dữ liệu"
     },
     "sugar": {
       "direction": "stable",
@@ -192,15 +188,15 @@
     },
     "dairy": {
       "direction": "stable",
-      "count": 2,
+      "count": 1,
       "signal": "➡️ Ổn định"
     }
   },
   "regional_breakdown": {
-    "region-sea": 19,
+    "region-sea": 18,
     "region-europe": 3,
+    "region-americas": 6,
     "region-vietnam": 18,
-    "region-global": 35,
-    "region-americas": 5
+    "region-global": 35
   }
 }
