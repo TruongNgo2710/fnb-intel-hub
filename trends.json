@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-02T05:16:42.262046+00:00",
+  "updated": "2027-01-02T15:11:58.430654+00:00",
   "period": "7 ngày gần nhất",
   "total_articles": 80,
-  "articles_24h": 36,
+  "articles_24h": 34,
   "trending_topics": [
     {
       "tag": "topic-ai",
@@ -22,14 +22,14 @@
       "tag": "topic-funding",
       "label": "#GọiVốn",
       "count": 13,
-      "count_24h": 6,
+      "count_24h": 5,
       "trend": "hot"
     },
     {
       "tag": "topic-price",
       "label": "#GiáNguyênLiệu",
-      "count": 8,
-      "count_24h": 5,
+      "count": 7,
+      "count_24h": 4,
       "trend": "hot"
     },
     {
@@ -74,10 +74,10 @@
     }
   ],
   "sentiment": {
-    "positive": 19,
+    "positive": 18,
     "negative": 6,
-    "neutral": 55,
-    "score": 16,
+    "neutral": 56,
+    "score": 15,
     "label": "Trung tính"
   },
   "hot_keywords": [
@@ -116,7 +116,7 @@
         "title": "As EUDR Takes Effect, Coffee Producers Face Uneven Prospects",
         "url": "https://dailycoffeenews.com/2026/12/31/as-eudr-takes-effect-coffee-producers-face-uneven-prospects/",
         "source": "Daily Coffee News",
-        "time": "1 ngày trước"
+        "time": "2 ngày trước"
       },
       {
         "title": "Design Details: A Sea of Light at Demer Coffee Roasters in Busan",
@@ -128,7 +128,7 @@
         "title": "Coffee Drinkers Show Differences in Gut Bacteria and Intestinal Movement",
         "url": "https://dailycoffeenews.com/2026/12/30/coffee-drinkers-show-differences-in-gut-bacteria-and-intestinal-movement/",
         "source": "Daily Coffee News",
-        "time": "2 ngày trước"
+        "time": "3 ngày trước"
       }
     ],
     "consumer_demand": "high",
@@ -195,8 +195,8 @@
   "regional_breakdown": {
     "region-sea": 18,
     "region-europe": 3,
-    "region-americas": 6,
-    "region-vietnam": 18,
+    "region-americas": 7,
+    "region-vietnam": 17,
     "region-global": 35
   }
 }
